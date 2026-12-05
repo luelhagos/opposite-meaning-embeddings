@@ -1,0 +1,22 @@
+# Secrets: API keys and tokens are never committed.
+.env
+*.token
+
+# Local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Downloaded data. Recreate with: python scripts/download_flores.py
+data/raw/
+data/flores/
+
+# Fine-tuned models and other large model files
+models/
+checkpoints/
+*.bin
+*.safetensors
