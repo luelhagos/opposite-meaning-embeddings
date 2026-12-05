@@ -1,32 +1,32 @@
 # Opposite Meaning: Testing and Fixing Sentence Embeddings in Tigrinya and Arabic
 
-## The project in one paragraph
-
 Multilingual embedding models often rate two sentences as nearly identical even when one
-small change, such as adding "not", reverses the meaning. We measure how often this
-happens in Tigrinya and Arabic, fine-tune a model to correct it, and test whether a
+small change, such as adding "not", reverses the meaning. This project measures how often
+that happens in Tigrinya and Arabic, fine-tunes a model to correct it, and tests whether a
 correction learned in one language transfers to the other.
 
-## How it works
+## Method
 
-1. **Test set.** FLORES-200 sentences with their human Arabic and Tigrinya translations.
-   For each one we write a "flipped" version that changes one word or number
-   (negation, antonym or number), so it looks almost the same but means something different.
-2. **Test.** A model sees a query and two candidates: the true sentence and the flipped one.
-   It passes if it scores the true sentence as closer to the query (cosine similarity).
-   The score is triplet accuracy: the share of questions passed. Guessing gets 50%.
-3. **Models.** LaBSE and multilingual-E5, as they are. Arabic is one of their training
-   languages. Tigrinya is not.
-4. **Fix.** Fine-tune one model with contrastive learning, using flipped sentences as hard
-   negatives. Four versions: Arabic only, Tigrinya only, both, and a control without flipped sentences.
-5. **Transfer.** Does training on Arabic also improve the Tigrinya score, and the reverse?
+1. **Test set.** We take FLORES-200 sentences with their human Arabic and Tigrinya
+   translations. For each sentence we write a flipped version that differs by one word or
+   number and has a different meaning. Each flip is labelled as `negation`, `antonym` or
+   `number`.
+2. **Evaluation.** The model receives a query and two candidates: the original sentence and
+   its flipped version. It is correct when the original has the higher cosine similarity to
+   the query. We report triplet accuracy, the share of correct decisions. Chance level is 50%.
+3. **Models.** LaBSE and multilingual-E5 (base), evaluated without modification. Arabic is
+   among their training languages; Tigrinya is not.
+4. **Fine-tuning.** One model is fine-tuned with a contrastive objective that uses flipped
+   sentences as hard negatives. Four training conditions are compared: Arabic only,
+   Tigrinya only, both languages, and a control without flipped sentences.
+5. **Transfer.** We evaluate whether training on one language improves accuracy on the other.
 
-## First results
+## Preliminary results
 
-These come from the first 30 test sentences per language, so they are rough: each number
-could move by about 15 points in either direction.
+The figures below are based on the first 30 test sentences per language. At this sample
+size the 95% confidence intervals are about ±15 percentage points.
 
-Triplet accuracy, by query language → language of the two candidates:
+Triplet accuracy by direction (query language → candidate language):
 
 | Direction | LaBSE | multilingual-E5 |
 | --- | --- | --- |
@@ -37,25 +37,25 @@ Triplet accuracy, by query language → language of the two candidates:
 
 ![Triplet accuracy by direction](results/baseline_accuracy.png)
 
-- The models notice a flip in Arabic far more often than in Tigrinya.
-- Antonyms cause most of the mistakes in both languages. Negation is easier.
-- Both models can read Tigrinya to some degree. Asked to find the English translation of a
-  Tigrinya sentence among 1,012 candidates, LaBSE is right 79% of the time and
-  multilingual-E5 89%. For Arabic both are right every time.
+- Both models separate original and flipped sentences more reliably in Arabic than in Tigrinya.
+- Antonym substitutions account for most errors in both languages; negation is detected more often.
+- Both models represent Tigrinya to a useful degree despite not being trained on it. In
+  translation retrieval over 1,012 FLORES sentences, top-1 accuracy for Tigrinya → English
+  is 79% for LaBSE and 89% for multilingual-E5. Both reach 100% for Arabic → English.
 
-## Status
+## Project status
 
-| Step | Status |
+| Stage | Status |
 | --- | --- |
 | Proposal | Submitted |
-| Test set, first 30 sentences | Done: Tigrinya, Arabic |
-| Test set, up to 150 sentences per language | To do |
-| Step 1: test LaBSE and multilingual-E5 | Done on the first 30 sentences |
-| Training flips | Not started |
-| Fine-tuning and transfer | Not started |
+| Test set, first 30 sentences per language | Complete |
+| Test set, 150 sentences per language | Planned |
+| Baseline evaluation of LaBSE and multilingual-E5 | Complete for the first 30 sentences |
+| Training data | Not started |
+| Fine-tuning and transfer experiments | Not started |
 | Slides, video, process document | Not started |
 
-## Setup
+## Installation
 
 ```bash
 python3 -m venv .venv
@@ -63,68 +63,70 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-The first run downloads the two models from Hugging Face (about 3 GB in total).
+The first run downloads both models from Hugging Face (about 3 GB in total).
 
-## How to run
+## Usage
 
-Run every command from the project folder.
+Run all commands from the repository root.
 
 ```bash
-python scripts/download_flores.py      # once: downloads FLORES-200 into data/flores/
-python scripts/sanity_retrieval.py     # can each model read each language at all?
-python scripts/check_flips.py          # checks the hand-written flips
-python scripts/baseline_triplets.py    # Step 1: triplet accuracy for both models
-python scripts/plot_baseline.py        # chart for the slides
+python scripts/download_flores.py      # download FLORES-200 into data/flores/ (run once)
+python scripts/sanity_retrieval.py     # translation retrieval accuracy per model and language
+python scripts/check_flips.py          # validate the flipped sentences
+python scripts/baseline_triplets.py    # triplet accuracy for both models
+python scripts/plot_baseline.py        # plot the triplet accuracy results
 ```
 
-Every result file records the model, seed, settings and library versions.
+Each result file records the model, random seed, settings and library versions.
 
-## Adding flipped sentences
+## Extending the test set
 
-`data/test/flips_tir_Ethi.csv` and `data/test/flips_arb_Arab.csv` list the same 200 test
-sentences in the same order. To add a flip, fill in two cells of a row:
+`data/test/flips_tir_Ethi.csv` and `data/test/flips_arb_Arab.csv` contain the same 200
+candidate sentences in the same order. To add a flip, complete two cells in a row:
 
-- `flipped`: the whole sentence with one word or number changed.
+- `flipped`: the full sentence with one word or number changed.
 - `edit_type`: `negation`, `antonym` or `number`.
 
-Rows with an empty `flipped` cell are ignored. Do not change the other columns.
+Rows with an empty `flipped` cell are ignored. The other columns must not be modified.
 
-Then check the file:
+Validate the file after editing:
 
 ```bash
 python scripts/check_flips.py --html-dir review
 ```
 
-It confirms that the original sentences are unchanged, every flip has an allowed edit type
-and differs from the original, and lists rows where more than one word differs. The HTML
-page in `review/` highlights each change for a native speaker to read.
+The script verifies that the original sentences are unchanged, that every flip differs from
+its original and has a valid edit type, and lists rows in which more than one word differs.
+With `--html-dir` it also writes a page that highlights each change for review by a native
+speaker.
 
-## Folder layout
+## Repository structure
 
 ```
 README.md
 requirements.txt
 data/
-  test/                 the flipped sentences we wrote, one CSV per language
-  flores/               FLORES-200 sentences (downloaded, not in git)
+  test/                     flipped test sentences, one CSV per language
+  flores/                   FLORES-200 sentences (downloaded, not tracked)
 scripts/
-  common.py             shared settings and helpers
-  download_flores.py    downloads FLORES-200
-  make_flip_templates.py  created the two CSVs in data/test/
-  check_flips.py        checks the flips and writes a review page
-  sanity_retrieval.py   translation matching test
-  baseline_triplets.py  Step 1: triplet accuracy
-  plot_baseline.py      chart of the Step 1 results
+  common.py                 shared configuration and helpers
+  download_flores.py        downloads FLORES-200
+  make_flip_templates.py    generates the CSV templates in data/test/
+  check_flips.py            validates the flipped sentences
+  sanity_retrieval.py       translation retrieval check
+  baseline_triplets.py      baseline triplet accuracy
+  plot_baseline.py          plots the baseline results
 results/
   sanity_retrieval.json
-  baseline_triplets.json       accuracy per model and direction
-  baseline_per_question.csv    one row per question; correct = False marks a fooled model
+  baseline_triplets.json        accuracy per model and direction
+  baseline_per_question.csv     per-question similarities and outcomes
   baseline_accuracy.png
 ```
 
-## Data note
+## Data
 
-The files in `data/test/` contain FLORES-200 sentences (licence: CC BY-SA 4.0).
+The files in `data/test/` contain sentences from FLORES-200, which is distributed under
+CC BY-SA 4.0.
 
 ## References
 
