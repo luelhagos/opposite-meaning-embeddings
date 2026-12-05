@@ -124,9 +124,7 @@ results/
 
 ## Data note
 
-The files in `data/test/` contain FLORES-200 sentences (licence: CC BY-SA 4.0). This
-repository is private, which keeps the test sentences away from web crawlers. Keep it
-private, or remove `data/test/` before making it public.
+The files in `data/test/` contain FLORES-200 sentences (licence: CC BY-SA 4.0).
 
 ## References
 
