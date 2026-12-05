@@ -1,0 +1,59 @@
+{
+  "run": {
+    "script": "sanity_retrieval.py",
+    "time_utc": "2026-12-05T05:43:34+00:00",
+    "seed": 0,
+    "device": "cpu",
+    "settings": {
+      "split": "devtest",
+      "batch_size": 32,
+      "prefixes": {
+        "sentence-transformers/LaBSE": "",
+        "intfloat/multilingual-e5-base": "query: "
+      }
+    },
+    "versions": {
+      "sentence_transformers": "5.7.0",
+      "transformers": "4.46.0",
+      "torch": "2.10.0+cu128"
+    }
+  },
+  "results": [
+    {
+      "model": "sentence-transformers/LaBSE",
+      "source": "tir_Ethi",
+      "target": "eng_Latn",
+      "n": 1012,
+      "top1_accuracy": 0.7856,
+      "mean_cos_translation": 0.4241,
+      "mean_cos_other_sentences": 0.027
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "source": "arb_Arab",
+      "target": "eng_Latn",
+      "n": 1012,
+      "top1_accuracy": 1.0,
+      "mean_cos_translation": 0.8822,
+      "mean_cos_other_sentences": 0.1693
+    },
+    {
+      "model": "intfloat/multilingual-e5-base",
+      "source": "tir_Ethi",
+      "target": "eng_Latn",
+      "n": 1012,
+      "top1_accuracy": 0.8874,
+      "mean_cos_translation": 0.8242,
+      "mean_cos_other_sentences": 0.7252
+    },
+    {
+      "model": "intfloat/multilingual-e5-base",
+      "source": "arb_Arab",
+      "target": "eng_Latn",
+      "n": 1012,
+      "top1_accuracy": 1.0,
+      "mean_cos_translation": 0.8977,
+      "mean_cos_other_sentences": 0.7511
+    }
+  ]
+}
