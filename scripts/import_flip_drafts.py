@@ -2,6 +2,7 @@
 
 Usage:
     python scripts/import_flip_drafts.py
+    python scripts/import_flip_drafts.py --lang arb_Arab
 
 Reads the model's answers from drafts/answers/. Each answer file holds the JSON
 array returned for one prompt, and its name starts with the language code, for
@@ -9,7 +10,9 @@ example tir_Ethi_batch1.json. Text around the JSON array is ignored.
 
 Writes drafts/flips_<lang>.csv: a copy of data/test/flips_<lang>.csv in which
 the empty rows are filled with the drafts. Rows that already have a flip are
-never changed. Drafts are marked "draft" in the notes column.
+never changed. Drafts are marked "draft" in the notes column. The draft file of
+each selected language is written from scratch, so corrections made in an
+earlier draft file are lost; use --lang to leave the other language alone.
 
 Review the drafts before using them:
     python scripts/check_flips.py --flips-dir drafts --html-dir drafts/review
@@ -44,6 +47,7 @@ def read_answer(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--lang", nargs="+", default=LANGS, choices=LANGS)
     parser.add_argument("--answers-dir", type=Path, default=ROOT / "drafts" / "answers")
     parser.add_argument("--out-dir", type=Path, default=ROOT / "drafts")
     args = parser.parse_args()
@@ -52,7 +56,7 @@ def main():
         sys.exit(f"{args.answers_dir} not found. Save the model's answers there first.")
 
     done = []
-    for lang in LANGS:
+    for lang in args.lang:
         files = sorted(p for p in args.answers_dir.iterdir() if p.name.startswith(lang) and p.is_file())
         if not files:
             print(f"{lang}: no answer files")
