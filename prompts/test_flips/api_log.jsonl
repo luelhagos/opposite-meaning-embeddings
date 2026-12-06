@@ -1,0 +1,1 @@
+{"time": "2026-12-06T17:35:27+00:00", "model": "gemini-4-neon", "model_version": "gemini-4-neon", "temperature": "model default", "prompt_file": "prompts/test_flips/tir_Ethi_batch2.txt", "sentences": 43, "seconds": 267.9, "finish_reason": "STOP", "saved": true, "problem": null, "tokens": {"prompt": 7790, "answer": 6020, "thinking": 28139, "total": 41949}}
