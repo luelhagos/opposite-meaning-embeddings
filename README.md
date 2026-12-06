@@ -100,6 +100,25 @@ its original and has a valid edit type, and lists rows in which more than one wo
 With `--html-dir` it also writes a page that highlights each change for review by a native
 speaker.
 
+### Drafting flips with a language model
+
+New flips can be drafted by a language model and then reviewed by a native speaker.
+
+```bash
+python scripts/make_flip_prompts.py      # write prompts for the rows without a flip
+python scripts/import_flip_drafts.py     # load the model's answers into drafts/
+python scripts/check_flips.py --flips-dir drafts --html-dir drafts/review
+```
+
+1. `make_flip_prompts.py` assigns an edit type to each remaining sentence and writes the
+   prompts to `prompts/test_flips/`. The edit type depends only on the English sentence, so
+   a sentence receives the same edit type in both languages.
+2. Submit each prompt to the model and save its JSON answer in `drafts/answers/`, in a file
+   whose name starts with the language code, for example `tir_Ethi_batch1.json`.
+3. `import_flip_drafts.py` writes `drafts/flips_<lang>.csv`. Existing flips are not changed,
+   and drafts are marked `draft` in the `notes` column.
+4. Review the drafts, correct or clear rows as needed, and copy the file to `data/test/`.
+
 ## Repository structure
 
 ```
@@ -108,11 +127,15 @@ requirements.txt
 data/
   test/                     flipped test sentences, one CSV per language
   flores/                   FLORES-200 sentences (downloaded, not tracked)
+prompts/
+  test_flips/               prompts used to draft test flips
 scripts/
   common.py                 shared configuration and helpers
   download_flores.py        downloads FLORES-200
   make_flip_templates.py    generates the CSV templates in data/test/
   check_flips.py            validates the flipped sentences
+  make_flip_prompts.py      writes prompts for drafting new flips
+  import_flip_drafts.py     loads drafted flips for review
   sanity_retrieval.py       translation retrieval check
   baseline_triplets.py      baseline triplet accuracy
   plot_baseline.py          plots the baseline results

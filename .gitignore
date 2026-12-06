@@ -15,6 +15,9 @@ __pycache__/
 data/raw/
 data/flores/
 
+# Drafted flips waiting for review
+drafts/
+
 # Fine-tuned models and other large model files
 models/
 checkpoints/

@@ -1,0 +1,319 @@
+You are helping to build a test set of minimal sentence pairs in Modern Standard Arabic.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Modern Standard Arabic. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Modern Standard Arabic sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة مهمة أيضاً للعديد من أصحاب المهن الأخرى.",
+  "edit_type": "negation",
+  "flipped": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة غير مهمة أيضاً للعديد من أصحاب المهن الأخرى."
+ },
+ {
+  "original": "تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند.",
+  "edit_type": "negation",
+  "flipped": "لا تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند."
+ },
+ {
+  "original": "في مناخ الشرق الأوسط الدافئ، لم يكن للمنزل أهميّة كبيرة.",
+  "edit_type": "antonym",
+  "flipped": "في مناخ الشرق الأوسط البارد، لم يكن للمنزل أهميّة كبيرة."
+ },
+ {
+  "original": "تكون النباتات في أفضل أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\".",
+  "edit_type": "antonym",
+  "flipped": "تكون النباتات في أسوأ أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\"."
+ },
+ {
+  "original": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 ميليمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري.",
+  "edit_type": "number",
+  "flipped": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 سنتيمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري."
+ },
+ {
+  "original": "يعمل معيار 802.11n اللاسلكي على ترددي 2.4 جيغاهرتز و5.0 جيغاهرتز.",
+  "edit_type": "number",
+  "flipped": "يعمل معيار 802.11n اللاسلكي على ترددي 1.4 جيغاهرتز و5.0 جيغاهرتز."
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0220",
+  "edit_type": "antonym",
+  "original": "تشمل العقوبات الدولية منع شراء طائرات جديدة.",
+  "english": "International sanctions have meant that new aircraft cannot be purchased."
+ },
+ {
+  "id": "devtest-0871",
+  "edit_type": "number",
+  "original": "تحذيرات السفر هي مجرد ملخصٍ للوضعِ السياسيِّ في بلد ما.",
+  "english": "Advisories are merely a brief summary of the political situation in one country."
+ },
+ {
+  "id": "devtest-0603",
+  "edit_type": "negation",
+  "original": "يمكن فقط نقل الطفرات في خلايا الخط الجرثومي إلى الأطفال، بينما يمكن أن تسبب الطفرات في أماكن أخرى موت الخلايا أو السرطان.",
+  "english": "Only mutations in germ-line cells can be passed on to children, while mutations elsewhere can cause cell-death or cancer."
+ },
+ {
+  "id": "devtest-0845",
+  "edit_type": "number",
+  "original": "أولاً، يرتدي معظم الخيالين أحذية ركوب الخيل ذات الكعب والنعل الناعم الضيق للغاية.",
+  "english": "First, most riders wear riding boots with a heel and a smooth, quite narrow, sole."
+ },
+ {
+  "id": "devtest-0429",
+  "edit_type": "number",
+  "original": "وبحلول عام 1976، تمت استعادة ثلاثين في المائة من ماتشو بيتشو واستمرت أعمال الترميم حتى اليوم.",
+  "english": "By 1976, thirty percent of Machu Picchu had been restored and restoration continues till today."
+ },
+ {
+  "id": "devtest-0593",
+  "edit_type": "negation",
+  "original": "ركّز علماء الطبيعة والفلاسفة على النصوص القديمة و، بصورة خاصّة، على الإنجيل باللغة اللاتينيّة.",
+  "english": "Naturalists and philosophers focused on classical texts and, in particular, on the Bible in Latin."
+ },
+ {
+  "id": "devtest-0281",
+  "edit_type": "number",
+  "original": "بالرغم من تواجد ثلاثة أشخاص داخل البيت عند اصطدام السيارة به، إلا أنه لم يصب أحدٌ منهم.",
+  "english": "Although three people were inside the house when the car impacted it, none of them were hurt."
+ },
+ {
+  "id": "devtest-0461",
+  "edit_type": "number",
+  "original": "وفي الحقيقة، فليس من السهل العثور عليه على الإطلاق حتى لو كنت تعلم بوجوده. فبمجرد الدخول إلى الكهف ، تصبح في عزلةٍ تامةٍ.",
+  "english": "In fact, it is not easy to find at all even if one knew it existed. Once inside the cave, it is a total isolation."
+ },
+ {
+  "id": "devtest-0504",
+  "edit_type": "negation",
+  "original": "تمّ حبسُ بعضِ الأطفال الضّالين من قبل أشخاصٍ (عادةً والديهم)؛ في بعضِ الحالات، كان هذا التّخلي عن الطّفل بسبب رفض الوالدين لإعاقة الطّفل العقليّة أو الجسديّة الشديدة، ويطلق على هؤلاء الأطفال اسم \"الوحشي\" أو البريّ.",
+  "english": "Such children are called \"feral\" or wild. Some feral children have been confined by people (usually their own parents); in some cases this child abandonment was due to the parents' rejection of a child's severe intellectual or physical impairment."
+ },
+ {
+  "id": "devtest-0676",
+  "edit_type": "antonym",
+  "original": "يسمح لنا ظهور التقنيات الجديدة برؤية تركيبات وعمليات الدماغ و إجراء أبحاث عليها فيها بشكل لم يسبق له مثيل.",
+  "english": "The rise of new technologies allows us to see and investigate brain structures and processes never seen before."
+ },
+ {
+  "id": "devtest-0656",
+  "edit_type": "negation",
+  "original": "تبحث هذه النظريات في الشيء الذي يجعل بعض الأشخاص يريدون الأشياء التي يفعلونها والأشياء في بيئتهم المحيطة التي تجعلهم يفعلون أو لا يفعلون أشياء معينة.",
+  "english": "These theories look at what it is about certain people that make them want the things that they do and what things in their environment will make them do or not do certain things."
+ },
+ {
+  "id": "devtest-0717",
+  "edit_type": "negation",
+  "original": "إلى جانب صعوبة الوصول إليها نسبياً، أصبحت \"تمبوكتو\" تُستخدم كمجاز للأراضي الغريبة البعيدة.",
+  "english": "Combined with its relative inaccessibility, \"Timbuktu\" has come to be used as a metaphor for exotic, distant lands."
+ },
+ {
+  "id": "devtest-0812",
+  "edit_type": "number",
+  "original": "ستقام دورة الألعاب الأولمبية للمعاقين في الفترة من 24 أغسطس إلى 5 سبتمبر عام 2021، وستقام بعض أحداث الدورة في مواقع أخرى في أنحاء مختلفة من اليابان.",
+  "english": "The Paralympics will take place from 24 August to 5 September 2021. Some events will be held in other locations throughout Japan."
+ },
+ {
+  "id": "devtest-0365",
+  "edit_type": "negation",
+  "original": "قطيع الأسود يعمل مثل قطيع الذئاب أو الكلاب، والمفاجئ أن الحيوانات مشابهة للأسد (لكن ليس القطط الكبيرة الأخرى) في السلوك ومميتة جداً لفرائسها.",
+  "english": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions (but not other big cats) in behavior, and also very deadly to their prey."
+ },
+ {
+  "id": "devtest-0084",
+  "edit_type": "number",
+  "original": "ينسكِب الماء من فوق السدّ في جزء بعرض 100 قدم.",
+  "english": "Water is spilling over the levee in a section 100 feet wide."
+ },
+ {
+  "id": "devtest-0332",
+  "edit_type": "number",
+  "original": "بدأ كومو، 53 عام حكمه في وقت مبكر هذا العام ووقع مشروع قانون الشهر الماضي يشرع الزواج من نفس الجنس.",
+  "english": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage."
+ },
+ {
+  "id": "devtest-0877",
+  "edit_type": "negation",
+  "original": "يُنصح المسافرون بشدة أن يلّموا بأي مخاطر لوقوع أحداث طقس قاسية في الأماكن التي يزورونها لما لذلك من تأثير على خطط سفرهم.",
+  "english": "Travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans."
+ },
+ {
+  "id": "devtest-0118",
+  "edit_type": "number",
+  "original": "أصدر أكثر من 1,000 طابع للسويد و28 دولة أخرى.",
+  "english": "He produced over 1,000 stamps for Sweden and 28 other countries."
+ },
+ {
+  "id": "devtest-0498",
+  "edit_type": "antonym",
+  "original": "عمل معظم المزارعين، تاريخياً، في زراعة الكفاف، ولا تزال هذه هي الحال قائمة في العديد من الدول النامية.",
+  "english": "Historically most farmers were engaged in subsistence agriculture and this is still the case in many developing nations."
+ },
+ {
+  "id": "devtest-0893",
+  "edit_type": "negation",
+  "original": "تحدث صدمة العودة إلى الوطن الأم أسرع من الصدمة الثقافية (تقصر مرحلة شهر العسل)، وتستمر لفترة أطول، ويمكن أن تكون أكثر حدة.",
+  "english": "Re-entry shock comes on sooner than culture shock (there's less of a honeymoon phase), lasts longer, and can be more severe."
+ },
+ {
+  "id": "devtest-0645",
+  "edit_type": "antonym",
+  "original": "يكتب الناس الآن رسائل على شاشات الكمبيوتر، دون الاحتياج إلى استخدام المباراة.",
+  "english": "People now write messages on computer screens, never having to come close to a sharpener."
+ },
+ {
+  "id": "devtest-0343",
+  "edit_type": "antonym",
+  "original": "يمكن جعلها رقيقة للغاية، وإلصاقها على معدن آخر. ويمكن أن يكون رقيقاً لدرجة أنه كان يستخدم أحياناً لتزيين الصور المرسومة يدوياً في كتبٍ تدعى \"المخطوطات المضيئة\".",
+  "english": "It can be made very thin, and stuck onto other metal. It can be made so thin that it was sometimes used to decorate the hand-painted pictures in books called \"illuminated manuscripts\"."
+ },
+ {
+  "id": "devtest-0194",
+  "edit_type": "negation",
+  "original": "قررت باكمان، التي فازت في استفتاء آميس سترو في أغسطس، إنهاء حملتها الانتخابية.",
+  "english": "Bachmann, who won the Ames Straw Poll in August, decided to end her campaign."
+ },
+ {
+  "id": "devtest-0248",
+  "edit_type": "number",
+  "original": "قال أرماند فرساتشي:\"لقد فقدت أختي وصديقتها، وفي طريقي كان هناك شخصان قعيدان على كرسي متحرك، كان الناس يقفزون ويدفعونهم،\"",
+  "english": "I lost my sister and her friend, and on my way there were two disabled people in wheelchairs, people just jumping over and pushing them,\" Armand Versace said."
+ },
+ {
+  "id": "devtest-0016",
+  "edit_type": "negation",
+  "original": "لدى الولايات المتحدة الأمريكية للجمباز و اللجنة الأولمبية الأمريكية نفس الهدف — وهو جعل رياضة الجمباز وغيرها، آمنةً قدر الإمكان للرياضيين لتحقيق أحلامهم في بيئة آمنة وإيجابية وقوية.",
+  "english": "USA Gymnastics and the USOC have the same goal — making the sport of gymnastics, and others, as safe as possible for athletes to follow their dreams in a safe, positive and empowered environment."
+ },
+ {
+  "id": "devtest-0749",
+  "edit_type": "number",
+  "original": "منذ تأسيس أسونسيون عام 1537، تمكنت باراغواي من الحفاظ على الكثير من طابعها الأصلي وهويته.",
+  "english": "Since the foundation of Asunción in 1537, Paraguay has managed to keep a lot of its indigenous character and identity."
+ },
+ {
+  "id": "devtest-0277",
+  "edit_type": "antonym",
+  "original": "استعادت شرطة مدهيا برديش الحاسوب والهاتف المحمولين المسروقين.",
+  "english": "The Madhya Pradesh Police recovered the stolen laptop and mobile phone."
+ },
+ {
+  "id": "devtest-0119",
+  "edit_type": "number",
+  "original": "تتميز أعماله بجودة وتفاصيل مميزة لدرجة جعلته أحد \"الأسماء المعروفة\" القليلة للغاية بين هواة جمع الطوابع. تخصص البعض في جمع أعماله فقط.",
+  "english": "His work is of such recognized quality and detail that he is one of the very few \"household names\" among philatelists. Some specialize in collecting his work alone."
+ },
+ {
+  "id": "devtest-0858",
+  "edit_type": "number",
+  "original": "وبالرغم من ذلك، فإن منطقة شنغن تعمل إلى حد ما كدولة واحدة في هذا الشأن.",
+  "english": "The Schengen zone, however, works somewhat like one country in this respect."
+ },
+ {
+  "id": "devtest-0225",
+  "edit_type": "number",
+  "original": "كان مقرراً لفريق موسيقى الروك القيام بجولة في كلٍ من الولايات المتحدة الأمريكية وكندا إلى يوم 16 سبتمبر/أيلول.",
+  "english": "The rock band was due to tour the United States and Canada until September 16."
+ },
+ {
+  "id": "devtest-0380",
+  "edit_type": "antonym",
+  "original": "نصنع بيوتنا وملابسنا من النباتات . معظم الطعام الذي نتناوله من النباتات كذلك. بدون النباتات، لا يمكن للحيوانات البقاء.",
+  "english": "We make our houses from plants and make clothes from plants. Most foods that we eat are plants. Without plants, animals could not survive."
+ },
+ {
+  "id": "devtest-0813",
+  "edit_type": "number",
+  "original": "بعد استضافة مدينة طوكيو الألعاب الأولمبية عام 1964، ستصبح المدينة الآسيوية الوحيدة التي استضافت دورة الألعاب الأولمبية الصيفية مرتين.",
+  "english": "Tokyo will be the only Asian city to have hosted two summer Olympics, having hosted the games in 1964."
+ },
+ {
+  "id": "devtest-0174",
+  "edit_type": "number",
+  "original": "وصف أحد المراقبين مدينة بيشكيك بأنها تغرق في حالة من \"فقدان السيطرة\"، حيث تجولت عصابات من الناس في الطرقات وقاموا بنهب مخازن السلع الاستهلاكية.",
+  "english": "Bishkek was described as sinking into a state of \"anarchy\" by one observer, as gangs of people roamed the streets and plundered stores of consumer goods."
+ },
+ {
+  "id": "devtest-0900",
+  "edit_type": "negation",
+  "original": "يمكنك أن تسمع صوت السيّاح والبائعين هنا دائماً عادةً. فقصة الصوت والضوء تشبه قصة كتابٍ.",
+  "english": "Usually you always here the sound of tourists and vendors. The story of the sound and light is just like a story book."
+ },
+ {
+  "id": "devtest-0436",
+  "edit_type": "negation",
+  "original": "يذكر أن أكثر مكان مؤثر للموضوع الرئيسي هو عند تقاطع الخطوط التي تقسم الصورة إلى أثلاث عمودياً وأفقياً (انظر المثال).",
+  "english": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally (see example)."
+ },
+ {
+  "id": "devtest-0949",
+  "edit_type": "number",
+  "original": "تسافر حافلة \"سكوترب 403\" بانتظام إلى \"سينترا\"، وتتوقف في \"كابو دا روكا\".",
+  "english": "Scotturb Bus 403 travels regularly to Sintra, stopping at Cabo da Roca."
+ },
+ {
+  "id": "devtest-0963",
+  "edit_type": "antonym",
+  "original": "تمتلك مجموعة كبيرة ومتنوعة من المجتمعات النباتية، بسبب نطاق المناخات المحلية، وأنواع التربة المختلفة، ومستويات الارتفاع المتفاوتة.",
+  "english": "It has a notably wide variety of plant communities, due to its range of microclimates, differing soils and varying levels of altitude."
+ },
+ {
+  "id": "devtest-0801",
+  "edit_type": "negation",
+  "original": "تُقدِم بعض الأماكن مشروبات كحولية مجانًا، ولكن يعيق السُكْر الحُكم الصحيح على الأمور ويعلم جميع المقامرين الجيدين أهمية أن يبقى المقامر واعيًا.",
+  "english": "Some venues offer alcoholic beverages on the house. However, drunkenness impairs judgement, and all good gamblers know the importance of staying sober."
+ },
+ {
+  "id": "devtest-0149",
+  "edit_type": "antonym",
+  "original": "تُواجَه جهود البحث عن موقع التحطم بسوء الأحوال الجوية والتضاريس القاسية.",
+  "english": "Efforts to search for the crash site are being met by bad weather and harsh terrain."
+ },
+ {
+  "id": "devtest-0714",
+  "edit_type": "negation",
+  "original": "إن أي زيارات خارج \"غوما\" يجب البحث عنها لفهم حالة القتال المستمر في مقاطعة شمال \"كيفو\"، في حين أن \"غوما\" آمنة بشكل معقول.",
+  "english": "While Goma is reasonably safe, any visits outside of Goma should be researched to understand the state of the fighting that persists in the North Kivu province."
+ },
+ {
+  "id": "devtest-0224",
+  "edit_type": "antonym",
+  "original": "قامت فرقة إيروشميث بإلغاء باقي حفلاتهم في جولتهم الموسيقية.",
+  "english": "Aerosmith have cancelled their remaining concerts on their tour."
+ }
+]
