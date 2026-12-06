@@ -51,7 +51,7 @@ Triplet accuracy by direction (query language → candidate language):
 | Test set, first 30 sentences per language | Complete |
 | Test set, 150 sentences per language | In progress |
 | Baseline evaluation of LaBSE and multilingual-E5 | Complete for the first 30 sentences |
-| Training data | Not started |
+| Training data | In progress |
 | Fine-tuning and transfer experiments | Not started |
 | Slides, video, process document | Not started |
 
@@ -149,6 +149,8 @@ scripts/
   request_flip_drafts.py    sends the prompts to the Gemini API
   import_flip_drafts.py     loads drafted flips for review
   promote_flip_drafts.py    moves reviewed drafts into the test set
+  make_train_prompts.py     writes prompts for drafting training flips
+  build_train_flips.py      filters drafted training flips and writes data/train/
   sanity_retrieval.py       translation retrieval check
   baseline_triplets.py      baseline triplet accuracy
   plot_baseline.py          plots the baseline results
