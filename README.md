@@ -115,7 +115,10 @@ python scripts/promote_flip_drafts.py --lang tir_Ethi   # after review: move dra
    prompts to `prompts/test_flips/`. The edit type depends only on the English sentence, so
    a sentence receives the same edit type in both languages.
 2. Submit each prompt to the model and save its JSON answer in `drafts/answers/`, in a file
-   whose name starts with the language code, for example `tir_Ethi_batch1.json`.
+   whose name starts with the language code, for example `tir_Ethi_batch1.json`. This can be
+   done by hand or with `python scripts/request_flip_drafts.py`, which calls the Gemini API.
+   The script reads the key from the `GEMINI_API_KEY` environment variable or from a `.env`
+   file in the repository root, and records every call in `prompts/test_flips/api_log.jsonl`.
 3. `import_flip_drafts.py` writes `drafts/flips_<lang>.csv`. Existing flips are not changed,
    and drafts are marked `draft` in the `notes` column.
 4. A native speaker reads every draft on the review page and corrects or clears rows in
@@ -139,6 +142,7 @@ scripts/
   make_flip_templates.py    generates the CSV templates in data/test/
   check_flips.py            validates the flipped sentences
   make_flip_prompts.py      writes prompts for drafting new flips
+  request_flip_drafts.py    sends the prompts to the Gemini API
   import_flip_drafts.py     loads drafted flips for review
   promote_flip_drafts.py    moves reviewed drafts into the test set
   sanity_retrieval.py       translation retrieval check
