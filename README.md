@@ -49,7 +49,7 @@ Triplet accuracy by direction (query language → candidate language):
 | --- | --- |
 | Proposal | Submitted |
 | Test set, first 30 sentences per language | Complete |
-| Test set, 150 sentences per language | Planned |
+| Test set, 150 sentences per language | In progress |
 | Baseline evaluation of LaBSE and multilingual-E5 | Complete for the first 30 sentences |
 | Training data | Not started |
 | Fine-tuning and transfer experiments | Not started |
@@ -107,7 +107,8 @@ New flips can be drafted by a language model and then reviewed by a native speak
 ```bash
 python scripts/make_flip_prompts.py      # write prompts for the rows without a flip
 python scripts/import_flip_drafts.py     # load the model's answers into drafts/
-python scripts/check_flips.py --flips-dir drafts --html-dir drafts/review
+python scripts/check_flips.py --flips-dir drafts --html-dir drafts/review --drafts-only
+python scripts/promote_flip_drafts.py --lang tir_Ethi   # after review: move drafts into data/test/
 ```
 
 1. `make_flip_prompts.py` assigns an edit type to each remaining sentence and writes the
@@ -117,7 +118,10 @@ python scripts/check_flips.py --flips-dir drafts --html-dir drafts/review
    whose name starts with the language code, for example `tir_Ethi_batch1.json`.
 3. `import_flip_drafts.py` writes `drafts/flips_<lang>.csv`. Existing flips are not changed,
    and drafts are marked `draft` in the `notes` column.
-4. Review the drafts, correct or clear rows as needed, and copy the file to `data/test/`.
+4. A native speaker reads every draft on the review page and corrects or clears rows in
+   `drafts/flips_<lang>.csv`.
+5. `promote_flip_drafts.py` validates the reviewed file, writes it to `data/test/` and marks
+   the new rows `model draft, reviewed` in the `notes` column.
 
 ## Repository structure
 
@@ -136,6 +140,7 @@ scripts/
   check_flips.py            validates the flipped sentences
   make_flip_prompts.py      writes prompts for drafting new flips
   import_flip_drafts.py     loads drafted flips for review
+  promote_flip_drafts.py    moves reviewed drafts into the test set
   sanity_retrieval.py       translation retrieval check
   baseline_triplets.py      baseline triplet accuracy
   plot_baseline.py          plots the baseline results

@@ -14,8 +14,8 @@ never changed. Drafts are marked "draft" in the notes column.
 Review the drafts before using them:
     python scripts/check_flips.py --flips-dir drafts --html-dir drafts/review
 
-Correct or clear rows in drafts/flips_<lang>.csv, then copy the file over
-data/test/flips_<lang>.csv.
+Correct or clear rows in drafts/flips_<lang>.csv, then move them into the test
+set with scripts/promote_flip_drafts.py.
 """
 
 import argparse
