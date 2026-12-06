@@ -126,6 +126,9 @@ python scripts/promote_flip_drafts.py --lang tir_Ethi   # after review: move dra
 5. `promote_flip_drafts.py` validates the reviewed file, writes it to `data/test/` and marks
    the new rows `model draft, reviewed` in the `notes` column.
 
+Drafts that are shared for review before they enter the test set are kept in
+`pending_review/`, which has its own instructions.
+
 ## Repository structure
 
 ```
@@ -134,6 +137,7 @@ requirements.txt
 data/
   test/                     flipped test sentences, one CSV per language
   flores/                   FLORES-200 sentences (downloaded, not tracked)
+pending_review/             drafted flips awaiting review by a native speaker
 prompts/
   test_flips/               prompts used to draft test flips
 scripts/

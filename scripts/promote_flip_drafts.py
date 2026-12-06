@@ -2,6 +2,7 @@
 
 Usage:
     python scripts/promote_flip_drafts.py --lang tir_Ethi
+    python scripts/promote_flip_drafts.py --lang arb_Arab --drafts-dir pending_review
 
 Run this only after a native speaker has read every draft in
 drafts/flips_<lang>.csv. The script:
@@ -10,8 +11,9 @@ drafts/flips_<lang>.csv. The script:
   2. stops if a flip that is already in the test set was changed;
   3. copies the file to data/test/flips_<lang>.csv, with the note "draft"
      replaced by "model draft, reviewed";
-  4. moves the answer files that were used to drafts/answers/done/, so they
-     are not imported again, and removes the draft file.
+  4. moves the answer files that were used to <drafts dir>/answers/done/, so
+     they are not imported again, and removes the draft file and its review
+     page.
 """
 
 import argparse
@@ -70,16 +72,25 @@ def main():
             writer.writerows({c: d.get(c, "") for c in COLUMNS} for d in drafts)
 
         answers_dir = args.drafts_dir / "answers"
-        done_dir = answers_dir / "done"
-        done_dir.mkdir(parents=True, exist_ok=True)
-        used = [p for p in answers_dir.iterdir() if p.is_file() and p.name.startswith(lang)]
-        for path in used:
-            path.rename(done_dir / path.name)
+        used = []
+        if answers_dir.exists():
+            done_dir = answers_dir / "done"
+            done_dir.mkdir(exist_ok=True)
+            used = [p for p in answers_dir.iterdir() if p.is_file() and p.name.startswith(lang)]
+            for path in used:
+                path.rename(done_dir / path.name)
         draft_path.unlink()
+        for page in (
+            args.drafts_dir / f"review_{lang}.html",
+            args.drafts_dir / "review" / f"review_{lang}.html",
+        ):
+            if page.exists():
+                page.unlink()
 
         total = sum(bool((d["flipped"] or "").strip()) for d in drafts)
         print(f"{lang}: {added} reviewed drafts added, {total} flips in {test_path}")
-        print(f"    moved {len(used)} answer files to {done_dir}")
+        if used:
+            print(f"    moved {len(used)} answer files to {answers_dir / 'done'}")
 
 
 if __name__ == "__main__":
