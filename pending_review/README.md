@@ -6,8 +6,10 @@ the test set, and the evaluation scripts do not read this folder.
 
 | File | Content |
 | --- | --- |
-| `flips_arb_Arab.csv` | 159 Arabic drafts, marked `draft` in the `notes` column, together with the 30 reviewed flips |
-| `review_arb_Arab.html` | the 159 drafts, with each change highlighted |
+| `flips_arb_Arab.csv` | 45 Arabic drafts in rows 152 to 201, marked `draft` in the `notes` column, together with the 149 reviewed flips |
+| `review_arb_Arab.html` | the 45 drafts, with each change highlighted |
+
+The drafts cover only sentences that have no flip in `data/test/flips_arb_Arab.csv`.
 
 ## Review
 
@@ -21,7 +23,7 @@ the test set, and the evaluation scripts do not read this folder.
    - correct the sentence in the `flipped` cell, or
    - clear the `flipped` cell to drop the sentence.
 
-   If only the label is wrong, correct `edit_type`. Leave the other columns and the 30
+   If only the label is wrong, correct `edit_type`. Leave the other columns and the 149
    reviewed rows unchanged, and save the file as CSV (UTF-8).
 4. Commit and push the corrected file.
 
@@ -29,22 +31,22 @@ the test set, and the evaluation scripts do not read this folder.
 
 - `negation`: a negative word was added or removed (لا، لم، لن، ليس، غير، عدم، ما).
 - `antonym`: a word was replaced by its opposite. Swaps of quantity words, such as
-  "many" to "few", belong here.
+  "some" to "all", belong here.
 - `number`: a number or a unit was changed.
 
 ## Notes on the Arabic drafts
 
-- Negation with لم also changes the form of the verb, for example أكد to لم يؤكد. This is
+- Negation with لم also changes the form of the verb, for example كان to لم يكن. This is
   expected.
 - Rows with an unusual change, worth reading first:
   - 158: the model changed the gender of the new adjective.
-  - 44 and 120: the number is changed through the dual form.
-  - 45 and 88: "one" was changed to "second".
   - 164 and 193: "most" was changed to "half", and "one" to "most".
-  - 106: "there" was changed to "here".
-- Rows 49, 125 and 188 were relabelled from `number` to `antonym` because a quantity word
-  was swapped, not a number.
-- The model declined 11 sentences. Their `flipped` cell is empty and can stay empty.
+  - 175: a unit was changed, "feet" to "metres".
+- Row 188 was relabelled from `number` to `antonym` because a quantity word was swapped,
+  not a number.
+- The model declined five sentences (rows 156, 162, 168, 184 and 189). Their `flipped` cell
+  is empty and can stay empty.
+- Row 99 was left empty on purpose and stays empty.
 
 ## After the review
 

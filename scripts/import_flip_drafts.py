@@ -10,7 +10,8 @@ example tir_Ethi_batch1.json. Text around the JSON array is ignored.
 
 Writes drafts/flips_<lang>.csv: a copy of data/test/flips_<lang>.csv in which
 the empty rows are filled with the drafts. Rows that already have a flip are
-never changed. Drafts are marked "draft" in the notes column. The draft file of
+never changed, and neither are rows that were left empty on purpose (no flip,
+but a note). Drafts are marked "draft" in the notes column. The draft file of
 each selected language is written from scratch, so corrections made in an
 earlier draft file are lost; use --lang to leave the other language alone.
 
@@ -77,6 +78,8 @@ def main():
                     skipped.append(f"{path.name}: unknown id '{row_id}'")
                 elif (row["flipped"] or "").strip():
                     skipped.append(f"{row_id}: already has a flip, left unchanged")
+                elif (row["notes"] or "").strip():
+                    skipped.append(f"{row_id}: left empty on purpose (it has a note), left unchanged")
                 elif not flipped:
                     skipped.append(f"{row_id}: no flip returned ({note or 'no reason given'})")
                 elif flipped == row["original"].strip():
