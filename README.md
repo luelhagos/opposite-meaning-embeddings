@@ -16,9 +16,10 @@ correction learned in one language transfers to the other.
    the query. We report triplet accuracy, the share of correct decisions. Chance level is 50%.
 3. **Models.** LaBSE and multilingual-E5 (base), evaluated without modification. Arabic is
    among their training languages; Tigrinya is not.
-4. **Fine-tuning.** One model is fine-tuned with a contrastive objective that uses flipped
-   sentences as hard negatives. Four training conditions are compared: Arabic only,
-   Tigrinya only, both languages, and a control without flipped sentences.
+4. **Fine-tuning.** multilingual-E5 is fine-tuned with a contrastive objective that uses
+   flipped sentences as hard negatives. The training conditions are Arabic only, Tigrinya
+   only, both languages, and negation flips only. Each is compared with a control that is
+   trained on the same sentences with a random sentence in place of the flipped one.
 5. **Transfer.** We evaluate whether training on one language improves accuracy on the other.
 
 ## Preliminary results
@@ -52,7 +53,7 @@ Triplet accuracy by direction (query language → candidate language):
 | Test set, 150 sentences per language | In progress |
 | Baseline evaluation of LaBSE and multilingual-E5 | Complete for the first 30 sentences |
 | Training data | In progress |
-| Fine-tuning and transfer experiments | Not started |
+| Fine-tuning and transfer experiments | In progress |
 | Slides, video, process document | Not started |
 
 ## Installation
@@ -78,6 +79,49 @@ python scripts/plot_baseline.py        # plot the triplet accuracy results
 ```
 
 Each result file records the model, random seed, settings and library versions.
+
+## Fine-tuning
+
+Fine-tuning requires a GPU. One run trains a model and a second command scores it:
+
+```bash
+python scripts/train.py --run both --seed 0
+python scripts/evaluate_run.py --model-dir models/both_seed0
+```
+
+| Run | Training data |
+| --- | --- |
+| `arabic` | Arabic flips |
+| `tigrinya` | Tigrinya flips |
+| `both` | flips in both languages |
+| `negation` | negation flips only, both languages |
+| `control` | both languages, random negatives instead of flips |
+| `control_arabic` | Arabic, random negatives |
+| `control_tigrinya` | Tigrinya, random negatives |
+
+Each training example consists of an English sentence, its Tigrinya or Arabic translation,
+and a negative: the flipped sentence, or in a control run a random sentence of the same
+language. 100 training sentences are held out of every run, and triplet accuracy on their
+flips is reported before and after training as a validation score.
+
+`train.py` reads only the FLORES dev split and stops if a test id or a test sentence appears
+in its data. `evaluate_run.py` reports triplet accuracy on the test set with the same code
+as the baseline, and translation retrieval accuracy as a check that fine-tuning did not
+weaken general cross-lingual matching.
+
+To run every condition with three seeds:
+
+```bash
+for run in arabic tigrinya both negation control control_arabic control_tigrinya; do
+  for seed in 0 1 2; do
+    python scripts/train.py --run $run --seed $seed
+    python scripts/evaluate_run.py --model-dir models/${run}_seed${seed}
+  done
+done
+```
+
+Models are saved to `models/`, which is not tracked. Results are written to
+`results/train_<run>_seed<seed>.json` and `results/eval_<run>_seed<seed>.json`.
 
 ## Extending the test set
 
@@ -151,6 +195,8 @@ scripts/
   promote_flip_drafts.py    moves reviewed drafts into the test set
   make_train_prompts.py     writes prompts for drafting training flips
   build_train_flips.py      filters drafted training flips and writes data/train/
+  train.py                  fine-tunes a model on the training flips
+  evaluate_run.py           scores a fine-tuned model on the test set
   sanity_retrieval.py       translation retrieval check
   baseline_triplets.py      baseline triplet accuracy
   plot_baseline.py          plots the baseline results
