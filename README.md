@@ -248,8 +248,9 @@ seeds, are in [`results/summary.md`](results/summary.md).
   test sentences; the variation between seeds is reported separately in
   `results/summary.md`.
 - Only multilingual-E5 (base) was fine-tuned. LaBSE serves as a second baseline.
-- The training flips were drafted by a language model and filtered automatically. A random
-  sample was reviewed by a native speaker (see [Data](#data)).
+- The training flips were drafted by a language model and filtered automatically. Only a
+  random sample of 50 per language was read by a native speaker, who judged none of the
+  Tigrinya and two of the Arabic flips wrong (see [Data](#data)).
 - The condition trained on negation flips alone has no control of the same size. It is
   compared with the control trained on both languages.
 - The edit type of a sentence can differ between the two languages (60 of the 183 sentences
@@ -368,19 +369,27 @@ CC BY-SA 4.0.
 | Folder | FLORES split | Tigrinya flips | Arabic flips | Review |
 | --- | --- | --- | --- | --- |
 | `data/test/` | devtest | 185 | 194 | every flip written or checked by a native speaker |
-| `data/train/` | dev | 2,212 | 2,213 | drafted by a language model and filtered automatically; a random sample is reviewed |
+| `data/train/` | dev | 2,212 | 2,213 | drafted by a language model and filtered automatically; a random sample of 50 per language read by a native speaker |
 
 Test set by edit type: Tigrinya 63 negation, 73 antonym and 49 number; Arabic 72 negation,
 77 antonym and 45 number. 183 sentences have a flip in both languages. One candidate
 sentence, `devtest-0458`, is deliberately excluded from both languages. The training files
 hold up to three flips per sentence, one per edit type.
 
-Sample review of the training flips, 50 random flips per language read by a native speaker:
+The training flips were not read one by one. To estimate their error rate, a native speaker
+read a random sample of 50 flips per language. A flip was judged wrong if the flipped
+sentence was unnatural, if more than the marked part had changed, or if the meaning had not
+changed.
 
-| Language | Flips judged wrong |
-| --- | --- |
-| Tigrinya | 0 of 50 |
-| Arabic | review in progress |
+| Language | Flips judged wrong | Estimated error rate | 95% Wilson interval |
+| --- | --- | --- | --- |
+| Tigrinya | 0 of 50 | 0% | 0.0% to 7.1% |
+| Arabic | 2 of 50 | 4% | 1.1% to 13.5% |
+
+The two Arabic flips judged wrong are an antonym substitution (`dev-0591`) and a number
+change (`dev-0577`); both were judged unnatural Arabic. The training files were not
+corrected after the review, so they remain the data on which the reported models were
+trained. The reviewed sample pages are kept in `data/train/review/`.
 
 A flip may involve more than one word where the grammar requires it, most often when
 negation adds a particle (Arabic) or replaces a two-word verb form (Tigrinya). This applies
@@ -433,9 +442,6 @@ python scripts/promote_flip_drafts.py --lang tir_Ethi   # after review: move dra
 5. `promote_flip_drafts.py` validates the reviewed file, writes it to `data/test/` and marks
    the new rows `model draft, reviewed` in the `notes` column.
 
-Drafts and samples that are shared for review are kept in `pending_review/`, which has
-its own instructions.
-
 ## Repository structure
 
 ```
@@ -444,8 +450,8 @@ requirements.txt
 data/
   test/                     flipped test sentences, one CSV per language
   train/                    training flips, one JSONL file per language
+    review/                 samples of the training flips that were read by native speakers
   flores/                   FLORES-200 sentences (downloaded, not tracked)
-pending_review/             samples of drafted flips awaiting review by a native speaker
 prompts/
   test_flips/               prompts used to draft test flips
   train_flips/              prompts used to draft training flips
@@ -487,7 +493,7 @@ results/
 | Proposal | Submitted |
 | Test set | Complete: 185 Tigrinya and 194 Arabic sentences |
 | Baseline evaluation of LaBSE and multilingual-E5 | Complete |
-| Training data | Complete; review of the Arabic sample in progress |
+| Training data | Complete: 2,212 Tigrinya and 2,213 Arabic flips, with a sample of 50 per language reviewed |
 | Fine-tuning and transfer experiments | Complete: seven conditions, three seeds each |
 | Report, slides, video and process document | Not started |
 

@@ -2,7 +2,7 @@
 
 Usage:
     python scripts/promote_flip_drafts.py --lang tir_Ethi
-    python scripts/promote_flip_drafts.py --lang arb_Arab --drafts-dir pending_review
+    python scripts/promote_flip_drafts.py --lang arb_Arab --drafts-dir path/to/reviewed_drafts
 
 Run this only after a native speaker has read every draft in
 drafts/flips_<lang>.csv. The script:
