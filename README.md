@@ -57,6 +57,60 @@ Accuracy by edit type, with an English query:
   translation retrieval over 1,012 FLORES sentences, top-1 accuracy for Tigrinya → English
   is 79% for LaBSE and 89% for multilingual-E5. Both reach 100% for Arabic → English.
 
+## Fine-tuning results
+
+multilingual-E5 was fine-tuned in seven conditions with three seeds each. Triplet accuracy
+on the test set, as the mean over the seeds:
+
+| Training data | All questions | English → Tigrinya | Arabic → Tigrinya | English → Arabic | Tigrinya → Arabic |
+| --- | --- | --- | --- | --- | --- |
+| Baseline, no fine-tuning | 83.8% | 81.6% | 78.9% | 93.3% | 80.9% |
+| Tigrinya flips | 87.5% | 84.7% | 83.6% | 96.2% | 85.2% |
+| Arabic flips | 88.8% | 86.5% | 84.3% | 96.7% | 87.3% |
+| Flips in both languages | 88.4% | 86.5% | 85.2% | 95.7% | 85.9% |
+| Negation flips only, both languages | 88.0% | 84.1% | 84.7% | 96.2% | 86.4% |
+| Control, Tigrinya | 87.1% | 82.9% | 84.3% | 95.0% | 85.9% |
+| Control, Arabic | 85.2% | 80.9% | 81.4% | 95.0% | 83.2% |
+| Control, both languages | 86.5% | 81.1% | 82.3% | 95.2% | 86.9% |
+
+![Triplet accuracy by direction for each run and its control](results/runs_by_direction.png)
+
+Paired differences over all 758 test questions, in percentage points, with a 95% interval
+from resampling the test sentences:
+
+| Trained with flips on | Against the baseline | Against its control |
+| --- | --- | --- |
+| Tigrinya | +3.7 [+1.2, +6.3] | +0.4 [-1.5, +2.2] |
+| Arabic | +5.0 [+2.5, +7.6] | +3.6 [+1.0, +6.2] |
+| Both languages | +4.6 [+2.1, +7.2] | +1.9 [-0.1, +4.0] |
+| Both languages, negation only | +4.2 [+1.7, +6.6] | +1.5 [-0.2, +3.1] |
+
+![Paired differences against the baseline and against the control](results/runs_differences.png)
+
+- Every model trained with flips is more accurate than the baseline, by 3.7 to 5.0
+  percentage points over all questions.
+- The controls, which see the same sentences with a random sentence in place of the flip,
+  also improve, by 1.5 to 3.3 points. Part of the gain therefore comes from fine-tuning on
+  translation pairs and not from the flips.
+- The flips add a clear gain over the control for Arabic training sentences
+  (+3.6 [+1.0, +6.2]). For both languages the gain is smaller and its interval includes
+  zero (+1.9 [-0.1, +4.0]). For Tigrinya there is none (+0.4 [-1.5, +2.2]).
+- Training on Arabic flips alone raises accuracy on Tigrinya candidates from
+  81.6% to 86.5% with an English query, at least as much as training on Tigrinya flips
+  (84.7%). The Arabic control does not (80.9%).
+- Training on negation flips alone raises negation accuracy from 93.3% to 98.4%.
+  Its accuracy on antonyms (76.1%) is the same as that of the control (75.8%).
+- Antonym substitutions remain the hardest edit type: 69.7% in the baseline and at most
+  78.0% after fine-tuning.
+- Translation retrieval for Tigrinya → English rises from 88.7% to about 99% in the
+  controls and to between 92.4% and 95.5% in the runs trained with Tigrinya flips. The
+  run trained on Arabic flips alone falls slightly, to 87.1% for Tigrinya and 99.0% for
+  Arabic.
+
+All numbers, including accuracy by edit type, are in [`results/summary.md`](results/summary.md).
+Sentences that stay wrong or are fixed by fine-tuning are listed in
+[`results/error_examples.md`](results/error_examples.md).
+
 ## Project status
 
 | Stage | Status |
@@ -65,7 +119,7 @@ Accuracy by edit type, with an English query:
 | Test set | Complete: 185 Tigrinya and 194 Arabic sentences |
 | Baseline evaluation of LaBSE and multilingual-E5 | Complete |
 | Training data | Generated; Tigrinya sample reviewed, Arabic sample review in progress |
-| Fine-tuning and transfer experiments | Scripts ready; runs not started |
+| Fine-tuning and transfer experiments | Complete: seven conditions, three seeds each |
 | Slides, video, process document | Not started |
 
 ## Installation
@@ -161,6 +215,11 @@ and edit type as the mean over seeds, translation retrieval accuracy, and paired
 differences of every run against the baseline and of every run trained on flips against
 its control. Each difference has a 95% interval from resampling the test sentences.
 
+```bash
+python scripts/plot_runs.py        # charts of the summary
+python scripts/error_examples.py   # sentences that stay wrong or are fixed by fine-tuning
+```
+
 ## Extending the test set
 
 `data/test/flips_tir_Ethi.csv` and `data/test/flips_arb_Arab.csv` contain the same 200
@@ -237,6 +296,8 @@ scripts/
   train.py                  fine-tunes a model on the training flips
   evaluate_run.py           scores a fine-tuned model on the test set
   summarize_runs.py         compares the runs: means over seeds and paired differences
+  plot_runs.py              plots the fine-tuning results
+  error_examples.py         lists sentences that stay wrong or are fixed by fine-tuning
   sanity_retrieval.py       translation retrieval check
   baseline_triplets.py      baseline triplet accuracy
   plot_baseline.py          plots the baseline results
@@ -245,6 +306,11 @@ results/
   baseline_triplets.json        accuracy per model and direction
   baseline_per_question.csv     per-question similarities and outcomes
   baseline_accuracy.png
+  train_<run>_seed<seed>.json   settings and validation accuracy of one fine-tuning run
+  eval_<run>_seed<seed>.json    test accuracy of one fine-tuned model, with a per-question CSV
+  summary.md, summary.json      all runs compared
+  runs_*.png                    charts of the fine-tuning results
+  error_examples.md             sentences that stay wrong or are fixed by fine-tuning
 ```
 
 ## Data
