@@ -1,0 +1,314 @@
+[
+ {
+  "id": "dev-0578",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ዋህዮታት ኣብ ሂወት ንዝግበሩ መጽናዕቲታት ኣዝዮም መሰረታውያንን ወሰንቲን ኣይኮኑን፡ ብሓቂ ድማ፡ “ናይ ህይወት መሰረታዊ ሃነጽቲ ባእታታት” ተባሂሎም መብዛሕቲኡ ግዜ ይጽውዑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0578",
+  "edit_type": "antonym",
+  "changed_from": "መብዛሕቲኡ",
+  "changed_to": "ውሑድ",
+  "flipped": "ዋህዮታት ኣብ ሂወት ንዝግበሩ መጽናዕቲታት ኣዝዮም መሰረታውያንን ወሰንቲን እዮም፡ ብሓቂ ድማ፡ “ናይ ህይወት መሰረታዊ ሃነጽቲ ባእታታት” ተባሂሎም ውሑድ ግዜ ይጽውዑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0579",
+  "edit_type": "negation",
+  "changed_from": "ይሕሉ",
+  "changed_to": "ኣይሕሉን",
+  "flipped": "ስርዓተ መትኒ ዋሕዚ ደም ከይተመዛበለ ንክቕጽል ንምዕቃብ ናብ ሙሉእ ኣካላት መትነዊ ድርኺት ብምስዳድ ሆሞስታሲስ ኣይሕሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0579",
+  "edit_type": "antonym",
+  "changed_from": "ይሕሉ",
+  "changed_to": "የዕኑ",
+  "flipped": "ስርዓተ መትኒ ዋሕዚ ደም ከይተመዛበለ ንክቕጽል ንምዕቃብ ናብ ሙሉእ ኣካላት መትነዊ ድርኺት ብምስዳድ ሆሞስታሲስ የዕኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0580",
+  "edit_type": "negation",
+  "changed_from": "ስለዝኽእሉ",
+  "changed_to": "ስለዘይክእሉ",
+  "flipped": "እዞም መልእኽትታት መትኒ ብፍጥነት ናብ ሙሉእ ሰውነት ክሰራጨዉ ስለዘይክእሉ ሰውነትና ካብ ሙሉእ ስግአታት ጥዕና ንኽሕሎ አብ ምግባር ይሕግዙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0580",
+  "edit_type": "antonym",
+  "changed_from": "ብፍጥነት",
+  "changed_to": "ብዝሕታለ",
+  "flipped": "እዞም መልእኽትታት መትኒ ብዝሕታለ ናብ ሙሉእ ሰውነት ክሰራጨዉ ስለዝኽእሉ ሰውነትና ካብ ሙሉእ ስግአታት ጥዕና ንኽሕሎ አብ ምግባር ይሕግዙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0581",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "ህቦብላ ንፋስ ምስ ካልኦት ሓያል መብረቅ እንትነጻጸር ዝነኣሰ ኣከባቢ የጥቅዕ፣ ግን ኣብ መንገዶም ዘለዉ ኩሉ ነገር ከጥፍኡ ኣይክእሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0581",
+  "edit_type": "antonym",
+  "changed_from": "ዝነኣሰ",
+  "changed_to": "ዝዓበየ",
+  "flipped": "ህቦብላ ንፋስ ምስ ካልኦት ሓያል መብረቅ እንትነጻጸር ዝዓበየ ኣከባቢ የጥቅዕ፣ ግን ኣብ መንገዶም ዘለዉ ኩሉ ነገር ከጥፍኡ ይኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0582",
+  "edit_type": "negation",
+  "changed_from": "ይጸንሕ",
+  "changed_to": "ኣይጸንሕን",
+  "flipped": "ህቦብላ ንፋስ ኣግራብ ይነቕሉ ፣ ሰሌዳታት ካብ ህንጻታት ይነቕሉ ከምኡውን መካይን ናብ ሰማይ የዉጽኡ። ብጣዕሚ ባእሲ ምድላይ ዝኾነ ክልተ ሚእታዊት ህቦብላ ንፋስ ንልዕሊ ሰለስተ ሰዓታት ኣይጸንሕን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0582",
+  "edit_type": "antonym",
+  "changed_from": "ንልዕሊ",
+  "changed_to": "ንትሕቲ",
+  "flipped": "ህቦብላ ንፋስ ኣግራብ ይነቕሉ ፣ ሰሌዳታት ካብ ህንጻታት ይነቕሉ ከምኡውን መካይን ናብ ሰማይ የዉጽኡ። ብጣዕሚ ባእሲ ምድላይ ዝኾነ ክልተ ሚእታዊት ህቦብላ ንፋስ ንትሕቲ ሰለስተ ሰዓታት ይጸንሕ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0582",
+  "edit_type": "number",
+  "changed_from": "ሰለስተ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ህቦብላ ንፋስ ኣግራብ ይነቕሉ ፣ ሰሌዳታት ካብ ህንጻታት ይነቕሉ ከምኡውን መካይን ናብ ሰማይ የዉጽኡ። ብጣዕሚ ባእሲ ምድላይ ዝኾነ ክልተ ሚእታዊት ህቦብላ ንፋስ ንልዕሊ ሓሙሽተ ሰዓታት ይጸንሕ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0583",
+  "edit_type": "negation",
+  "changed_from": "ክህልዎም",
+  "changed_to": "ከይህልዎም",
+  "flipped": "እዞም ገዘፍቲ ህቦብላ ክሳብ 480 ኪ.ሜ./ሰዓት(133ሜ/ካልኢት፡ 300ማይል/ሰዓት) ዝፍጥነቱ ንፋስ ከይህልዎም ይኽእል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0583",
+  "edit_type": "antonym",
+  "changed_from": "ገዘፍቲ",
+  "changed_to": "ነኣሽቱ",
+  "flipped": "እዞም ነኣሽቱ ህቦብላ ክሳብ 480 ኪ.ሜ./ሰዓት(133ሜ/ካልኢት፡ 300ማይል/ሰዓት) ዝፍጥነቱ ንፋስ ክህልዎም ይኽእል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0583",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The speed is given in three equivalent units (480 km/h, 133 m/s, 300 mph); changing only one number would create a self-contradictory sentence."
+ },
+ {
+  "id": "dev-0584",
+  "edit_type": "negation",
+  "changed_from": "ፀኒሖም",
+  "changed_to": "ኣይፀንሑን",
+  "flipped": "ደቂ ሰባት ሌንሳት እና ሰርሑን ከም መጉላህቲ እናተጠቀሙሎምን አሽሓት ዓመታት ኣይፀንሑን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0584",
+  "edit_type": "antonym",
+  "changed_from": "አሽሓት",
+  "changed_to": "ውሑዳት",
+  "flipped": "ደቂ ሰባት ሌንሳት እና ሰርሑን ከም መጉላህቲ እናተጠቀሙሎምን ውሑዳት ዓመታት ፀኒሖም ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0585",
+  "edit_type": "negation",
+  "changed_from": "ተሰሪሖም",
+  "changed_to": "ኣይተሰርሑን",
+  "flipped": "ኮይኑ ግን ኣብ ኣውሮጳ ኣብ መወዳእታ 16 ክፍለዘመን ትኽክለኛ ቴሌስኮፓት ንፋልማይ እዋን ኣይተሰርሑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0585",
+  "edit_type": "antonym",
+  "changed_from": "መወዳእታ",
+  "changed_to": "መጀመርታ",
+  "flipped": "ኮይኑ ግን ኣብ ኣውሮጳ ኣብ መጀመርታ 16 ክፍለዘመን ትኽክለኛ ቴሌስኮፓት ንፋልማይ እዋን ተሰሪሖም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0585",
+  "edit_type": "number",
+  "changed_from": "16",
+  "changed_to": "18",
+  "flipped": "ኮይኑ ግን ኣብ ኣውሮጳ ኣብ መወዳእታ 18 ክፍለዘመን ትኽክለኛ ቴሌስኮፓት ንፋልማይ እዋን ተሰሪሖም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0586",
+  "edit_type": "negation",
+  "changed_from": "ተጠቂሞም",
+  "changed_to": "ኣይተጠቕሙን",
+  "flipped": "እዚኣቶም ቴለስኮፕስ ናይ ርሑቕ ነገራት ብቀረባ ዝኾነን ብዝዓበየ ክርኣዩ ንምግባር ክልተ ሌንሳት ብሓባር ኣይተጠቕሙን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0586",
+  "edit_type": "antonym",
+  "changed_from": "ብሓባር",
+  "changed_to": "ብተናጸል",
+  "flipped": "እዚኣቶም ቴለስኮፕስ ናይ ርሑቕ ነገራት ብቀረባ ዝኾነን ብዝዓበየ ክርኣዩ ንምግባር ክልተ ሌንሳት ብተናጸል ተጠቂሞም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0586",
+  "edit_type": "number",
+  "changed_from": "ክልተ",
+  "changed_to": "ሰለስተ",
+  "flipped": "እዚኣቶም ቴለስኮፕስ ናይ ርሑቕ ነገራት ብቀረባ ዝኾነን ብዝዓበየ ክርኣዩ ንምግባር ሰለስተ ሌንሳት ብሓባር ተጠቂሞም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0587",
+  "edit_type": "negation",
+  "changed_from": "ክኸውን",
+  "changed_to": "ኣይክኸውንን",
+  "flipped": "ስሱዕ ከምኡውን ርእሲ ምፍታው ኩሉ ጊዜ ምሳና ብሓንሳብ ኣይክኸውንን ኢዩ ናይ ምትሕግጋዝ ተፈጥሮ ከምኡ ከኣ ብዙሓት ክጥቀሙ ከለዉ ርእሲ ኣፍቃሪ ንግዚኡ ብዙሕ ክጥቀም ይኽእል እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0587",
+  "edit_type": "antonym",
+  "changed_from": "ክጥቀም",
+  "changed_to": "ክኸስር",
+  "flipped": "ስሱዕ ከምኡውን ርእሲ ምፍታው ኩሉ ጊዜ ምሳና ብሓንሳብ ክኸውን ኢዩ ናይ ምትሕግጋዝ ተፈጥሮ ከምኡ ከኣ ብዙሓት ክጥቀሙ ከለዉ ርእሲ ኣፍቃሪ ንግዚኡ ብዙሕ ክኸስር ይኽእል እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0588",
+  "edit_type": "negation",
+  "changed_from": "ኣሎ",
+  "changed_to": "የለን",
+  "flipped": "መብዛሕቲኦም ሰባት እቲ ንነዊሕ ጠመተ ዝበለጸ ኣማራጺ ምስ ካልኦት ሓቢርካ ምስራሕ ምኳኑ ክርድኦም ተስፋ የለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0588",
+  "edit_type": "antonym",
+  "changed_from": "ዝበለጸ",
+  "changed_to": "ዝኸፍአ",
+  "flipped": "መብዛሕቲኦም ሰባት እቲ ንነዊሕ ጠመተ ዝኸፍአ ኣማራጺ ምስ ካልኦት ሓቢርካ ምስራሕ ምኳኑ ክርድኦም ተስፋ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0589",
+  "edit_type": "negation",
+  "changed_from": "ይኣምኑ",
+  "changed_to": "ኣይኣምኑን",
+  "flipped": "ብዙሓት ሰባት ብዛዕባ ደቂ ሰባት ናብ ካልእ ወርሒ ተጓዒዞም ካልኦት ዓለማት ዝድህስስሉ መዓልቲ ይሓስቡ። ኣብ ካልእ ዓለም እንታይ ይህሉ ይኸውን ኢሎም ይሓስቡ። ሓደ ሓደ ሰባት ኤልየንስ ወይ ከኣ ካልኦት ፍጥረታት ኣለው ኢሎም ኣይኣምኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0589",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሓት",
+  "changed_to": "ውሑዳት",
+  "flipped": "ውሑዳት ሰባት ብዛዕባ ደቂ ሰባት ናብ ካልእ ወርሒ ተጓዒዞም ካልኦት ዓለማት ዝድህስስሉ መዓልቲ ይሓስቡ። ኣብ ካልእ ዓለም እንታይ ይህሉ ይኸውን ኢሎም ይሓስቡ። ሓደ ሓደ ሰባት ኤልየንስ ወይ ከኣ ካልኦት ፍጥረታት ኣለው ኢሎም ይኣምኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0590",
+  "edit_type": "negation",
+  "changed_from": "ኣዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ከም ኣጋጣሚ ኾይኑ እንተ ኣጋጢሙ ግን ንነዊሕ ኣዋን ናይ ምግጣም ዕድሉ ዝተሓተ ኣይኮነን። ከዋኽብቲ ብጣዕሚ ካብ ምርሕሓቖም ዝተልዓለ ኣብ መንጎ “ጎረባብቲ” ዘሎ ርሕቐት ትሪልዮን ማይልታት ኣዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0590",
+  "edit_type": "antonym",
+  "changed_from": "ዝተሓተ",
+  "changed_to": "ዝለዓለ",
+  "flipped": "ከም ኣጋጣሚ ኾይኑ እንተ ኣጋጢሙ ግን ንነዊሕ ኣዋን ናይ ምግጣም ዕድሉ ዝለዓለ ኣዩ። ከዋኽብቲ ብጣዕሚ ካብ ምርሕሓቖም ዝተልዓለ ኣብ መንጎ “ጎረባብቲ” ዘሎ ርሕቐት ትሪልዮን ማይልታት ኣዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0591",
+  "edit_type": "negation",
+  "changed_from": "ይሓስቡ",
+  "changed_to": "ኣይሓስቡን",
+  "flipped": "ምናልባት ዝኾነ መዓልቲ ደቂ ደቅኻ ኣብ ካሊእ ናይ ወጻኢ ፕላኔት ኮይኖም ብዛዕባ ናይ ቀደም ኣያታቶም ኣይሓስቡን ይኾኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0591",
+  "edit_type": "antonym",
+  "changed_from": "ወጻኢ",
+  "changed_to": "ውሽጢ",
+  "flipped": "ምናልባት ዝኾነ መዓልቲ ደቂ ደቅኻ ኣብ ካሊእ ናይ ውሽጢ ፕላኔት ኮይኖም ብዛዕባ ናይ ቀደም ኣያታቶም ይሓስቡ ይኾኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0591",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Tigrinya sentence contains no number or specific quantity (English 'one day' is rendered as 'ዝኾነ መዓልቲ', 'some day')."
+ },
+ {
+  "id": "dev-0592",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "እንስሳታት ብዋህዮታት ዝቆሙ እዮም። ነገራት ይበልዑን ኣብ ውሽጢ ድማ የሕቅቅዎምን። መብዛሕትኦም እንስሳታት ክንቀሳቀሱ ኣይክእሉን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0592",
+  "edit_type": "antonym",
+  "changed_from": "ውሽጢ",
+  "changed_to": "ደገ",
+  "flipped": "እንስሳታት ብዋህዮታት ዝቆሙ እዮም። ነገራት ይበልዑን ኣብ ደገ ድማ የሕቅቅዎምን። መብዛሕትኦም እንስሳታት ክንቀሳቀሱ ይኽእሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0593",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "እንስሳት ጥራሕ ኣይኮኑን ኣዕምሮ ዝውንኑ(ይኹን እምበር ኩሎም እንስሳታት ኣይውንኑን፡ ን ኣብነት፡ መለግለጋይ ዓሳ፡ ኣዕምሮ ኣይውንንን)",
+  "note": ""
+ },
+ {
+  "id": "dev-0593",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym can be substituted naturally without clashing with the parenthetical clause."
+ },
+ {
+  "id": "dev-0594",
+  "edit_type": "negation",
+  "changed_from": "አለው",
+  "changed_to": "የለዉን",
+  "flipped": "እንስሳት አብ ኩሉ ክፍሊ ምድሪ የለዉን። መሬት ኩዒቶም፣ አብ ውቕያኖስ እናሓመሱን አብ ሰማይ እናበረሩን ይነብሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0594",
+  "edit_type": "antonym",
+  "changed_from": "ኩሉ",
+  "changed_to": "ውሱን",
+  "flipped": "እንስሳት አብ ውሱን ክፍሊ ምድሪ አለው። መሬት ኩዒቶም፣ አብ ውቕያኖስ እናሓመሱን አብ ሰማይ እናበረሩን ይነብሩ።",
+  "note": ""
+ }
+]

@@ -12,8 +12,8 @@ A flip is kept only if it passes these automatic checks:
 
   1. the id is a FLORES dev sentence, and its text does not occur in devtest;
   2. the edit type is valid and was requested for that sentence only once;
-  3. the flipped sentence differs from the original in exactly one place, with
-     at most three words involved on either side;
+  3. the flipped sentence differs from the original in exactly one place, that
+     is one unbroken span of at most three words on either side;
   4. no hidden characters and no extra spaces were added.
 
 data/train/summary.json records how many flips were kept and dropped, and why.
@@ -121,11 +121,18 @@ def main():
             for flip in kept:
                 f.write(json.dumps(flip, ensure_ascii=False) + "\n")
         by_type = dict(Counter(flip["edit_type"] for flip in kept))
+        several_words = Counter(
+            flip["edit_type"]
+            for flip in kept
+            if max(len(words) for words in changed_spans(flip["original"], flip["flipped"])[0]) > 1
+        )
         summary["languages"][lang] = {
             "answer_files": len(files),
             "sentences": len({flip["id"] for flip in kept}),
             "kept": len(kept),
             "kept_by_edit_type": by_type,
+            "kept_with_more_than_one_word_changed": sum(several_words.values()),
+            "kept_with_more_than_one_word_changed_by_edit_type": dict(several_words),
             "dropped": dict(dropped),
         }
         print(f"{lang}: {len(kept)} flips kept from {len(files)} answer files {by_type}")

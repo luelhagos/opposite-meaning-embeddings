@@ -1,0 +1,378 @@
+[
+ {
+  "id": "dev-0000",
+  "edit_type": "negation",
+  "changed_from": "ዝኽእል",
+  "changed_to": "ዘይክእል",
+  "flipped": "ብሰኑይ ተመራመርቲ ስታንፎርድ ዩኒቨርስቲ ክፍሊ ትምህርቲ ሕክምና ዋህዮታት ብዓይነት ዝፈሊ መመርመር ሓዱሽ መሳርሒ ከም ዝተማህዘ ኣፍሊጡ። ብሓደ ሳንቲም ኣሜሪካ ብስታንዳርድ ኢንክጀት ፕሪንተር ክምረት ዘይክእል ደቒቕ ቕራፍ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0000",
+  "edit_type": "antonym",
+  "changed_from": "ደቒቕ",
+  "changed_to": "ዓቢ",
+  "flipped": "ብሰኑይ ተመራመርቲ ስታንፎርድ ዩኒቨርስቲ ክፍሊ ትምህርቲ ሕክምና ዋህዮታት ብዓይነት ዝፈሊ መመርመር ሓዱሽ መሳርሒ ከም ዝተማህዘ ኣፍሊጡ። ብሓደ ሳንቲም ኣሜሪካ ብስታንዳርድ ኢንክጀት ፕሪንተር ክምረት ዝኽእል ዓቢ ቕራፍ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0000",
+  "edit_type": "number",
+  "changed_from": "ብሓደ",
+  "changed_to": "ብሓሙሽተ",
+  "flipped": "ብሰኑይ ተመራመርቲ ስታንፎርድ ዩኒቨርስቲ ክፍሊ ትምህርቲ ሕክምና ዋህዮታት ብዓይነት ዝፈሊ መመርመር ሓዱሽ መሳርሒ ከም ዝተማህዘ ኣፍሊጡ። ብሓሙሽተ ሳንቲም ኣሜሪካ ብስታንዳርድ ኢንክጀት ፕሪንተር ክምረት ዝኽእል ደቒቕ ቕራፍ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0001",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "ብሉጻት ኣካየድቲ መጽናዕቲ ከምዝበልዎ፣ ካብ ሕማም ጡብ ካንሰርን ካልኦት ሕማማትን ናይ ምድሓን መጠን ካብ ዝማዕበላ ዓድታት ብፍርቂ ትሑት ኣብ ዝኾነሉ ኣብተን ትሑት ኣታዊ ዘለወን ሀገራት ንዝነብሩ ሕሙማት ብእዋኑ ሕማም ካንሰር፣ ሳምባ ነቐርሳ፣ ኤች ኣይ ቪን ሕማም ዓሶን ንምፍላጥ ክጠቕም ኣይክእልን እዩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0001",
+  "edit_type": "antonym",
+  "changed_from": "ትሑት",
+  "changed_to": "ልዑል",
+  "flipped": "ብሉጻት ኣካየድቲ መጽናዕቲ ከምዝበልዎ፣ ካብ ሕማም ጡብ ካንሰርን ካልኦት ሕማማትን ናይ ምድሓን መጠን ካብ ዝማዕበላ ዓድታት ብፍርቂ ልዑል ኣብ ዝኾነሉ ኣብተን ትሑት ኣታዊ ዘለወን ሀገራት ንዝነብሩ ሕሙማት ብእዋኑ ሕማም ካንሰር፣ ሳምባ ነቐርሳ፣ ኤች ኣይ ቪን ሕማም ዓሶን ንምፍላጥ ክጠቕም ይኽእል እዩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0001",
+  "edit_type": "number",
+  "changed_from": "ብፍርቂ",
+  "changed_to": "ብርብዒ",
+  "flipped": "ብሉጻት ኣካየድቲ መጽናዕቲ ከምዝበልዎ፣ ካብ ሕማም ጡብ ካንሰርን ካልኦት ሕማማትን ናይ ምድሓን መጠን ካብ ዝማዕበላ ዓድታት ብርብዒ ትሑት ኣብ ዝኾነሉ ኣብተን ትሑት ኣታዊ ዘለወን ሀገራት ንዝነብሩ ሕሙማት ብእዋኑ ሕማም ካንሰር፣ ሳምባ ነቐርሳ፣ ኤች ኣይ ቪን ሕማም ዓሶን ንምፍላጥ ክጠቕም ይኽእል እዩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0002",
+  "edit_type": "negation",
+  "changed_from": "ኮይኑ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እታ JAS 39C Gripen ብናይ ውሽጢ ዓዲ ኣቆጻጽራ ከባቢ ስዓት 9፡30 ቅ.ቀ.(0230UTC)፣ ምስ'ቲ መልዓሊ ነፋሪት ተጋጭያ ምስ ተባርዐት፥ እቲ መዕርፎ ነፈርቲ ንግዳዊ በረራታት ዕጹው ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0002",
+  "edit_type": "antonym",
+  "changed_from": "ዕጹው",
+  "changed_to": "ክፉት",
+  "flipped": "እታ JAS 39C Gripen ብናይ ውሽጢ ዓዲ ኣቆጻጽራ ከባቢ ስዓት 9፡30 ቅ.ቀ.(0230UTC)፣ ምስ'ቲ መልዓሊ ነፋሪት ተጋጭያ ምስ ተባርዐት፥ እቲ መዕርፎ ነፈርቲ ንግዳዊ በረራታት ክፉት ኮይኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0002",
+  "edit_type": "number",
+  "changed_from": "9፡30",
+  "changed_to": "11፡30",
+  "flipped": "እታ JAS 39C Gripen ብናይ ውሽጢ ዓዲ ኣቆጻጽራ ከባቢ ስዓት 11፡30 ቅ.ቀ.(0230UTC)፣ ምስ'ቲ መልዓሊ ነፋሪት ተጋጭያ ምስ ተባርዐት፥ እቲ መዕርፎ ነፈርቲ ንግዳዊ በረራታት ዕጹው ኮይኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0003",
+  "edit_type": "negation",
+  "changed_from": "ከምዝነበረ",
+  "changed_to": "ከምዘይነበረ",
+  "flipped": "እቲ ፓይሎት መራሒ ስኳድሮን ዲሎክሪት ፓታቪ ከምዘይነበረ ተፈሊጡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0003",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym; 'Squadron Leader' is a military rank and making 'was identified' negative would be a negation edit."
+ },
+ {
+  "id": "dev-0004",
+  "edit_type": "negation",
+  "changed_from": "ተገልቢጣ",
+  "changed_to": "ኣይተገልበጠትን",
+  "flipped": "ዞባዊ ሚድያ ረድኤት ንምሃብ ትጓየይ ዝነበረት ናይ መዕርፎ ነፈርቲ ተሽከርካሪት መጥፍእ ሓዊ ኣይተገልበጠትን ኢሉ ሓበሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0004",
+  "edit_type": "antonym",
+  "changed_from": "ዞባዊ",
+  "changed_to": "ዓለምለኻዊ",
+  "flipped": "ዓለምለኻዊ ሚድያ ረድኤት ንምሃብ ትጓየይ ዝነበረት ናይ መዕርፎ ነፈርቲ ተሽከርካሪት መጥፍእ ሓዊ ተገልቢጣ ኢሉ ሓበሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0005",
+  "edit_type": "negation",
+  "changed_from": "ተቐላቒሉ",
+  "changed_to": "ኣይተቐላቐለን",
+  "flipped": "ወዲ 28 ዓመት ቪዳል ቅድሚ ሰለስት ወቕትታት ካብ ሲቪላ ናብ ባርሳ ኣይተቐላቐለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0005",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "ወዲ 28 ዓመት ቪዳል ድሕሪ ሰለስት ወቕትታት ካብ ሲቪላ ናብ ባርሳ ተቐላቒሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0005",
+  "edit_type": "number",
+  "changed_from": "ሰለስት",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ወዲ 28 ዓመት ቪዳል ቅድሚ ሓሙሽተ ወቕትታት ካብ ሲቪላ ናብ ባርሳ ተቐላቒሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0006",
+  "edit_type": "negation",
+  "changed_from": "ነይሩ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "ቪዳል ናብ ርእሰ ከተማ ናይ ካታሎንያ ካብ ምኻዱ እዋን ጀሚሩ፣ ነታ ጋንታ 49 ጸወታታት ተጻዊቱላ ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0006",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word has a natural single-word antonym in this construction; replacing 'ናብ' (to) with 'ካብ' (from) creates an awkward double 'ካብ' with 'ምኻዱ'."
+ },
+ {
+  "id": "dev-0006",
+  "edit_type": "number",
+  "changed_from": "49",
+  "changed_to": "60",
+  "flipped": "ቪዳል ናብ ርእሰ ከተማ ናይ ካታሎንያ ካብ ምኻዱ እዋን ጀሚሩ፣ ነታ ጋንታ 60 ጸወታታት ተጻዊቱላ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0007",
+  "edit_type": "negation",
+  "changed_from": "ተጀሚሩ",
+  "changed_to": "ኣይተጀመረን",
+  "flipped": "እቲ ተቓውሞ ሰልፊ ኣብ ዕላዊ መንበሪ እቲ ቀዳማይ ሚኒስተር፣ ኣብ ፊትንፊት ዋይት ሃል ዝኾነ ብፖሊስ ኣብ ዝሕለው መእተዊ ጎዳና ዳውኒንግ፣ ከባቢ ሰዓት 11 በኣቆጻጽራ ውሽጢ ዓዲ (UTC+1) ኣይተጀመረን፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0007",
+  "edit_type": "antonym",
+  "changed_from": "ተጀሚሩ",
+  "changed_to": "ተዛዚሙ",
+  "flipped": "እቲ ተቓውሞ ሰልፊ ኣብ ዕላዊ መንበሪ እቲ ቀዳማይ ሚኒስተር፣ ኣብ ፊትንፊት ዋይት ሃል ዝኾነ ብፖሊስ ኣብ ዝሕለው መእተዊ ጎዳና ዳውኒንግ፣ ከባቢ ሰዓት 11 በኣቆጻጽራ ውሽጢ ዓዲ (UTC+1) ተዛዚሙ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0007",
+  "edit_type": "number",
+  "changed_from": "11",
+  "changed_to": "9",
+  "flipped": "እቲ ተቓውሞ ሰልፊ ኣብ ዕላዊ መንበሪ እቲ ቀዳማይ ሚኒስተር፣ ኣብ ፊትንፊት ዋይት ሃል ዝኾነ ብፖሊስ ኣብ ዝሕለው መእተዊ ጎዳና ዳውኒንግ፣ ከባቢ ሰዓት 9 በኣቆጻጽራ ውሽጢ ዓዲ (UTC+1) ተጀሚሩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0008",
+  "edit_type": "negation",
+  "changed_from": "ዓጊቶሞ",
+  "changed_to": "ኣይዓገትዎን",
+  "flipped": "ልክዕ ድሕሪ ሰዓት 11:00፣ ተቃወምቲ ኣብ ሰሜናዊ ሸነኽ ዋይት ሆል ንዝርከብ ትራፊክ ኣይዓገትዎን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0008",
+  "edit_type": "antonym",
+  "changed_from": "ሰሜናዊ",
+  "changed_to": "ደቡባዊ",
+  "flipped": "ልክዕ ድሕሪ ሰዓት 11:00፣ ተቃወምቲ ኣብ ደቡባዊ ሸነኽ ዋይት ሆል ንዝርከብ ትራፊክ ዓጊቶሞ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0008",
+  "edit_type": "number",
+  "changed_from": "11:00",
+  "changed_to": "10:00",
+  "flipped": "ልክዕ ድሕሪ ሰዓት 10:00፣ ተቃወምቲ ኣብ ሰሜናዊ ሸነኽ ዋይት ሆል ንዝርከብ ትራፊክ ዓጊቶሞ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0009",
+  "edit_type": "negation",
+  "changed_from": "ክጽግዑ",
+  "changed_to": "ከይጽግዑ",
+  "flipped": "ኣብ 11፡20 ፖሊስ ነቶም ተቓወምቲ ከይጽግዑ ሓቲትዎም፣ ናይ ምቅዋም መሰሎም ምስ ትራፊክ ምጭንናቕ ሚዛናዊ ክገብርዎ ከምዝግባእ ሓቢሮምዎም፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0009",
+  "edit_type": "antonym",
+  "changed_from": "ክጽግዑ",
+  "changed_to": "ክርሕቑ",
+  "flipped": "ኣብ 11፡20 ፖሊስ ነቶም ተቓወምቲ ክርሕቑ ሓቲትዎም፣ ናይ ምቅዋም መሰሎም ምስ ትራፊክ ምጭንናቕ ሚዛናዊ ክገብርዎ ከምዝግባእ ሓቢሮምዎም፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0009",
+  "edit_type": "number",
+  "changed_from": "11፡20",
+  "changed_to": "11፡45",
+  "flipped": "ኣብ 11፡45 ፖሊስ ነቶም ተቓወምቲ ክጽግዑ ሓቲትዎም፣ ናይ ምቅዋም መሰሎም ምስ ትራፊክ ምጭንናቕ ሚዛናዊ ክገብርዎ ከምዝግባእ ሓቢሮምዎም፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0010",
+  "edit_type": "negation",
+  "changed_from": "ተጓዒዙ",
+  "changed_to": "ኣይተጓዕዘን",
+  "flipped": "ከባቢ 11:29 ተቓውሞ ካብ ዋይት ሃል ተበጊሱ ንትራፋልጋር ኣደባባይ ሓሊፉ ፣ ብስትራንድ ኣቢሉ ን ኣልድዊች ሓሊፉ ክሳብ ኪንግስዋይ ናብ ሆልበርን ኮንዘርቫቲቭ ፓርትይ ናይ ቀዉዒ ፎረም ዘካይድሉ ኣብ ኮናፍት ክፍሊ ሆቴል ኣይተጓዕዘን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0010",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence mainly lists a march route and proper names; no word has a natural single-word antonym without breaking the route logic or event name."
+ },
+ {
+  "id": "dev-0010",
+  "edit_type": "number",
+  "changed_from": "11:29",
+  "changed_to": "10:29",
+  "flipped": "ከባቢ 10:29 ተቓውሞ ካብ ዋይት ሃል ተበጊሱ ንትራፋልጋር ኣደባባይ ሓሊፉ ፣ ብስትራንድ ኣቢሉ ን ኣልድዊች ሓሊፉ ክሳብ ኪንግስዋይ ናብ ሆልበርን ኮንዘርቫቲቭ ፓርትይ ናይ ቀዉዒ ፎረም ዘካይድሉ ኣብ ኮናፍት ክፍሊ ሆቴል ተጓዒዙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0011",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናዳል ምስቲ ካናዳዊ ዘለዎ ሪከርድ 7-2 ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0011",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym; it consists of a proper name, nationality, 'record', a score, and 'has/is'."
+ },
+ {
+  "id": "dev-0011",
+  "edit_type": "number",
+  "changed_from": "7-2",
+  "changed_to": "2-7",
+  "flipped": "ናዳል ምስቲ ካናዳዊ ዘለዎ ሪከርድ 2-7 እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0012",
+  "edit_type": "negation",
+  "changed_from": "ተሳዒሩ",
+  "changed_to": "ኣይተሳዕረን",
+  "flipped": "አብዚ ቀረባ እዋን አብ ናይ ብሪዝበን ኦፕን ብ ራኦኒክ ኣይተሳዕረን እዩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0012",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Changing passive 'ተሳዒሩ' (was defeated) to an active opposite like 'defeated' would also require changing the agentive preposition 'ብ', and 'ቀረባ' (recent) cannot naturally become 'ርሑቕ' (distant) after 'አብዚ' (this)."
+ },
+ {
+  "id": "dev-0013",
+  "edit_type": "negation",
+  "changed_from": "ኣኪባ",
+  "changed_to": "ኣይኣከበን",
+  "flipped": "ናዳል ኣብቲ ናይ መፈለምታ መፋርቕ 76 ነጥቢታት ብምምዝጋብ፡ ኣብ ሙሉእ እቲ ውድድር ድማ 88% ዝኾኑ ነጥቢታት ኣይኣከበን።",
+  "note": "Adjusted verb agreement to masculine to match Nadal (original had feminine typo ኣኪባ)."
+ },
+ {
+  "id": "dev-0013",
+  "edit_type": "antonym",
+  "changed_from": "መፈለምታ",
+  "changed_to": "መወዳእታ",
+  "flipped": "ናዳል ኣብቲ ናይ መወዳእታ መፋርቕ 76 ነጥቢታት ብምምዝጋብ፡ ኣብ ሙሉእ እቲ ውድድር ድማ 88% ዝኾኑ ነጥቢታት ኣኪባ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0013",
+  "edit_type": "number",
+  "changed_from": "88%",
+  "changed_to": "52%",
+  "flipped": "ናዳል ኣብቲ ናይ መፈለምታ መፋርቕ 76 ነጥቢታት ብምምዝጋብ፡ ኣብ ሙሉእ እቲ ውድድር ድማ 52% ዝኾኑ ነጥቢታት ኣኪባ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0014",
+  "edit_type": "negation",
+  "changed_from": "እየ",
+  "changed_to": "ኣይኮንኩን",
+  "flipped": "ድሕሪ እቲ ግጥም፣ ንጉስ ናይ ክሌይ ከም ዝበሎ፥“ኣነ ኣብ መፈጸምታ ግጥማት ናይ'ዞም ኣገደስቲ ኣጋጣሚታት ተመሊሰ ብምስታፈይ ጥራይ ሕጉስ ኣይኮንኩን። ኣነ ንክዕወት እየ መጺአ”።",
+  "note": ""
+ },
+ {
+  "id": "dev-0014",
+  "edit_type": "antonym",
+  "changed_from": "ሕጉስ",
+  "changed_to": "ጉሁይ",
+  "flipped": "ድሕሪ እቲ ግጥም፣ ንጉስ ናይ ክሌይ ከም ዝበሎ፥“ኣነ ኣብ መፈጸምታ ግጥማት ናይ'ዞም ኣገደስቲ ኣጋጣሚታት ተመሊሰ ብምስታፈይ ጥራይ ጉሁይ እየ። ኣነ ንክዕወት እየ መጺአ”።",
+  "note": ""
+ },
+ {
+  "id": "dev-0015",
+  "edit_type": "negation",
+  "changed_from": "ዝወፅኡ",
+  "changed_to": "ዘይወፅኡ",
+  "flipped": "ናይ “ፓናማ ወረቓቕቲ” ብጽድያ 2016 ን ናብ ሚድያ ሾሊኾም ዘይወፅኡ ናይ ፓናማ ኩባንያ ሕጊ ሞሳክ ፎንሴካ ፤ ብግምት ናብ ዓሰርተ ሚልዮን ዝኾኑ ሰነዳት ናይ ሚስጢር ቃል እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0015",
+  "edit_type": "antonym",
+  "changed_from": "ብጽድያ",
+  "changed_to": "ብቐውዒ",
+  "flipped": "ናይ “ፓናማ ወረቓቕቲ” ብቐውዒ 2016 ን ናብ ሚድያ ሾሊኾም ዝወፅኡ ናይ ፓናማ ኩባንያ ሕጊ ሞሳክ ፎንሴካ ፤ ብግምት ናብ ዓሰርተ ሚልዮን ዝኾኑ ሰነዳት ናይ ሚስጢር ቃል እዩ ።",
+  "note": "Changed 'in spring' to opposite season 'in autumn'."
+ },
+ {
+  "id": "dev-0015",
+  "edit_type": "number",
+  "changed_from": "ሚልዮን",
+  "changed_to": "ሽሕ",
+  "flipped": "ናይ “ፓናማ ወረቓቕቲ” ብጽድያ 2016 ን ናብ ሚድያ ሾሊኾም ዝወፅኡ ናይ ፓናማ ኩባንያ ሕጊ ሞሳክ ፎንሴካ ፤ ብግምት ናብ ዓሰርተ ሽሕ ዝኾኑ ሰነዳት ናይ ሚስጢር ቃል እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0016",
+  "edit_type": "negation",
+  "changed_from": "ሓጊዘን",
+  "changed_to": "ኣይሓገዛን",
+  "flipped": "ሰነዳት ከምዘርእይዎ ዓሰርተ ኣርባዕተ ባንክታት ን ሃብታማት ዓማዊል ካብ ግብሪ ከምኡውን ካልኦት ሕግታት ንምሕባእ ብቢልዮ ዝቁጸር ናይ አሜሪካ ዶላር ሃብቲ ንክሓብኡ ኣይሓገዛን እየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0016",
+  "edit_type": "antonym",
+  "changed_from": "ሃብታማት",
+  "changed_to": "ድኻታት",
+  "flipped": "ሰነዳት ከምዘርእይዎ ዓሰርተ ኣርባዕተ ባንክታት ን ድኻታት ዓማዊል ካብ ግብሪ ከምኡውን ካልኦት ሕግታት ንምሕባእ ብቢልዮ ዝቁጸር ናይ አሜሪካ ዶላር ሃብቲ ንክሓብኡ ሓጊዘን እየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0016",
+  "edit_type": "number",
+  "changed_from": "ኣርባዕተ",
+  "changed_to": "ክልተ",
+  "flipped": "ሰነዳት ከምዘርእይዎ ዓሰርተ ክልተ ባንክታት ን ሃብታማት ዓማዊል ካብ ግብሪ ከምኡውን ካልኦት ሕግታት ንምሕባእ ብቢልዮ ዝቁጸር ናይ አሜሪካ ዶላር ሃብቲ ንክሓብኡ ሓጊዘን እየን።",
+  "note": ""
+ }
+]

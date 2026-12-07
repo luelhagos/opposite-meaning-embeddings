@@ -22,12 +22,12 @@ Outputs:
     results/baseline_per_question.csv    one row per triplet; `correct` is False when the flipped sentence scores higher
 
 Accuracy is also reported by edit type and by source of the flip: the first 30
-rows of each file were written by hand; the others were drafted by a language
-model and checked by a native speaker.
+rows of each file were written by a native speaker; the others were drafted
+with a language model and checked by a native speaker.
 
-The JSON also has a `same_language` block with the project's first triplet
+The JSON also has a `same_language` block for an alternative triplet
 definition (anchor = original, positive = English, negative = flipped). The
-flipped sentence is nearly identical to the original, so that score is close
+flipped sentence is nearly identical to the original, so this accuracy is close
 to 0. It is reported for reference only.
 """
 
@@ -64,11 +64,11 @@ def wilson_interval(successes, n, z=1.96):
     if n == 0:
         return [None, None]
     p = successes / n
-    centre = p + z * z / (2 * n)
+    center = p + z * z / (2 * n)
     margin = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
     denom = 1 + z * z / n
-    low = max(0.0, (centre - margin) / denom)
-    high = min(1.0, (centre + margin) / denom)
+    low = max(0.0, (center - margin) / denom)
+    high = min(1.0, (center + margin) / denom)
     return [round(low, 4), round(high, 4)]
 
 

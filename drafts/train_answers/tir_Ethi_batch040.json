@@ -1,0 +1,322 @@
+[
+ {
+  "id": "dev-0663",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኣብ ሳንፍራንሲስኮ ካልኦት ናይ ኤስያ ምግቢ ካብ ዘለዉ ዝበለጸ ቦታታት ሓደ ኣይኮነን፥ ኮርያዊ፣ታያዊ፣ህናዳዊን ጃፓናዊ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0663",
+  "edit_type": "antonym",
+  "changed_from": "ዝበለጸ",
+  "changed_to": "ዝኸፍአ",
+  "flipped": "ኣብ ሳንፍራንሲስኮ ካልኦት ናይ ኤስያ ምግቢ ካብ ዘለዉ ዝኸፍአ ቦታታት ሓደ እዩ፥ ኮርያዊ፣ታያዊ፣ህናዳዊን ጃፓናዊ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0663",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number is ሓደ ('one') referring to San Francisco as 'one of the best places'; changing it to another number would be ungrammatical and illogical for a single city."
+ },
+ {
+  "id": "dev-0664",
+  "edit_type": "negation",
+  "changed_from": "ይውክል",
+  "changed_to": "ኣይውክልን",
+  "flipped": "ናብ ዋልት-ዲዝኒ ምጉዓዝ ናይ ብዙሓት ኣሜሪካውያን ዝዓበየ ንግደት ኣይውክልን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0664",
+  "edit_type": "antonym",
+  "changed_from": "ዝዓበየ",
+  "changed_to": "ዝነኣሰ",
+  "flipped": "ናብ ዋልት-ዲዝኒ ምጉዓዝ ናይ ብዙሓት ኣሜሪካውያን ዝነኣሰ ንግደት ይውክል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0665",
+  "edit_type": "negation",
+  "changed_from": "ይጠቓልል",
+  "changed_to": "ኣይጠቓልልን",
+  "flipped": "ናይ “ቅምጥ ኢሉ ናይ ዚመስል” ምጉብናይ ናብ ኦርላንድ ዓለም ሓቛፊ ነፋሪት መዕረፊ ነፈረ ፣ ኣብልዕሊ ቦታ ናብ ዝርከብ ዲስነይ ሆቴል ብመኪና ብምጉዓዝ ፣ ምስ ሓደ ሰሙን ከባቢ ናይ ዲስነይ ናውቲ ሓደገ ከምኡውን ናብ ቤት ምምላስ ኣይጠቓልልን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0665",
+  "edit_type": "antonym",
+  "changed_from": "ናብ",
+  "changed_to": "ካብ",
+  "flipped": "ናይ “ቅምጥ ኢሉ ናይ ዚመስል” ምጉብናይ ካብ ኦርላንድ ዓለም ሓቛፊ ነፋሪት መዕረፊ ነፈረ ፣ ኣብልዕሊ ቦታ ናብ ዝርከብ ዲስነይ ሆቴል ብመኪና ብምጉዓዝ ፣ ምስ ሓደ ሰሙን ከባቢ ናይ ዲስነይ ናውቲ ሓደገ ከምኡውን ናብ ቤት ምምላስ ይጠቓልል ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0666",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ብብዙሕ ፍልልይ ዘሎ እኳ እንተኾነ መብዛሕትኦም ሰባት “ዓለም ዲስነይ” እንትብሎ እዙይ ማለቶም ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0666",
+  "edit_type": "antonym",
+  "changed_from": "መብዛሕትኦም",
+  "changed_to": "ሒደት",
+  "flipped": "ብብዙሕ ፍልልይ ዘሎ እኳ እንተኾነ ሒደት ሰባት “ዓለም ዲስነይ” እንትብሎ እዙይ ማለቶም እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0667",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ብዙሓት ትኬታት ብ ኦንላይን ተሸይጦም ብ ኣውክሽን ዌብሳይታት ከም ኢባይ ወይ ክራግስሊስት ዝበሉ ናይ ብዙሕ መዓልቲ ፓርክ ሆፐር ትኬታት ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0667",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሓት",
+  "changed_to": "ውሑዳት",
+  "flipped": "ውሑዳት ትኬታት ብ ኦንላይን ተሸይጦም ብ ኣውክሽን ዌብሳይታት ከም ኢባይ ወይ ክራግስሊስት ዝበሉ ናይ ብዙሕ መዓልቲ ፓርክ ሆፐር ትኬታት እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0668",
+  "edit_type": "negation",
+  "changed_from": "ዘይተማሓላለፍቲ",
+  "changed_to": "ተማሓላለፍቲ",
+  "flipped": "እዚ ብጣዕሚ ልሙድ ዝኾነ ንጥፈት ዋላ እንተኾነ፣ ብ ዲዝኒ ተኸልኪሉ እዩ፥ እቶም ትኬታት ተማሓላለፍቲ እዮም።",
+  "note": "Removed existing negation prefix ዘይ-."
+ },
+ {
+  "id": "dev-0668",
+  "edit_type": "antonym",
+  "changed_from": "ተኸልኪሉ",
+  "changed_to": "ተፈቒዱ",
+  "flipped": "እዚ ብጣዕሚ ልሙድ ዝኾነ ንጥፈት ዋላ እንተኾነ፣ ብ ዲዝኒ ተፈቒዱ እዩ፥ እቶም ትኬታት ዘይተማሓላለፍቲ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0669",
+  "edit_type": "negation",
+  "changed_from": "የድልዮ",
+  "changed_to": "ኣየድልዮን",
+  "flipped": "አብ ትሕቲ ፀግዒ ግራንድ ካንዮን ግዛዊ መሕደሪ ንምድላው ካብቲ ከባቢ ናይ ገጠር ኣመሓድራ ፍቃድ ኣየድልዮን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0669",
+  "edit_type": "antonym",
+  "changed_from": "ትሕቲ",
+  "changed_to": "ልዕሊ",
+  "flipped": "አብ ልዕሊ ፀግዒ ግራንድ ካንዮን ግዛዊ መሕደሪ ንምድላው ካብቲ ከባቢ ናይ ገጠር ኣመሓድራ ፍቃድ የድልዮ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0670",
+  "edit_type": "negation",
+  "changed_from": "ይርከብ",
+  "changed_to": "ኣይርከብን",
+  "flipped": "ሊብሬ መታን ነቲ ሩባ ንምክልኻል ተባሂሉ ውሱን እዩ፣ ካብ 1ይ ዕለት ናይ'ታ ወርሒ፣ ኣርባዕተ ኣዋርሕ ቅድሚ ምጅማር ናይ'ታ ወርሒ ኣትሒዙ ድማ ኣይርከብን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0670",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "ሊብሬ መታን ነቲ ሩባ ንምክልኻል ተባሂሉ ውሱን እዩ፣ ካብ 1ይ ዕለት ናይ'ታ ወርሒ፣ ኣርባዕተ ኣዋርሕ ድሕሪ ምጅማር ናይ'ታ ወርሒ ኣትሒዙ ድማ ይርከብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0670",
+  "edit_type": "number",
+  "changed_from": "ኣርባዕተ",
+  "changed_to": "ክልተ",
+  "flipped": "ሊብሬ መታን ነቲ ሩባ ንምክልኻል ተባሂሉ ውሱን እዩ፣ ካብ 1ይ ዕለት ናይ'ታ ወርሒ፣ ክልተ ኣዋርሕ ቅድሚ ምጅማር ናይ'ታ ወርሒ ኣትሒዙ ድማ ይርከብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0671",
+  "edit_type": "negation",
+  "changed_from": "ይኸውን",
+  "changed_to": "ኣይከውንን",
+  "flipped": "እምበኣርከስ፣ ኣብ ዝኾነ ፋልማይ ዕለት ናይ ወርሒ ግንቦት ንዝኽፈት ናይ ዳሕረዋይ ሃገር ፍቓድ፣ ኣብ ዕለት 1ጥሪ ድሉው ኣይከውንን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0671",
+  "edit_type": "antonym",
+  "changed_from": "ንዝኽፈት",
+  "changed_to": "ንዝዕጾ",
+  "flipped": "እምበኣርከስ፣ ኣብ ዝኾነ ፋልማይ ዕለት ናይ ወርሒ ግንቦት ንዝዕጾ ናይ ዳሕረዋይ ሃገር ፍቓድ፣ ኣብ ዕለት 1ጥሪ ድሉው ይኸውን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0671",
+  "edit_type": "number",
+  "changed_from": "1",
+  "changed_to": "15",
+  "flipped": "እምበኣርከስ፣ ኣብ ዝኾነ ፋልማይ ዕለት ናይ ወርሒ ግንቦት ንዝኽፈት ናይ ዳሕረዋይ ሃገር ፍቓድ፣ ኣብ ዕለት 15ጥሪ ድሉው ይኸውን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0672",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ከም ብራይት ኤንጅል ኣብ ጸግዒ ፋንተም ራንች ዘሎ ካምፕ ዝኣመሰሉ ፍሉጣት ቦታታት ብዝቀርበሎም ዕድመ ኣብ መጀመርያ ናይ ንቅበላ ዝከፍትሉ መዓልቶም ኣይኮኑን ዝመልኡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0672",
+  "edit_type": "antonym",
+  "changed_from": "መጀመርያ",
+  "changed_to": "መወዳእታ",
+  "flipped": "ከም ብራይት ኤንጅል ኣብ ጸግዒ ፋንተም ራንች ዘሎ ካምፕ ዝኣመሰሉ ፍሉጣት ቦታታት ብዝቀርበሎም ዕድመ ኣብ መወዳእታ ናይ ንቅበላ ዝከፍትሉ መዓልቶም እዮም ዝመልኡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0672",
+  "edit_type": "number",
+  "changed_from": "መዓልቶም",
+  "changed_to": "ሰሙኖም",
+  "flipped": "ከም ብራይት ኤንጅል ኣብ ጸግዒ ፋንተም ራንች ዘሎ ካምፕ ዝኣመሰሉ ፍሉጣት ቦታታት ብዝቀርበሎም ዕድመ ኣብ መጀመርያ ናይ ንቅበላ ዝከፍትሉ ሰሙኖም እዮም ዝመልኡ።",
+  "note": "Changed time unit from day to week."
+ },
+ {
+  "id": "dev-0673",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ሒደት ቁፅሪ ዘለወን ንናይ እግሪ ጉዕዞ ሕቶታት ዝተዳለዋ ውሱን ቦታታት ስለዘለዋ፣ ቀዲሙ ዝመፀ ኣይኮነን ግልጋሎት ዝረክብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0673",
+  "edit_type": "antonym",
+  "changed_from": "ቀዲሙ",
+  "changed_to": "ድሒሩ",
+  "flipped": "ሒደት ቁፅሪ ዘለወን ንናይ እግሪ ጉዕዞ ሕቶታት ዝተዳለዋ ውሱን ቦታታት ስለዘለዋ፣ ድሒሩ ዝመፀ እዩ ግልጋሎት ዝረክብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0673",
+  "edit_type": "number",
+  "changed_from": "ሒደት",
+  "changed_to": "ብዙሕ",
+  "flipped": "ብዙሕ ቁፅሪ ዘለወን ንናይ እግሪ ጉዕዞ ሕቶታት ዝተዳለዋ ውሱን ቦታታት ስለዘለዋ፣ ቀዲሙ ዝመፀ እዩ ግልጋሎት ዝረክብ።",
+  "note": "Changed quantity from few/small to large."
+ },
+ {
+  "id": "dev-0674",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናብ ደቡብ ኣፍሪቃ ብመኪና ምእታው ኩሉ ናይታ ዞባ ፅባቐ ንምዕዛብን ከምኡውን ናብ ናይ ልሙድ በጻሕቲ ዓዲ መንገድታት ናብ ስፍራታት ንምብጻሕ ኣገራሚ መንገዲ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0674",
+  "edit_type": "antonym",
+  "changed_from": "ኣገራሚ",
+  "changed_to": "ኣሰልቻዊ",
+  "flipped": "ናብ ደቡብ ኣፍሪቃ ብመኪና ምእታው ኩሉ ናይታ ዞባ ፅባቐ ንምዕዛብን ከምኡውን ናብ ናይ ልሙድ በጻሕቲ ዓዲ መንገድታት ናብ ስፍራታት ንምብጻሕ ኣሰልቻዊ መንገዲ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0675",
+  "edit_type": "negation",
+  "changed_from": "ብዘለዎ",
+  "changed_to": "ብዘይብሉ",
+  "flipped": "እዚ ጥንቃቐ ዝተመልኦ መደብ ኣውጺእኻ ብ ልሙድ ብዝኾነ መኪና ክካየድ ዝኽእል እዩ፡ ግን 4X4 ኣዝዩ ዝምከር እዩ፡ ኣብዝሓ ቦታታት ድማ ዓብዪ ብራኸ ብዘይብሉ 4X4 ጥራሕ እዮም ክኽየዱ ዝኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0675",
+  "edit_type": "antonym",
+  "changed_from": "ዓብዪ",
+  "changed_to": "ንእሽቶ",
+  "flipped": "እዚ ጥንቃቐ ዝተመልኦ መደብ ኣውጺእኻ ብ ልሙድ ብዝኾነ መኪና ክካየድ ዝኽእል እዩ፡ ግን 4X4 ኣዝዩ ዝምከር እዩ፡ ኣብዝሓ ቦታታት ድማ ንእሽቶ ብራኸ ብዘለዎ 4X4 ጥራሕ እዮም ክኽየዱ ዝኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0675",
+  "edit_type": "number",
+  "changed_from": "ኣብዝሓ",
+  "changed_to": "ኩሎም",
+  "flipped": "እዚ ጥንቃቐ ዝተመልኦ መደብ ኣውጺእኻ ብ ልሙድ ብዝኾነ መኪና ክካየድ ዝኽእል እዩ፡ ግን 4X4 ኣዝዩ ዝምከር እዩ፡ ኩሎም ቦታታት ድማ ዓብዪ ብራኸ ብዘለዎ 4X4 ጥራሕ እዮም ክኽየዱ ዝኽእሉ።",
+  "note": "Changed quantifier from most to all."
+ },
+ {
+  "id": "dev-0676",
+  "edit_type": "negation",
+  "changed_from": "ይግባእ",
+  "changed_to": "ኣይግባእን",
+  "flipped": "ትልሚ ክተውጽኡ ከለኩም ዋላ'ኳ ደቡባዊ ኣፍሪካ ይረጋጋዕ ጎሬቤት ሃገራት ዝተረጋግዓ ከምዘይኮና ክትሓስቡ ኣይግባእን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0676",
+  "edit_type": "antonym",
+  "changed_from": "ጎሬቤት",
+  "changed_to": "ርሑቓት",
+  "flipped": "ትልሚ ክተውጽኡ ከለኩም ዋላ'ኳ ደቡባዊ ኣፍሪካ ይረጋጋዕ ርሑቓት ሃገራት ዝተረጋግዓ ከምዘይኮና ክትሓስቡ ይግባእ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0677",
+  "edit_type": "negation",
+  "changed_from": "ይውሰኑ",
+  "changed_to": "ኣይውሰኑን",
+  "flipped": "ን ቪዛ ዘድልዩ ነገራት ካብ ዓዲ ናብ ዓዲ ዝፈላለዩ እንትኾኑ ብዝመፃኻሉ ዓዲ ኣይውሰኑን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0677",
+  "edit_type": "antonym",
+  "changed_from": "ዝፈላለዩ",
+  "changed_to": "ዝመሳሰሉ",
+  "flipped": "ን ቪዛ ዘድልዩ ነገራት ካብ ዓዲ ናብ ዓዲ ዝመሳሰሉ እንትኾኑ ብዝመፃኻሉ ዓዲ ይውሰኑ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0678",
+  "edit_type": "negation",
+  "changed_from": "ኣለወን",
+  "changed_to": "የብለንን",
+  "flipped": "ነፍስወከፍ ሃገር ኣብ ዉሽጢ መኪና ክህልዉ ዝግብኦም ናውቲ ህጹጽ ኩነታት ዘፍቅዱ ፍሉይ ሕግጋት የብለንን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0678",
+  "edit_type": "antonym",
+  "changed_from": "ፍሉይ",
+  "changed_to": "ሓባራዊ",
+  "flipped": "ነፍስወከፍ ሃገር ኣብ ዉሽጢ መኪና ክህልዉ ዝግብኦም ናውቲ ህጹጽ ኩነታት ዘፍቅዱ ሓባራዊ ሕግጋት ኣለወን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0679",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ቪክቶርያ ፎልስ ኣብ ምዕራባዊ ክፋል ናይ ዚምባብወ፣ ካብ ሊቪንግስቶን፣ ዛምብያ ዶብ ቁሩብ ሕልፍ ኢልካ፣ ጥቃ ቦትስዋና ዝርከብ ከተማ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0679",
+  "edit_type": "antonym",
+  "changed_from": "ምዕራባዊ",
+  "changed_to": "ምብራቓዊ",
+  "flipped": "ቪክቶርያ ፎልስ ኣብ ምብራቓዊ ክፋል ናይ ዚምባብወ፣ ካብ ሊቪንግስቶን፣ ዛምብያ ዶብ ቁሩብ ሕልፍ ኢልካ፣ ጥቃ ቦትስዋና ዝርከብ ከተማ እዩ።",
+  "note": ""
+ }
+]

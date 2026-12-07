@@ -1,0 +1,338 @@
+[
+ {
+  "id": "dev-0017",
+  "edit_type": "negation",
+  "changed_from": "ይቆጻጸሮ",
+  "changed_to": "ኣይቆጻጸሮን",
+  "flipped": "ናይ ብሪታንያ ጋዜጣ ዘ ጋርዲያን ከምዝሕብሮ ካብተን 1200 ሸል ትካላት ውሽጢ ነቲ ሲሶ ዝአክል ዝኣክል ዶይቼ ባንኪ ኣይቆጻጸሮን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0017",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym in this context."
+ },
+ {
+  "id": "dev-0017",
+  "edit_type": "number",
+  "changed_from": "1200",
+  "changed_to": "800",
+  "flipped": "ናይ ብሪታንያ ጋዜጣ ዘ ጋርዲያን ከምዝሕብሮ ካብተን 800 ሸል ትካላት ውሽጢ ነቲ ሲሶ ዝአክል ዝኣክል ዶይቼ ባንኪ ይቆጻጸሮ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0018",
+  "edit_type": "negation",
+  "changed_from": "ወረዱ",
+  "changed_to": "ኣይወረዱን",
+  "flipped": "ኣብ መላእ ዓለም ተቃውሞታት ነበሩ ፣ ብዙሓት ናይ ወንጀል ክሳታት፣ ከምኡውን ናይ ኣይስላንድ ከምኡውን ናይ ፓኪስታን መንግስታት መራሕቲ ክልቲኦም ካብ ስልጣኖም ኣይወረዱን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0018",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሓት",
+  "changed_to": "ውሑዳት",
+  "flipped": "ኣብ መላእ ዓለም ተቃውሞታት ነበሩ ፣ ውሑዳት ናይ ወንጀል ክሳታት፣ ከምኡውን ናይ ኣይስላንድ ከምኡውን ናይ ፓኪስታን መንግስታት መራሕቲ ክልቲኦም ካብ ስልጣኖም ወረዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0019",
+  "edit_type": "negation",
+  "changed_from": "ነይሩ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "ማ(Ma)ኣብ ሆንግኮንግ ተወሊዱ፣ ድሓር ኣብ ኒው ዮርክ ዩኒቨርሲቲ ከምኡ'ውን ኣብ ሃርቫርድ ቤት-ትምህርቲ ሕጊ ዝተመሃረ ኮይኑ፣ ኣብ ሓደ እዋን ናይ ኣመሪካ ቀዋሚ መንበሪ ፍቃድ “ግሪን ካርድ” ይውንን ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0019",
+  "edit_type": "antonym",
+  "changed_from": "ቀዋሚ",
+  "changed_to": "ግዝያዊ",
+  "flipped": "ማ(Ma)ኣብ ሆንግኮንግ ተወሊዱ፣ ድሓር ኣብ ኒው ዮርክ ዩኒቨርሲቲ ከምኡ'ውን ኣብ ሃርቫርድ ቤት-ትምህርቲ ሕጊ ዝተመሃረ ኮይኑ፣ ኣብ ሓደ እዋን ናይ ኣመሪካ ግዝያዊ መንበሪ ፍቃድ “ግሪን ካርድ” ይውንን ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0020",
+  "edit_type": "negation",
+  "changed_from": "ከምትኽእል",
+  "changed_to": "ከምዘይትኽእል",
+  "flipped": "ህሴህ ኣብ እዋን አቲ መረጻ ከምዝሓበሮ፣ ኣብ እዋን ቅልውላው ማ ክወፅእ ከምዘይትኽእል ኣፍሊጡ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0020",
+  "edit_type": "antonym",
+  "changed_from": "ክወፅእ",
+  "changed_to": "ክኣቱ",
+  "flipped": "ህሴህ ኣብ እዋን አቲ መረጻ ከምዝሓበሮ፣ ኣብ እዋን ቅልውላው ማ ክኣቱ ከምትኽእል ኣፍሊጡ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0021",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ህሴህ እቲ ፎቶጀኒክ ማ ካብ ኣቕሓ ዝበለጸ ስታይል ኣይኮነን ኢሉ ተኸራኸረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0021",
+  "edit_type": "antonym",
+  "changed_from": "ዝበለጸ",
+  "changed_to": "ዝተሓተ",
+  "flipped": "ህሴህ እቲ ፎቶጀኒክ ማ ካብ ኣቕሓ ዝተሓተ ስታይል እዩ ኢሉ ተኸራኸረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0022",
+  "edit_type": "negation",
+  "changed_from": "ዝጉስጉስ",
+  "changed_to": "ዘይጉስጉስ",
+  "flipped": "ዋላኳ እዞም ክሲታት ይሃልዉ፣ አብ ሓደ ብዛዕባ ምስ ማይንላንድ ቻይና ክህሉ ዝግባእ ናይ ቀረባ ርክብ ዘይጉስጉስ መድረኽ ብቀሊሉ ተዓዊቱ እዩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0022",
+  "edit_type": "antonym",
+  "changed_from": "ብቀሊሉ",
+  "changed_to": "ብጸገም",
+  "flipped": "ዋላኳ እዞም ክሲታት ይሃልዉ፣ አብ ሓደ ብዛዕባ ምስ ማይንላንድ ቻይና ክህሉ ዝግባእ ናይ ቀረባ ርክብ ዝጉስጉስ መድረኽ ብጸገም ተዓዊቱ እዩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0023",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናይ ሎመዓንቲ ብሉፅ ተፃዋቲ እቲ ናይ ዋሽንግተን ካፒታልስ አሌክስ ኦቬችኪን ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0023",
+  "edit_type": "antonym",
+  "changed_from": "ብሉፅ",
+  "changed_to": "ዝሓመቐ",
+  "flipped": "ናይ ሎመዓንቲ ዝሓመቐ ተፃዋቲ እቲ ናይ ዋሽንግተን ካፒታልስ አሌክስ ኦቬችኪን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0024",
+  "edit_type": "negation",
+  "changed_from": "ነበሮ",
+  "changed_to": "ኣይነበሮን",
+  "flipped": "ኣብ ናይ ዋሺንግቶን 5-3 ዓወት ኣብ ልዕሊ ኣትላንታ ትራሸርስ፣ እሱ 2 ሸቶታት ከምኡ'ውን 2 ድጋፋዊ ተዋጽኦታት ኣይነበሮን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0024",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing 'ዓወት' (victory) with 'ስዕረት' (defeat) is unnatural with 'ኣብ ልዕሊ' (over) and the 5-3 score; no other word has a natural antonym here."
+ },
+ {
+  "id": "dev-0024",
+  "edit_type": "number",
+  "changed_from": "5-3",
+  "changed_to": "4-3",
+  "flipped": "ኣብ ናይ ዋሺንግቶን 4-3 ዓወት ኣብ ልዕሊ ኣትላንታ ትራሸርስ፣ እሱ 2 ሸቶታት ከምኡ'ውን 2 ድጋፋዊ ተዋጽኦታት ነበሮ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0025",
+  "edit_type": "negation",
+  "changed_from": "ነይራ",
+  "changed_to": "ኣይነበረትን",
+  "flipped": "ኣብቲ ምሸት ኦቬችኪን ዝገበራ ናይ መጀመርታ ቅብሊት፣ ሮኪ ኒኮላስ ባክቶርም ዘቑፀራ መዐወቲት ሽቶ ኣይነበረትን፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0025",
+  "edit_type": "antonym",
+  "changed_from": "መጀመርታ",
+  "changed_to": "መወዳእታ",
+  "flipped": "ኣብቲ ምሸት ኦቬችኪን ዝገበራ ናይ መወዳእታ ቅብሊት፣ ሮኪ ኒኮላስ ባክቶርም ዘቑፀራ መዐወቲት ሽቶ ነይራ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0025",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only ordinal-like word is 'መጀመርታ' in 'ናይ መጀመርታ', and replacing it with an ordinal such as 'ካልኣይቲ' would require removing 'ናይ' to remain grammatical."
+ },
+ {
+  "id": "dev-0026",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating 'እያ' in the first clause contradicts the second clause, while negating the second clause's compound verb 'ኮይኑ ኣሎ' naturally requires replacing two words ('ኣይኮነን')."
+ },
+ {
+  "id": "dev-0026",
+  "edit_type": "antonym",
+  "changed_from": "ምሸት",
+  "changed_to": "ንጉሆ",
+  "flipped": "ሎሚ ንጉሆ ዘቑፀራ ካልኣይቲ ሽትኡ አብዚ ዓመት መበል 60 እያ፣ እዚ ድማ ድሕሪ 1995-1996 ዓመት ጃቶሚር ጃግርን ማርዮ ሌመይክስን ዝተባሃሉ ክልተ ተፃወቲ ነፍሰወከፎም አብዚ ብርኪ ዓወት ድሕሪ ምብጻሖም እብዚ ዓመት ልዕሊ 60 ሽቶታት ዘቁጸረ ናይ መጀመሪያ ተፃዋታይ ኮይኑ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0026",
+  "edit_type": "number",
+  "changed_from": "ካልኣይቲ",
+  "changed_to": "ሳልሳይቲ",
+  "flipped": "ሎሚ ምሸት ዘቑፀራ ሳልሳይቲ ሽትኡ አብዚ ዓመት መበል 60 እያ፣ እዚ ድማ ድሕሪ 1995-1996 ዓመት ጃቶሚር ጃግርን ማርዮ ሌመይክስን ዝተባሃሉ ክልተ ተፃወቲ ነፍሰወከፎም አብዚ ብርኪ ዓወት ድሕሪ ምብጻሖም እብዚ ዓመት ልዕሊ 60 ሽቶታት ዘቁጸረ ናይ መጀመሪያ ተፃዋታይ ኮይኑ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0027",
+  "edit_type": "negation",
+  "changed_from": "ሒዛ",
+  "changed_to": "ኣይሓዘትን",
+  "flipped": "ባተን ኣብ 2008 ኣብ ዝወጸ ዝርዝር 400 ናይ ኣሜሪካ ሃፋትም ውሽጢ $2.3 ቢልየን ዝኾነ ናይ ሃፍቲ መጠን ብምምዝጋብ መበል 190 ደረጃ ኣይሓዘትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0027",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing 'ሃፋትም' (rich) with 'ድኻታት' (poor) contradicts the '$2.3 billion wealth' figure, and no other word has a natural antonym here."
+ },
+ {
+  "id": "dev-0027",
+  "edit_type": "number",
+  "changed_from": "190",
+  "changed_to": "120",
+  "flipped": "ባተን ኣብ 2008 ኣብ ዝወጸ ዝርዝር 400 ናይ ኣሜሪካ ሃፋትም ውሽጢ $2.3 ቢልየን ዝኾነ ናይ ሃፍቲ መጠን ብምምዝጋብ መበል 120 ደረጃ ሒዛ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0028",
+  "edit_type": "negation",
+  "changed_from": "ነይሩ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "ብ 1950 ካብ ቨርጂንያ ዩኒቨርስቲ ጥበባትን ሳይንስ ኮለጅ ተመሪቑ ከምኡ ድማ ናይቲ ትካል ቀንዲ ለጋሲ ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0028",
+  "edit_type": "antonym",
+  "changed_from": "ቀንዲ",
+  "changed_to": "ንኡስ",
+  "flipped": "ብ 1950 ካብ ቨርጂንያ ዩኒቨርስቲ ጥበባትን ሳይንስ ኮለጅ ተመሪቑ ከምኡ ድማ ናይቲ ትካል ንኡስ ለጋሲ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0028",
+  "edit_type": "number",
+  "changed_from": "1950",
+  "changed_to": "1960",
+  "flipped": "ብ 1960 ካብ ቨርጂንያ ዩኒቨርስቲ ጥበባትን ሳይንስ ኮለጅ ተመሪቑ ከምኡ ድማ ናይቲ ትካል ቀንዲ ለጋሲ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0029",
+  "edit_type": "negation",
+  "changed_from": "ተባሪዑ",
+  "changed_to": "ኣይተባርዐን",
+  "flipped": "ቤት ማእሰርቲ ዒራቕ ኣቡ ጋሪብ ኣብ እዋን ዕግርግር ኣይተባርዐን ነይሩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0029",
+  "edit_type": "antonym",
+  "changed_from": "ዕግርግር",
+  "changed_to": "ህድኣት",
+  "flipped": "ቤት ማእሰርቲ ዒራቕ ኣቡ ጋሪብ ኣብ እዋን ህድኣት ተባሪዑ ነይሩ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0030",
+  "edit_type": "negation",
+  "changed_from": "ኮይኑ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ድሕሪ ናይ ኣሜሪካ ወተሃደራት ምእታዎም፣ ኣብ ልዕሊ እስረኛታት ግፍዒ ይፍጸም ከምዝነበረ ምስተፈልጠ፣ እቲ ቤት-መኣሰርቲ ውሩይ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0030",
+  "edit_type": "antonym",
+  "changed_from": "ምእታዎም",
+  "changed_to": "ምውጻኦም",
+  "flipped": "ድሕሪ ናይ ኣሜሪካ ወተሃደራት ምውጻኦም፣ ኣብ ልዕሊ እስረኛታት ግፍዒ ይፍጸም ከምዝነበረ ምስተፈልጠ፣ እቲ ቤት-መኣሰርቲ ውሩይ ኮይኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0031",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating the main compound verb 'ተጋጭዩ እዩ' naturally requires replacing two words ('ኣይተጋጨወን'), and no other word can be negated naturally on its own."
+ },
+ {
+  "id": "dev-0031",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym in this context; 'ጠጠው ምስበለ' (stopped) is a two-word compound verb."
+ },
+ {
+  "id": "dev-0031",
+  "edit_type": "number",
+  "changed_from": "2008",
+  "changed_to": "2007",
+  "flipped": "ፒኬ ጁኒየር ብ 2007 ኣብኣብ ሲንጋፖር ብዝነበረ ግራንድ ፕሪክስ ንፈርናንዶኣሎንሶ ጠጠው ምስበለ ተጋጭዩ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0032",
+  "edit_type": "negation",
+  "changed_from": "ተንቀሳቒሱ",
+  "changed_to": "ኣይተንቀሳቐሰን",
+  "flipped": "እተን ቅድሚ ኣሎንሶ ዝነበራ መኪና ናብ ነዳዲ ስለዝኸዳ እቲ ጥማር ኣልዒሉ ንክዕወት ኣይተንቀሳቐሰን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0032",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "እተን ድሕሪ ኣሎንሶ ዝነበራ መኪና ናብ ነዳዲ ስለዝኸዳ እቲ ጥማር ኣልዒሉ ንክዕወት ተንቀሳቒሱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0033",
+  "edit_type": "negation",
+  "changed_from": "ተባሪሩ",
+  "changed_to": "ኣይተባረረን",
+  "flipped": "ፒኩዌት ጁንየር ድሕሪ 2009 ናይ ሃንጋሪ ዓብይ ፕሪክስ ካብ ስራሕ ኣይተባረረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0033",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪ",
+  "changed_to": "ቅድሚ",
+  "flipped": "ፒኩዌት ጁንየር ቅድሚ 2009 ናይ ሃንጋሪ ዓብይ ፕሪክስ ካብ ስራሕ ተባሪሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0033",
+  "edit_type": "number",
+  "changed_from": "2009",
+  "changed_to": "2010",
+  "flipped": "ፒኩዌት ጁንየር ድሕሪ 2010 ናይ ሃንጋሪ ዓብይ ፕሪክስ ካብ ስራሕ ተባሪሩ።",
+  "note": ""
+ }
+]

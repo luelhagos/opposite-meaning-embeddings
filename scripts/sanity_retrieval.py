@@ -4,10 +4,10 @@ Usage:
     python scripts/sanity_retrieval.py
     python scripts/sanity_retrieval.py --models labse --split devtest
 
-For every source sentence the model picks the closest English sentence out of
-all English sentences in the split. Top-1 accuracy is the share of sentences
-where that pick is the real translation. Chance is 1 / (number of sentences).
-Results go to results/sanity_retrieval.json.
+For every source sentence the model retrieves the most similar English sentence
+among all English sentences of the split. Top-1 accuracy is the share of source
+sentences for which this is the reference translation. Chance level is
+1 / (number of sentences). Writes results/sanity_retrieval.json.
 """
 
 import argparse

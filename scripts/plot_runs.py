@@ -1,4 +1,4 @@
-"""Charts of the fine-tuning results, for the report and the slides.
+"""Charts of the fine-tuning results.
 
 Usage:
     python scripts/plot_runs.py
@@ -42,10 +42,10 @@ CONTROL_LABELS = {
     "control": "Both languages (control)",
 }
 NOTE = "The negation-only condition is compared with the control trained on both languages."
-# multilingual-E5 keeps its colour from the baseline chart; controls are grey and
-# square, so the two groups differ in shape as well as in colour.
-FLIPS = {"color": "#f47230", "marker": "o", "label": "flipped sentences as negatives"}
-CONTROL = {"color": "#9c9c9c", "marker": "s", "label": "random sentences as negatives (control)"}
+# multilingual-E5 keeps its color from the baseline chart; controls are gray and
+# square, so the two groups differ in shape as well as in color.
+FLIPS = {"color": "#f47230", "marker": "o", "label": "flipped negatives"}
+CONTROL = {"color": "#9c9c9c", "marker": "s", "label": "random negatives (control)"}
 INK, INK_SECONDARY, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
 LANE = 0.17  # vertical offset of the two marks of one row
 
@@ -136,7 +136,7 @@ def accuracy_chart(summary, panels, title, subtitle, out, columns):
         if index % columns:
             ax.tick_params(labelleft=False)
         ax.set_title(name, loc="left", color=INK, fontsize=10.5, fontweight="bold", pad=7)
-        ax.set_title(f"n = {baseline['n']}", loc="right", color=INK_SECONDARY, fontsize=9, pad=7)
+        ax.set_title(f"{baseline['n']} triplets", loc="right", color=INK_SECONDARY, fontsize=9, pad=7)
     for ax in axes.flat[len(panels):]:
         ax.set_visible(False)
 
@@ -224,7 +224,7 @@ def main():
     args.out_dir.mkdir(parents=True, exist_ok=True)
 
     seeds = max(len(model["seeds"]) for model in summary["models"].values())
-    spread = f"Markers show the mean of {seeds} seeds; lines span the lowest and the highest seed."
+    spread = f"Markers show the mean of {seeds} seeds; lines span the lowest and the highest value across seeds."
     accuracy_chart(
         summary,
         [(f"{LANG_NAMES[q]} → {LANG_NAMES[c]}", (q, c, ALL)) for q, c in DIRECTIONS],

@@ -2,6 +2,7 @@
 
 import csv
 import json
+import platform
 import random
 import sys
 from datetime import datetime, timezone
@@ -18,8 +19,8 @@ ENGLISH = "eng_Latn"
 LANGS = ["tir_Ethi", "arb_Arab"]
 EDIT_TYPES = ["negation", "antonym", "number"]
 
-# The first 30 rows of each test file were written by hand by a native speaker.
-# All later flips were drafted by a language model and checked by a native speaker.
+# The first 30 rows of each test file were written by a native speaker. All later
+# flips were drafted with a language model and checked by a native speaker.
 HAND_WRITTEN_ROWS = 30
 SOURCES = ["hand-written", "model draft"]
 
@@ -137,6 +138,7 @@ def run_info(script, seed, device, settings):
         "device": device,
         "settings": settings,
         "versions": {
+            "python": platform.python_version(),
             "sentence_transformers": sentence_transformers.__version__,
             "transformers": transformers.__version__,
             "torch": torch.__version__,

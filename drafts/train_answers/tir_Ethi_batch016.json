@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0255",
+  "edit_type": "negation",
+  "changed_from": "ምብቃዑ",
+  "changed_to": "ዘይምብቃዑ",
+  "flipped": "ድሕሪ ዓሰርተ ዓመት፡ ነቲ ብወገን ሶቪየት ዝርከብ ፡ እቲ ኣብ ህዋ ዝካየድ ዝነበረ ቅድድም ዘይምብቃዑ ዘመልክት ናይ ኣፖሎ-ሶዩዝ ልኡኽ መሪሑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0255",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪ",
+  "changed_to": "ቅድሚ",
+  "flipped": "ቅድሚ ዓሰርተ ዓመት፡ ነቲ ብወገን ሶቪየት ዝርከብ ፡ እቲ ኣብ ህዋ ዝካየድ ዝነበረ ቅድድም ምብቃዑ ዘመልክት ናይ ኣፖሎ-ሶዩዝ ልኡኽ መሪሑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0255",
+  "edit_type": "number",
+  "changed_from": "ዓሰርተ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ድሕሪ ሓሙሽተ ዓመት፡ ነቲ ብወገን ሶቪየት ዝርከብ ፡ እቲ ኣብ ህዋ ዝካየድ ዝነበረ ቅድድም ምብቃዑ ዘመልክት ናይ ኣፖሎ-ሶዩዝ ልኡኽ መሪሑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0256",
+  "edit_type": "negation",
+  "changed_from": "የለን",
+  "changed_to": "ኣሎ",
+  "flipped": "ንሳ ከምዝበለቶ “ንዘይተርፍ መጥቃዕቲ ዝእንፍት ዝኮነ ሓበሬታ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0256",
+  "edit_type": "antonym",
+  "changed_from": "ዝእንፍት",
+  "changed_to": "ዝነጽግ",
+  "flipped": "ንሳ ከምዝበለቶ “ንዘይተርፍ መጥቃዕቲ ዝነጽግ ዝኮነ ሓበሬታ የለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0257",
+  "edit_type": "negation",
+  "changed_from": "ኣይኮነን",
+  "changed_to": "እዩ",
+  "flipped": "ናብ ከቢድ ዘብፅሕ ስግኣት ዋላ እኳ እንተቀነሰ እቲ ስግኣት ሙሉእ ብሙሉእ ጠፊኡ እዩ ማለት እዩ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0257",
+  "edit_type": "antonym",
+  "changed_from": "ከቢድ",
+  "changed_to": "ቀሊል",
+  "flipped": "ናብ ቀሊል ዘብፅሕ ስግኣት ዋላ እኳ እንተቀነሰ እቲ ስግኣት ሙሉእ ብሙሉእ ጠፊኡ እዩ ማለት ኣይኮነን።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0258",
+  "edit_type": "negation",
+  "changed_from": "ገይሩ",
+  "changed_to": "ኣይገበረን",
+  "flipped": "ሰበ-ስልጣን ብዛዕባ ሓቅነት ናይ'ቲ ምፍርፋሕ ፈተነ ርግጸኛ ዋላ ኣይኹኑ እምበር፣ ብልመና ናይ FBI እቲ ናይ ሜሪላን ትራንስፖርት ሰበ-ስልጣን ዕጽዋ ኣይገበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0258",
+  "edit_type": "antonym",
+  "changed_from": "ሓቅነት",
+  "changed_to": "ሓሶት",
+  "flipped": "ሰበ-ስልጣን ብዛዕባ ሓሶት ናይ'ቲ ምፍርፋሕ ፈተነ ርግጸኛ ዋላ ኣይኹኑ እምበር፣ ብልመና ናይ FBI እቲ ናይ ሜሪላን ትራንስፖርት ሰበ-ስልጣን ዕጽዋ ገይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0259",
+  "edit_type": "negation",
+  "changed_from": "ነይሩ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "መንገድታት ብዓበይቲ መካይንን ድሕሪ ምዕጻወን፣ ብ80 ፖሊሳት ዝተሓገዘ ምቕያር መንገዲ ሞተረኛታት ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0259",
+  "edit_type": "antonym",
+  "changed_from": "ብዓበይቲ",
+  "changed_to": "ብንኣሽቱ",
+  "flipped": "መንገድታት ብንኣሽቱ መካይንን ድሕሪ ምዕጻወን፣ ብ80 ፖሊሳት ዝተሓገዘ ምቕያር መንገዲ ሞተረኛታት ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0259",
+  "edit_type": "number",
+  "changed_from": "80",
+  "changed_to": "30",
+  "flipped": "መንገድታት ብዓበይቲ መካይንን ድሕሪ ምዕጻወን፣ ብ30 ፖሊሳት ዝተሓገዘ ምቕያር መንገዲ ሞተረኛታት ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0260",
+  "edit_type": "negation",
+  "changed_from": "ኣይነበረን",
+  "changed_to": "ነይሩ",
+  "flipped": "ኣብቲ ካብቲ ከተማ ውፅእ ኢልካ ዝርከብ መማረፂ መንገዲ ዝተነገረ ከቢድ ናይ ተሽከርከርቲ ፍሰት ምዝንጋዕ ዝተወሃበ ጸብጻብ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0260",
+  "edit_type": "antonym",
+  "changed_from": "ከቢድ",
+  "changed_to": "ቀሊል",
+  "flipped": "ኣብቲ ካብቲ ከተማ ውፅእ ኢልካ ዝርከብ መማረፂ መንገዲ ዝተነገረ ቀሊል ናይ ተሽከርከርቲ ፍሰት ምዝንጋዕ ዝተወሃበ ጸብጻብ ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0261",
+  "edit_type": "negation",
+  "changed_from": "ኣፍሊጣ",
+  "changed_to": "ኣየፍለጠትን",
+  "flipped": "ናይጀርያ ኣቀዲማ AfCFTA ናይ ምጽንባር መደባ ናብቲ ኣኬባ ዘምርሐ ሰሙን ኣየፍለጠትን ነይራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0261",
+  "edit_type": "antonym",
+  "changed_from": "ኣፍሊጣ",
+  "changed_to": "ሓቢኣ",
+  "flipped": "ናይጀርያ ኣቀዲማ AfCFTA ናይ ምጽንባር መደባ ናብቲ ኣኬባ ዘምርሐ ሰሙን ሓቢኣ ነይራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0262",
+  "edit_type": "negation",
+  "changed_from": "ከምትኣቱ",
+  "changed_to": "ከምዘይትኣቱ",
+  "flipped": "ናይ AU ንግዳዊ ከምኡ'ውን ኮሚሽነር ኢንዱስትሪን አልበርት ሙቻንጋ በኒን ከምዘይትኣቱ ኣፍሊጦም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0262",
+  "edit_type": "antonym",
+  "changed_from": "ከምትኣቱ",
+  "changed_to": "ከምትወጽእ",
+  "flipped": "ናይ AU ንግዳዊ ከምኡ'ውን ኮሚሽነር ኢንዱስትሪን አልበርት ሙቻንጋ በኒን ከምትወጽእ ኣፍሊጦም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0263",
+  "edit_type": "negation",
+  "changed_from": "ኢዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እቲ ኮሚሽነር ከምዚ በለ \"ብዛዕባ ናይ መበቆልን ናይ ትራፊክ ኮንን [ሲ]ኢሲንስን ሕግታት ክሳብ ሐዚ ኣይተሰማማዕናን እቲ ዘለና ቐንዲ መሰረት ግን ብ1 ሓምለ 2020 ንግዲ ንምጅማር እኹል ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0263",
+  "edit_type": "antonym",
+  "changed_from": "ንምጅማር",
+  "changed_to": "ንምዝዛም",
+  "flipped": "እቲ ኮሚሽነር ከምዚ በለ \"ብዛዕባ ናይ መበቆልን ናይ ትራፊክ ኮንን [ሲ]ኢሲንስን ሕግታት ክሳብ ሐዚ ኣይተሰማማዕናን እቲ ዘለና ቐንዲ መሰረት ግን ብ1 ሓምለ 2020 ንግዲ ንምዝዛም እኹል ኢዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0263",
+  "edit_type": "number",
+  "changed_from": "2020",
+  "changed_to": "2022",
+  "flipped": "እቲ ኮሚሽነር ከምዚ በለ \"ብዛዕባ ናይ መበቆልን ናይ ትራፊክ ኮንን [ሲ]ኢሲንስን ሕግታት ክሳብ ሐዚ ኣይተሰማማዕናን እቲ ዘለና ቐንዲ መሰረት ግን ብ1 ሓምለ 2022 ንግዲ ንምጅማር እኹል ኢዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0264",
+  "edit_type": "negation",
+  "changed_from": "ጸንሐ",
+  "changed_to": "ኣይጸንሐን",
+  "flipped": "ኣብ እዋን ተልእኾ ናይ'ቲ መደበር ጠፈር ዋላ'ኳ ሓደ ጋይሮስኮፕ እንተጠፍአ፣ ክሳብ ናይ መወዳእታ ጠፈር ዑደት እቲ መደበር ሞራሉ ሓልዩ ኣይጸንሐን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0264",
+  "edit_type": "antonym",
+  "changed_from": "መወዳእታ",
+  "changed_to": "መጀመርታ",
+  "flipped": "ኣብ እዋን ተልእኾ ናይ'ቲ መደበር ጠፈር ዋላ'ኳ ሓደ ጋይሮስኮፕ እንተጠፍአ፣ ክሳብ ናይ መጀመርታ ጠፈር ዑደት እቲ መደበር ሞራሉ ሓልዩ ጸንሐ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0265",
+  "edit_type": "negation",
+  "changed_from": "ኣመሓላለፉ",
+  "changed_to": "ኣየመሓላለፉን",
+  "flipped": "ቺኣኦን ሻሪፖቭን ካብቶም ደፋእቲ ምትዕርራይ ጠባይ ውሑስ ርሕቀት ብምዃን ጸብጻብ ኣየመሓላለፉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0265",
+  "edit_type": "antonym",
+  "changed_from": "ውሑስ",
+  "changed_to": "ሓደገኛ",
+  "flipped": "ቺኣኦን ሻሪፖቭን ካብቶም ደፋእቲ ምትዕርራይ ጠባይ ሓደገኛ ርሕቀት ብምዃን ጸብጻብ ኣመሓላለፉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0266",
+  "edit_type": "negation",
+  "changed_from": "ብምልዓል",
+  "changed_to": "ብዘይምልዓል",
+  "flipped": "ናይ ሩስያ ናይ መሬት መቆፃፀሪ ነታ ጀት ብዘይምልዓል ስሩዕ ኩነታት እቲ ጣቢያ ዳግም ተረኺቡ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0266",
+  "edit_type": "antonym",
+  "changed_from": "ተረኺቡ",
+  "changed_to": "ጠፊኡ",
+  "flipped": "ናይ ሩስያ ናይ መሬት መቆፃፀሪ ነታ ጀት ብምልዓል ስሩዕ ኩነታት እቲ ጣቢያ ዳግም ጠፊኡ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0267",
+  "edit_type": "negation",
+  "changed_from": "ዘቕረበ",
+  "changed_to": "ዘየቕረበ",
+  "flipped": "እዚ ሕጋዊ ጉዳይ ኣብ ቪርጂንያ እዩ ተፈሪዱ፣ ስለምንታይ መሰረት ናይ'ቲ ወሃቢ ኣገልግሎታት ኢንተርነት ዝኾነ፣ ከምኡ'ውን ነቲ ክሲ ዘየቕረበ ኩባንያ AOL ስለዝኾነ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0267",
+  "edit_type": "antonym",
+  "changed_from": "ወሃቢ",
+  "changed_to": "ተቐባሊ",
+  "flipped": "እዚ ሕጋዊ ጉዳይ ኣብ ቪርጂንያ እዩ ተፈሪዱ፣ ስለምንታይ መሰረት ናይ'ቲ ተቐባሊ ኣገልግሎታት ኢንተርነት ዝኾነ፣ ከምኡ'ውን ነቲ ክሲ ዘቕረበ ኩባንያ AOL ስለዝኾነ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0268",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እዚ ናይ ጅምላ ኢ-መይል፣ ማለት ዘይድለዩ መልእኽትታት፣ ናብ መልእክቲ ሳንዱቕ ናይ ተጠቀምቲ ብዘይፍቃድ ምስርጫዉ ገደብ ዝተገብረሉ ናይ 2003 ሕጊ ብምጥቃም ናይ ጥፍኣት ዉሳነ ዝተረኽበሉ ናይ መጀመርታ ጊዜ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0268",
+  "edit_type": "antonym",
+  "changed_from": "ጥፍኣት",
+  "changed_to": "ንጽህና",
+  "flipped": "እዚ ናይ ጅምላ ኢ-መይል፣ ማለት ዘይድለዩ መልእኽትታት፣ ናብ መልእክቲ ሳንዱቕ ናይ ተጠቀምቲ ብዘይፍቃድ ምስርጫዉ ገደብ ዝተገብረሉ ናይ 2003 ሕጊ ብምጥቃም ናይ ንጽህና ዉሳነ ዝተረኽበሉ ናይ መጀመርታ ጊዜ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0268",
+  "edit_type": "number",
+  "changed_from": "2003",
+  "changed_to": "2008",
+  "flipped": "እዚ ናይ ጅምላ ኢ-መይል፣ ማለት ዘይድለዩ መልእኽትታት፣ ናብ መልእክቲ ሳንዱቕ ናይ ተጠቀምቲ ብዘይፍቃድ ምስርጫዉ ገደብ ዝተገብረሉ ናይ 2008 ሕጊ ብምጥቃም ናይ ጥፍኣት ዉሳነ ዝተረኽበሉ ናይ መጀመርታ ጊዜ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0269",
+  "edit_type": "negation",
+  "changed_from": "ኣትዩ",
+  "changed_to": "ኣይኣተወን",
+  "flipped": "ወዲ 21 ዓመት ጂሰስ ካብቲ ናይ ብራዚል ክለብ ፓላሚራስ አብ ዝሓለፈ ዓመት ጥሪ 2017 ብክፍሊት 27£ ናብ ማንቸስተር ሲቲ ኣይኣተወን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0269",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym edit can be made naturally: replacing ዝሓለፈ with ዝመጽእ clashes with the past tense ኣትዩ, replacing ብክፍሊት with ብነጻ clashes with 27£, and replacing ኣትዩ with ወጺኡ is either ungrammatical with ናብ or acts as a paraphrase ('departed from Palmeiras for Manchester City')."
+ },
+ {
+  "id": "dev-0269",
+  "edit_type": "number",
+  "changed_from": "21",
+  "changed_to": "24",
+  "flipped": "ወዲ 24 ዓመት ጂሰስ ካብቲ ናይ ብራዚል ክለብ ፓላሚራስ አብ ዝሓለፈ ዓመት ጥሪ 2017 ብክፍሊት 27£ ናብ ማንቸስተር ሲቲ ኣትዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0270",
+  "edit_type": "negation",
+  "changed_from": "ኣቁጺሩ",
+  "changed_to": "ኣየቁጸረን",
+  "flipped": "ካብኡ ጊዜ ንድሓር፣ እቲ ብራዚላዊ ብኩሉ ውድድራት ነቲ ጋንታ ብምውካል ኣብ ልዕሊ 53 ጸወታታት ዝተሳተፈ ኮይኑ 24 ሸቶታት ድማ ኣየቁጸረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0270",
+  "edit_type": "antonym",
+  "changed_from": "ልዕሊ",
+  "changed_to": "ትሕቲ",
+  "flipped": "ካብኡ ጊዜ ንድሓር፣ እቲ ብራዚላዊ ብኩሉ ውድድራት ነቲ ጋንታ ብምውካል ኣብ ትሕቲ 53 ጸወታታት ዝተሳተፈ ኮይኑ 24 ሸቶታት ድማ ኣቁጺሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0270",
+  "edit_type": "number",
+  "changed_from": "24",
+  "changed_to": "12",
+  "flipped": "ካብኡ ጊዜ ንድሓር፣ እቲ ብራዚላዊ ብኩሉ ውድድራት ነቲ ጋንታ ብምውካል ኣብ ልዕሊ 53 ጸወታታት ዝተሳተፈ ኮይኑ 12 ሸቶታት ድማ ኣቁጺሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0271",
+  "edit_type": "negation",
+  "changed_from": "ከምዘተሓሳሰቦም",
+  "changed_to": "ከምዘየተሓሳሰቦም",
+  "flipped": "ኣብ ቱርኪ ዝርከቡ ህጻናት ከይሓመሙ ሐዚ ብኤ(ኤች5ኤን1) ኣዕዋፍ ኢንፍሉዌንዛ ቫይረስ ተታሒዞም ዝብሉ ሪፖርትታት ከምዘየተሓሳሰቦም ድ/ር ሊ ገሊጾም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0271",
+  "edit_type": "antonym",
+  "changed_from": "ህጻናት",
+  "changed_to": "ዓበይቲ",
+  "flipped": "ኣብ ቱርኪ ዝርከቡ ዓበይቲ ከይሓመሙ ሐዚ ብኤ(ኤች5ኤን1) ኣዕዋፍ ኢንፍሉዌንዛ ቫይረስ ተታሒዞም ዝብሉ ሪፖርትታት ከምዘተሓሳሰቦም ድ/ር ሊ ገሊጾም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0271",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only digits in the sentence appear inside the proper name of the virus strain ኤ(ኤች5ኤን1) (A(H5N1)), not a standalone number, quantity, or unit."
+ }
+]

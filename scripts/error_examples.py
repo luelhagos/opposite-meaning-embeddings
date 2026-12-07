@@ -4,15 +4,18 @@ Usage:
     python scripts/error_examples.py
 
 Reads results/baseline_per_question.csv and results/eval_<run>_seed<seed>_per_question.csv
-and writes results/error_examples.md with three groups of triplets:
+and writes results/error_examples.md with:
+    - counts of the errors of the baseline, of the triplets on which a condition trained
+      with flipped negatives and its control disagree, and of the errors introduced by
+      fine-tuning
     - persistent errors: answered incorrectly by the baseline and by every fine-tuned model
     - corrected errors: answered incorrectly by the baseline and correctly by every model
       trained with flipped negatives
-    - differences between flipped and random negatives: answered correctly by every seed
-      of a condition trained with flipped negatives and incorrectly by every seed of its control
-Each entry gives the sentence id, the language of the candidates, the query languages
-concerned, the edit type, the words that differ between the original and the flipped
-sentence, and the English sentence.
+    - triplets answered correctly by every seed of a condition trained with flipped
+      negatives and incorrectly by every seed of its control
+Each listed entry gives the sentence id, the language of the candidates, the query
+languages concerned, the edit type, the words that differ between the original and the
+flipped sentence, and the English sentence.
 """
 
 import argparse
@@ -46,14 +49,18 @@ def read_texts(path, model):
         }
 
 
+PUNCTUATION = ".,;:!?\"'()«»،؛؟።፣፤፥"
+
+
 def changed_words(original, flipped):
-    """The words that differ, as 'before → after'."""
+    """The words that differ: (words of the original, words of the flipped sentence)."""
     a, b = original.split(), flipped.split()
-    parts = []
+    before, after = [], []
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
         if tag != "equal":
-            parts.append(f"{' '.join(a[i1:i2]) or '(none)'} → {' '.join(b[j1:j2]) or '(none)'}")
-    return "; ".join(parts)
+            before.append(" ".join(a[i1:i2]).strip(PUNCTUATION) or "(none)")
+            after.append(" ".join(b[j1:j2]).strip(PUNCTUATION) or "(none)")
+    return "; ".join(before), "; ".join(after)
 
 
 def by_sentence(keys):
@@ -74,18 +81,28 @@ def section(level, title, description, keys, edit_types, texts, english):
     body = []
     for (candidate_lang, sentence), queries in sorted(rows.items(), key=lambda r: (order[r[0][0]], r[0][1])):
         key = (queries[0], candidate_lang, sentence)
+        before, after = changed_words(*texts[key])
         body.append(
             [
                 sentence,
                 LANG_NAMES[candidate_lang],
                 ", ".join(LANG_NAMES[q] for q in sorted(queries)),
                 edit_types[key],
-                changed_words(*texts[key]).replace("|", "\\|"),
+                before.replace("|", "\\|"),
+                after.replace("|", "\\|"),
                 english[sentence].replace("|", "\\|"),
             ]
         )
-    header = ["Sentence", "Candidates", "Query language", "Edit type", "Original → flipped", "English sentence"]
-    return lines + [table(header, body), ""]
+    header = [
+        "Sentence",
+        "Candidate language",
+        "Query language",
+        "Edit type",
+        "Words in the original",
+        "Words in the flipped sentence",
+        "English sentence",
+    ]
+    return lines + [table(header, body, numbers=False), ""]
 
 
 def main():
@@ -125,10 +142,11 @@ def main():
         for name in with_flips
         if CONTROL_OF[name] in runs
     }
-
-    def training_data(name):
-        text = TRAINING_DATA.get(name, name)
-        return text[0].lower() + text[1:] if text.startswith("Both") else text
+    only_with_control = {
+        name: [k for k in keys if always([name], k, False) and always([CONTROL_OF[name]], k, True)]
+        for name in only_with_flips
+    }
+    introduced = {name: [k for k in keys if baseline[k][1] and always([name], k, False)] for name in with_flips}
 
     def count_row(name, group):
         counts = [sum(edit_types[k] == edit_type for k in group) for edit_type in EDIT_TYPES]
@@ -139,21 +157,45 @@ def main():
         count_row("Persistent errors", persistent),
         count_row("Corrected errors", corrected),
     ]
-    overview += [
-        count_row(f"Correct with flipped negatives, incorrect in the control: {training_data(name)}", group)
-        for name, group in only_with_flips.items()
+    by_condition = [
+        [
+            TRAINING_DATA.get(name, name),
+            len(only_with_flips[name]) if name in only_with_flips else "–",
+            len(only_with_control[name]) if name in only_with_control else "–",
+            len(introduced[name]),
+        ]
+        for name in with_flips
     ]
     lines = [
         "# Error analysis: example sentences",
         "",
         f"Base model: `{base_name}`. The test set has {len(keys)} triplets; the baseline answers "
         f"{len(baseline_errors)} of them incorrectly. A triplet is one query with an original sentence and its "
-        "flipped version as candidates, so a sentence can occur with several query languages. "
-        "Generated by `scripts/error_examples.py`.",
+        "flipped version as candidates, so a sentence can occur with two query languages. In the counts below, "
+        "a sentence is counted once per candidate language. Generated by `scripts/error_examples.py`.",
         "",
         "## Overview",
         "",
+        "Persistent errors are answered incorrectly by the baseline and by every fine-tuned model. Corrected "
+        "errors are answered incorrectly by the baseline and correctly by every model trained with flipped "
+        "negatives.",
+        "",
         table(["Group", "Triplets", "Sentences"] + [t.capitalize() for t in EDIT_TYPES], overview),
+        "",
+        "Number of triplets on which a condition trained with flipped negatives and its control disagree, and "
+        "number of errors introduced by fine-tuning. A triplet is counted only when all seeds of a condition "
+        "give the same answer. An introduced error is a triplet that the baseline answers correctly and the "
+        "condition answers incorrectly.",
+        "",
+        table(
+            [
+                "Training data",
+                "Correct with flipped negatives, incorrect in the control",
+                "Incorrect with flipped negatives, correct in the control",
+                "Errors introduced with flipped negatives",
+            ],
+            by_condition,
+        ),
         "",
     ]
     lines += section(

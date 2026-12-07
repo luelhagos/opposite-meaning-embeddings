@@ -1,14 +1,18 @@
 {
   "run": {
     "script": "summarize_runs.py",
-    "time_utc": "2026-12-07T18:33:35+00:00",
+    "time_utc": "2026-12-07T19:16:16+00:00",
     "settings": {
       "results_dir": "results",
       "base_model": "intfloat/multilingual-e5-base",
       "bootstrap_resamples": 10000,
       "bootstrap_seed": 0,
       "triplets": 758,
-      "sentences": 196
+      "sentences": 196,
+      "sentences_by_candidate_lang": {
+        "tir_Ethi": 185,
+        "arb_Arab": 194
+      }
     }
   },
   "models": {
@@ -2724,6 +2728,1488 @@
         0.955556,
         0.977778
       ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 1,
+      "mean": 0.802703,
+      "min": 0.802703,
+      "max": 0.802703,
+      "per_seed": [
+        0.802703
+      ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 1,
+      "mean": 0.936508,
+      "min": 0.936508,
+      "max": 0.936508,
+      "per_seed": [
+        0.936508
+      ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 1,
+      "mean": 0.636986,
+      "min": 0.636986,
+      "max": 0.636986,
+      "per_seed": [
+        0.636986
+      ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 1,
+      "mean": 0.877551,
+      "min": 0.877551,
+      "max": 0.877551,
+      "per_seed": [
+        0.877551
+      ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 1,
+      "mean": 0.871134,
+      "min": 0.871134,
+      "max": 0.871134,
+      "per_seed": [
+        0.871134
+      ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 1,
+      "mean": 0.930556,
+      "min": 0.930556,
+      "max": 0.930556,
+      "per_seed": [
+        0.930556
+      ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 1,
+      "mean": 0.753247,
+      "min": 0.753247,
+      "max": 0.753247,
+      "per_seed": [
+        0.753247
+      ]
+    },
+    {
+      "model": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 1,
+      "mean": 0.977778,
+      "min": 0.977778,
+      "max": 0.977778,
+      "per_seed": [
+        0.977778
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 3,
+      "mean": 0.841441,
+      "min": 0.837838,
+      "max": 0.845946,
+      "per_seed": [
+        0.845946,
+        0.837838,
+        0.840541
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 3,
+      "mean": 0.965608,
+      "min": 0.960317,
+      "max": 0.97619,
+      "per_seed": [
+        0.960317,
+        0.97619,
+        0.960317
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 3,
+      "mean": 0.707763,
+      "min": 0.69863,
+      "max": 0.712329,
+      "per_seed": [
+        0.712329,
+        0.69863,
+        0.712329
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 3,
+      "mean": 0.880952,
+      "min": 0.867347,
+      "max": 0.897959,
+      "per_seed": [
+        0.897959,
+        0.867347,
+        0.877551
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 3,
+      "mean": 0.907216,
+      "min": 0.902062,
+      "max": 0.914948,
+      "per_seed": [
+        0.902062,
+        0.914948,
+        0.904639
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 3,
+      "mean": 0.946759,
+      "min": 0.923611,
+      "max": 0.958333,
+      "per_seed": [
+        0.923611,
+        0.958333,
+        0.958333
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 3,
+      "mean": 0.833333,
+      "min": 0.824675,
+      "max": 0.844156,
+      "per_seed": [
+        0.844156,
+        0.831169,
+        0.824675
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 3,
+      "mean": 0.97037,
+      "min": 0.955556,
+      "max": 0.988889,
+      "per_seed": [
+        0.966667,
+        0.988889,
+        0.955556
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 3,
+      "mean": 0.854054,
+      "min": 0.845946,
+      "max": 0.859459,
+      "per_seed": [
+        0.856757,
+        0.859459,
+        0.845946
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 3,
+      "mean": 0.952381,
+      "min": 0.952381,
+      "max": 0.952381,
+      "per_seed": [
+        0.952381,
+        0.952381,
+        0.952381
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 3,
+      "mean": 0.730594,
+      "min": 0.712329,
+      "max": 0.746575,
+      "per_seed": [
+        0.746575,
+        0.732877,
+        0.712329
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 3,
+      "mean": 0.911565,
+      "min": 0.897959,
+      "max": 0.928571,
+      "per_seed": [
+        0.897959,
+        0.928571,
+        0.908163
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 3,
+      "mean": 0.920103,
+      "min": 0.912371,
+      "max": 0.930412,
+      "per_seed": [
+        0.917526,
+        0.912371,
+        0.930412
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 3,
+      "mean": 0.979167,
+      "min": 0.972222,
+      "max": 0.986111,
+      "per_seed": [
+        0.979167,
+        0.986111,
+        0.972222
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 3,
+      "mean": 0.82684,
+      "min": 0.805195,
+      "max": 0.857143,
+      "per_seed": [
+        0.818182,
+        0.805195,
+        0.857143
+      ]
+    },
+    {
+      "model": "arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 3,
+      "mean": 0.985185,
+      "min": 0.977778,
+      "max": 0.988889,
+      "per_seed": [
+        0.988889,
+        0.977778,
+        0.988889
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 3,
+      "mean": 0.858559,
+      "min": 0.848649,
+      "max": 0.867568,
+      "per_seed": [
+        0.859459,
+        0.848649,
+        0.867568
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 3,
+      "mean": 0.973545,
+      "min": 0.968254,
+      "max": 0.97619,
+      "per_seed": [
+        0.968254,
+        0.97619,
+        0.97619
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 3,
+      "mean": 0.723744,
+      "min": 0.712329,
+      "max": 0.732877,
+      "per_seed": [
+        0.732877,
+        0.712329,
+        0.726027
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 3,
+      "mean": 0.911565,
+      "min": 0.887755,
+      "max": 0.938776,
+      "per_seed": [
+        0.908163,
+        0.887755,
+        0.938776
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 3,
+      "mean": 0.908076,
+      "min": 0.904639,
+      "max": 0.912371,
+      "per_seed": [
+        0.912371,
+        0.904639,
+        0.907216
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 3,
+      "mean": 0.979167,
+      "min": 0.979167,
+      "max": 0.979167,
+      "per_seed": [
+        0.979167,
+        0.979167,
+        0.979167
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 3,
+      "mean": 0.809524,
+      "min": 0.798701,
+      "max": 0.824675,
+      "per_seed": [
+        0.805195,
+        0.798701,
+        0.824675
+      ]
+    },
+    {
+      "model": "both",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 3,
+      "mean": 0.962963,
+      "min": 0.933333,
+      "max": 0.988889,
+      "per_seed": [
+        0.988889,
+        0.966667,
+        0.933333
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 3,
+      "mean": 0.844144,
+      "min": 0.835135,
+      "max": 0.859459,
+      "per_seed": [
+        0.837838,
+        0.859459,
+        0.835135
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 3,
+      "mean": 0.986772,
+      "min": 0.984127,
+      "max": 0.992063,
+      "per_seed": [
+        0.984127,
+        0.992063,
+        0.984127
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 3,
+      "mean": 0.703196,
+      "min": 0.678082,
+      "max": 0.739726,
+      "per_seed": [
+        0.691781,
+        0.739726,
+        0.678082
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 3,
+      "mean": 0.870748,
+      "min": 0.867347,
+      "max": 0.877551,
+      "per_seed": [
+        0.867347,
+        0.867347,
+        0.877551
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 3,
+      "mean": 0.91323,
+      "min": 0.904639,
+      "max": 0.920103,
+      "per_seed": [
+        0.914948,
+        0.920103,
+        0.904639
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 3,
+      "mean": 0.981481,
+      "min": 0.979167,
+      "max": 0.986111,
+      "per_seed": [
+        0.979167,
+        0.986111,
+        0.979167
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 3,
+      "mean": 0.816017,
+      "min": 0.798701,
+      "max": 0.824675,
+      "per_seed": [
+        0.824675,
+        0.824675,
+        0.798701
+      ]
+    },
+    {
+      "model": "negation",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 3,
+      "mean": 0.97037,
+      "min": 0.966667,
+      "max": 0.977778,
+      "per_seed": [
+        0.966667,
+        0.977778,
+        0.966667
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 3,
+      "mean": 0.836036,
+      "min": 0.816216,
+      "max": 0.848649,
+      "per_seed": [
+        0.843243,
+        0.848649,
+        0.816216
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 3,
+      "mean": 0.949735,
+      "min": 0.936508,
+      "max": 0.960317,
+      "per_seed": [
+        0.960317,
+        0.952381,
+        0.936508
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 3,
+      "mean": 0.703196,
+      "min": 0.664384,
+      "max": 0.732877,
+      "per_seed": [
+        0.712329,
+        0.732877,
+        0.664384
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 3,
+      "mean": 0.887755,
+      "min": 0.887755,
+      "max": 0.887755,
+      "per_seed": [
+        0.887755,
+        0.887755,
+        0.887755
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 3,
+      "mean": 0.904639,
+      "min": 0.899485,
+      "max": 0.912371,
+      "per_seed": [
+        0.902062,
+        0.899485,
+        0.912371
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 3,
+      "mean": 0.972222,
+      "min": 0.972222,
+      "max": 0.972222,
+      "per_seed": [
+        0.972222,
+        0.972222,
+        0.972222
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 3,
+      "mean": 0.809524,
+      "min": 0.798701,
+      "max": 0.818182,
+      "per_seed": [
+        0.811688,
+        0.798701,
+        0.818182
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 3,
+      "mean": 0.959259,
+      "min": 0.944444,
+      "max": 0.977778,
+      "per_seed": [
+        0.944444,
+        0.955556,
+        0.977778
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 3,
+      "mean": 0.811712,
+      "min": 0.805405,
+      "max": 0.818919,
+      "per_seed": [
+        0.818919,
+        0.810811,
+        0.805405
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 3,
+      "mean": 0.920635,
+      "min": 0.912698,
+      "max": 0.936508,
+      "per_seed": [
+        0.936508,
+        0.912698,
+        0.912698
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 3,
+      "mean": 0.691781,
+      "min": 0.684932,
+      "max": 0.69863,
+      "per_seed": [
+        0.69863,
+        0.691781,
+        0.684932
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 3,
+      "mean": 0.85034,
+      "min": 0.846939,
+      "max": 0.857143,
+      "per_seed": [
+        0.846939,
+        0.857143,
+        0.846939
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 3,
+      "mean": 0.890893,
+      "min": 0.886598,
+      "max": 0.896907,
+      "per_seed": [
+        0.889175,
+        0.896907,
+        0.886598
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 3,
+      "mean": 0.944444,
+      "min": 0.9375,
+      "max": 0.958333,
+      "per_seed": [
+        0.9375,
+        0.958333,
+        0.9375
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 3,
+      "mean": 0.790043,
+      "min": 0.785714,
+      "max": 0.792208,
+      "per_seed": [
+        0.792208,
+        0.792208,
+        0.785714
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 3,
+      "mean": 0.977778,
+      "min": 0.977778,
+      "max": 0.977778,
+      "per_seed": [
+        0.977778,
+        0.977778,
+        0.977778
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "seeds": 3,
+      "mean": 0.817117,
+      "min": 0.778378,
+      "max": 0.843243,
+      "per_seed": [
+        0.82973,
+        0.843243,
+        0.778378
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "seeds": 3,
+      "mean": 0.944444,
+      "min": 0.928571,
+      "max": 0.960317,
+      "per_seed": [
+        0.944444,
+        0.960317,
+        0.928571
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "seeds": 3,
+      "mean": 0.687215,
+      "min": 0.609589,
+      "max": 0.732877,
+      "per_seed": [
+        0.719178,
+        0.732877,
+        0.609589
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "seeds": 3,
+      "mean": 0.846939,
+      "min": 0.836735,
+      "max": 0.857143,
+      "per_seed": [
+        0.846939,
+        0.857143,
+        0.836735
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "seeds": 3,
+      "mean": 0.910653,
+      "min": 0.909794,
+      "max": 0.912371,
+      "per_seed": [
+        0.909794,
+        0.912371,
+        0.909794
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "seeds": 3,
+      "mean": 0.969907,
+      "min": 0.965278,
+      "max": 0.979167,
+      "per_seed": [
+        0.979167,
+        0.965278,
+        0.965278
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "seeds": 3,
+      "mean": 0.824675,
+      "min": 0.811688,
+      "max": 0.837662,
+      "per_seed": [
+        0.811688,
+        0.837662,
+        0.824675
+      ]
+    },
+    {
+      "model": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "seeds": 3,
+      "mean": 0.962963,
+      "min": 0.955556,
+      "max": 0.966667,
+      "per_seed": [
+        0.966667,
+        0.955556,
+        0.966667
+      ]
+    }
+  ],
+  "accuracy_by_source": [
+    {
+      "model": "baseline",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 1,
+      "mean": 0.683333,
+      "min": 0.683333,
+      "max": 0.683333,
+      "per_seed": [
+        0.683333
+      ]
+    },
+    {
+      "model": "baseline",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 1,
+      "mean": 0.825806,
+      "min": 0.825806,
+      "max": 0.825806,
+      "per_seed": [
+        0.825806
+      ]
+    },
+    {
+      "model": "baseline",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 1,
+      "mean": 0.85,
+      "min": 0.85,
+      "max": 0.85,
+      "per_seed": [
+        0.85
+      ]
+    },
+    {
+      "model": "baseline",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 1,
+      "mean": 0.875,
+      "min": 0.875,
+      "max": 0.875,
+      "per_seed": [
+        0.875
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.722222,
+      "min": 0.7,
+      "max": 0.75,
+      "per_seed": [
+        0.75,
+        0.7,
+        0.716667
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 3,
+      "mean": 0.864516,
+      "min": 0.864516,
+      "max": 0.864516,
+      "per_seed": [
+        0.864516,
+        0.864516,
+        0.864516
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.877778,
+      "min": 0.866667,
+      "max": 0.883333,
+      "per_seed": [
+        0.866667,
+        0.883333,
+        0.883333
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 3,
+      "mean": 0.912602,
+      "min": 0.908537,
+      "max": 0.920732,
+      "per_seed": [
+        0.908537,
+        0.920732,
+        0.908537
+      ]
+    },
+    {
+      "model": "arabic",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.777778,
+      "min": 0.75,
+      "max": 0.8,
+      "per_seed": [
+        0.8,
+        0.783333,
+        0.75
+      ]
+    },
+    {
+      "model": "arabic",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 3,
+      "mean": 0.868817,
+      "min": 0.864516,
+      "max": 0.874194,
+      "per_seed": [
+        0.867742,
+        0.874194,
+        0.864516
+      ]
+    },
+    {
+      "model": "arabic",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.872222,
+      "min": 0.85,
+      "max": 0.883333,
+      "per_seed": [
+        0.883333,
+        0.85,
+        0.883333
+      ]
+    },
+    {
+      "model": "arabic",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 3,
+      "mean": 0.928862,
+      "min": 0.92378,
+      "max": 0.939024,
+      "per_seed": [
+        0.92378,
+        0.92378,
+        0.939024
+      ]
+    },
+    {
+      "model": "both",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.766667,
+      "min": 0.733333,
+      "max": 0.783333,
+      "per_seed": [
+        0.783333,
+        0.733333,
+        0.783333
+      ]
+    },
+    {
+      "model": "both",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 3,
+      "mean": 0.876344,
+      "min": 0.870968,
+      "max": 0.883871,
+      "per_seed": [
+        0.874194,
+        0.870968,
+        0.883871
+      ]
+    },
+    {
+      "model": "both",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.883333,
+      "min": 0.866667,
+      "max": 0.9,
+      "per_seed": [
+        0.866667,
+        0.9,
+        0.883333
+      ]
+    },
+    {
+      "model": "both",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 3,
+      "mean": 0.912602,
+      "min": 0.905488,
+      "max": 0.920732,
+      "per_seed": [
+        0.920732,
+        0.905488,
+        0.911585
+      ]
+    },
+    {
+      "model": "negation",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.705556,
+      "min": 0.683333,
+      "max": 0.733333,
+      "per_seed": [
+        0.683333,
+        0.733333,
+        0.7
+      ]
+    },
+    {
+      "model": "negation",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 3,
+      "mean": 0.870968,
+      "min": 0.86129,
+      "max": 0.883871,
+      "per_seed": [
+        0.867742,
+        0.883871,
+        0.86129
+      ]
+    },
+    {
+      "model": "negation",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.9,
+      "min": 0.883333,
+      "max": 0.916667,
+      "per_seed": [
+        0.9,
+        0.916667,
+        0.883333
+      ]
+    },
+    {
+      "model": "negation",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 3,
+      "mean": 0.91565,
+      "min": 0.908537,
+      "max": 0.920732,
+      "per_seed": [
+        0.917683,
+        0.920732,
+        0.908537
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.733333,
+      "min": 0.716667,
+      "max": 0.766667,
+      "per_seed": [
+        0.716667,
+        0.766667,
+        0.716667
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 3,
+      "mean": 0.855914,
+      "min": 0.835484,
+      "max": 0.867742,
+      "per_seed": [
+        0.867742,
+        0.864516,
+        0.835484
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.877778,
+      "min": 0.866667,
+      "max": 0.883333,
+      "per_seed": [
+        0.883333,
+        0.866667,
+        0.883333
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 3,
+      "mean": 0.909553,
+      "min": 0.905488,
+      "max": 0.917683,
+      "per_seed": [
+        0.905488,
+        0.905488,
+        0.917683
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.638889,
+      "min": 0.633333,
+      "max": 0.65,
+      "per_seed": [
+        0.633333,
+        0.633333,
+        0.65
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 3,
+      "mean": 0.845161,
+      "min": 0.835484,
+      "max": 0.854839,
+      "per_seed": [
+        0.854839,
+        0.845161,
+        0.835484
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.888889,
+      "min": 0.866667,
+      "max": 0.9,
+      "per_seed": [
+        0.9,
+        0.866667,
+        0.9
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 3,
+      "mean": 0.89126,
+      "min": 0.884146,
+      "max": 0.902439,
+      "per_seed": [
+        0.887195,
+        0.902439,
+        0.884146
+      ]
+    },
+    {
+      "model": "control",
+      "candidate_lang": "tir_Ethi",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.688889,
+      "min": 0.616667,
+      "max": 0.733333,
+      "per_seed": [
+        0.716667,
+        0.733333,
+        0.616667
+      ]
+    },
+    {
+      "model": "control",
+      "candidate_lang": "tir_Ethi",
+      "source": "model draft",
+      "n": 310,
+      "seeds": 3,
+      "mean": 0.841935,
+      "min": 0.809677,
+      "max": 0.864516,
+      "per_seed": [
+        0.851613,
+        0.864516,
+        0.809677
+      ]
+    },
+    {
+      "model": "control",
+      "candidate_lang": "arb_Arab",
+      "source": "hand-written",
+      "n": 60,
+      "seeds": 3,
+      "mean": 0.888889,
+      "min": 0.866667,
+      "max": 0.916667,
+      "per_seed": [
+        0.883333,
+        0.916667,
+        0.866667
+      ]
+    },
+    {
+      "model": "control",
+      "candidate_lang": "arb_Arab",
+      "source": "model draft",
+      "n": 328,
+      "seeds": 3,
+      "mean": 0.914634,
+      "min": 0.911585,
+      "max": 0.917683,
+      "per_seed": [
+        0.914634,
+        0.911585,
+        0.917683
+      ]
     }
   ],
   "retrieval": [
@@ -2960,7 +4446,8 @@
         0.8732,
         0.8685
       ],
-      "mean_train_seconds": 25.766667
+      "mean_train_seconds": 25.766667,
+      "mean_final_loss": 0.263767
     },
     {
       "model": "tigrinya",
@@ -2973,7 +4460,8 @@
         0.9668,
         0.9763
       ],
-      "mean_train_seconds": 25.766667
+      "mean_train_seconds": 25.766667,
+      "mean_final_loss": 0.263767
     },
     {
       "model": "arabic",
@@ -2986,7 +4474,8 @@
         0.8451,
         0.8451
       ],
-      "mean_train_seconds": 25.666667
+      "mean_train_seconds": 25.666667,
+      "mean_final_loss": 0.129167
     },
     {
       "model": "arabic",
@@ -2999,7 +4488,8 @@
         0.9621,
         0.9573
       ],
-      "mean_train_seconds": 25.666667
+      "mean_train_seconds": 25.666667,
+      "mean_final_loss": 0.129167
     },
     {
       "model": "both",
@@ -3012,7 +4502,8 @@
         0.8638,
         0.8685
       ],
-      "mean_train_seconds": 51.8
+      "mean_train_seconds": 51.8,
+      "mean_final_loss": 0.160367
     },
     {
       "model": "both",
@@ -3025,7 +4516,8 @@
         0.9668,
         0.9763
       ],
-      "mean_train_seconds": 51.8
+      "mean_train_seconds": 51.8,
+      "mean_final_loss": 0.160367
     },
     {
       "model": "negation",
@@ -3038,7 +4530,8 @@
         0.8263,
         0.8263
       ],
-      "mean_train_seconds": 23.3
+      "mean_train_seconds": 23.3,
+      "mean_final_loss": 0.0449
     },
     {
       "model": "negation",
@@ -3051,7 +4544,8 @@
         0.9716,
         0.9384
       ],
-      "mean_train_seconds": 23.3
+      "mean_train_seconds": 23.3,
+      "mean_final_loss": 0.0449
     },
     {
       "model": "control_tigrinya",
@@ -3064,7 +4558,8 @@
         0.8451,
         0.8404
       ],
-      "mean_train_seconds": 25.533333
+      "mean_train_seconds": 25.533333,
+      "mean_final_loss": 0.002367
     },
     {
       "model": "control_tigrinya",
@@ -3077,7 +4572,8 @@
         0.9573,
         0.9431
       ],
-      "mean_train_seconds": 25.533333
+      "mean_train_seconds": 25.533333,
+      "mean_final_loss": 0.002367
     },
     {
       "model": "control_arabic",
@@ -3090,7 +4586,8 @@
         0.8028,
         0.7981
       ],
-      "mean_train_seconds": 26.666667
+      "mean_train_seconds": 26.666667,
+      "mean_final_loss": 0.000233
     },
     {
       "model": "control_arabic",
@@ -3103,7 +4600,8 @@
         0.9384,
         0.9621
       ],
-      "mean_train_seconds": 26.666667
+      "mean_train_seconds": 26.666667,
+      "mean_final_loss": 0.000233
     },
     {
       "model": "control",
@@ -3116,7 +4614,8 @@
         0.8357,
         0.831
       ],
-      "mean_train_seconds": 48.666667
+      "mean_train_seconds": 48.666667,
+      "mean_final_loss": 0.0176
     },
     {
       "model": "control",
@@ -3129,7 +4628,8 @@
         0.9431,
         0.9242
       ],
-      "mean_train_seconds": 48.666667
+      "mean_train_seconds": 48.666667,
+      "mean_final_loss": 0.0176
     }
   ],
   "comparisons": [
@@ -6211,6 +7711,1238 @@
       "ci95": [
         -0.014815,
         0.059259
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.038739,
+      "ci95": [
+        -0.004505,
+        0.083784
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.029101,
+      "ci95": [
+        -0.026455,
+        0.089947
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.070776,
+      "ci95": [
+        -0.018265,
+        0.1621
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": 0.003401,
+      "ci95": [
+        -0.054422,
+        0.064626
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.036082,
+      "ci95": [
+        0.006873,
+        0.06701
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.016204,
+      "ci95": [
+        -0.025463,
+        0.060185
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.080087,
+      "ci95": [
+        0.02381,
+        0.142857
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": -0.007407,
+      "ci95": [
+        -0.033333,
+        0.025926
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.051351,
+      "ci95": [
+        0.006306,
+        0.095495
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.015873,
+      "ci95": [
+        -0.015873,
+        0.050265
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.093607,
+      "ci95": [
+        -0.006849,
+        0.196347
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": 0.034014,
+      "ci95": [
+        -0.017007,
+        0.095238
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.048969,
+      "ci95": [
+        0.023196,
+        0.076482
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.048611,
+      "ci95": [
+        0.013889,
+        0.087963
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.073593,
+      "ci95": [
+        0.021645,
+        0.12987
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": 0.007407,
+      "ci95": [
+        0.0,
+        0.022222
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.055856,
+      "ci95": [
+        0.011712,
+        0.102703
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.037037,
+      "ci95": [
+        0.007937,
+        0.071429
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.086758,
+      "ci95": [
+        -0.009132,
+        0.187215
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": 0.034014,
+      "ci95": [
+        -0.027211,
+        0.108844
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.036942,
+      "ci95": [
+        0.008591,
+        0.06701
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.048611,
+      "ci95": [
+        0.013889,
+        0.090278
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.056277,
+      "ci95": [
+        -0.004329,
+        0.121212
+      ]
+    },
+    {
+      "model": "both",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": -0.014815,
+      "ci95": [
+        -0.033333,
+        -0.0
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.041441,
+      "ci95": [
+        0.001802,
+        0.082883
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.050265,
+      "ci95": [
+        0.005291,
+        0.10582
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.06621,
+      "ci95": [
+        -0.015982,
+        0.152968
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": -0.006803,
+      "ci95": [
+        -0.05102,
+        0.034014
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.042096,
+      "ci95": [
+        0.012887,
+        0.072165
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.050926,
+      "ci95": [
+        0.013889,
+        0.090278
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.062771,
+      "ci95": [
+        -0.0,
+        0.12987
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": -0.007407,
+      "ci95": [
+        -0.018519,
+        0.0
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.033333,
+      "ci95": [
+        -0.001802,
+        0.069369
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.013228,
+      "ci95": [
+        -0.031746,
+        0.066138
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.06621,
+      "ci95": [
+        -0.002283,
+        0.139269
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": 0.010204,
+      "ci95": [
+        -0.034014,
+        0.057823
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.033505,
+      "ci95": [
+        0.007732,
+        0.060997
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.041667,
+      "ci95": [
+        0.0,
+        0.083333
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.056277,
+      "ci95": [
+        0.006494,
+        0.11039
+      ]
+    },
+    {
+      "model": "control_tigrinya",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": -0.018519,
+      "ci95": [
+        -0.040741,
+        0.0
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.009009,
+      "ci95": [
+        -0.026126,
+        0.044144
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": -0.015873,
+      "ci95": [
+        -0.07672,
+        0.039683
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.054795,
+      "ci95": [
+        -0.015982,
+        0.127911
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": -0.027211,
+      "ci95": [
+        -0.061224,
+        0.0
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.019759,
+      "ci95": [
+        -0.006873,
+        0.046392
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.013889,
+      "ci95": [
+        -0.023148,
+        0.053241
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.036797,
+      "ci95": [
+        -0.017316,
+        0.093074
+      ]
+    },
+    {
+      "model": "control_arabic",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": 0.0,
+      "ci95": [
+        -0.033333,
+        0.033333
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.014414,
+      "ci95": [
+        -0.021622,
+        0.052252
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.007937,
+      "ci95": [
+        -0.039683,
+        0.058201
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.050228,
+      "ci95": [
+        -0.025114,
+        0.130137
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": -0.030612,
+      "ci95": [
+        -0.07483,
+        0.010204
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.039519,
+      "ci95": [
+        0.013746,
+        0.067869
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.039352,
+      "ci95": [
+        -0.0,
+        0.081019
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.071429,
+      "ci95": [
+        0.021645,
+        0.12987
+      ]
+    },
+    {
+      "model": "control",
+      "against": "baseline",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": -0.014815,
+      "ci95": [
+        -0.037037,
+        0.0
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.005405,
+      "ci95": [
+        -0.025225,
+        0.036937
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.015873,
+      "ci95": [
+        -0.02381,
+        0.058201
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.004566,
+      "ci95": [
+        -0.052511,
+        0.061644
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": -0.006803,
+      "ci95": [
+        -0.064626,
+        0.054422
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.002577,
+      "ci95": [
+        -0.014605,
+        0.019759
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": -0.025463,
+      "ci95": [
+        -0.048611,
+        -0.006944
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.02381,
+      "ci95": [
+        -0.010823,
+        0.058442
+      ]
+    },
+    {
+      "model": "tigrinya",
+      "against": "control_tigrinya",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": 0.011111,
+      "ci95": [
+        -0.018519,
+        0.048148
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.042342,
+      "ci95": [
+        -0.004505,
+        0.090991
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.031746,
+      "ci95": [
+        -0.029101,
+        0.097884
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.038813,
+      "ci95": [
+        -0.054795,
+        0.130137
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": 0.061224,
+      "ci95": [
+        -0.003401,
+        0.136054
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.02921,
+      "ci95": [
+        0.007732,
+        0.050687
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.034722,
+      "ci95": [
+        0.011574,
+        0.0625
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": 0.036797,
+      "ci95": [
+        -0.008658,
+        0.082251
+      ]
+    },
+    {
+      "model": "arabic",
+      "against": "control_arabic",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": 0.007407,
+      "ci95": [
+        -0.011111,
+        0.033333
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.041441,
+      "ci95": [
+        0.004505,
+        0.079279
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.029101,
+      "ci95": [
+        -0.010582,
+        0.074074
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.03653,
+      "ci95": [
+        -0.038813,
+        0.109589
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": 0.064626,
+      "ci95": [
+        0.006803,
+        0.136054
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": -0.002577,
+      "ci95": [
+        -0.022337,
+        0.016323
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.009259,
+      "ci95": [
+        0.002315,
+        0.018519
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": -0.015152,
+      "ci95": [
+        -0.060606,
+        0.032468
+      ]
+    },
+    {
+      "model": "both",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": 0.0,
+      "ci95": [
+        -0.022222,
+        0.025926
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "all",
+      "n": 370,
+      "sentences": 185,
+      "difference": 0.027027,
+      "ci95": [
+        0.000901,
+        0.054955
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "negation",
+      "n": 126,
+      "sentences": 63,
+      "difference": 0.042328,
+      "ci95": [
+        0.002646,
+        0.092593
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "antonym",
+      "n": 146,
+      "sentences": 73,
+      "difference": 0.015982,
+      "ci95": [
+        -0.02968,
+        0.063927
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "tir_Ethi",
+      "edit_type": "number",
+      "n": 98,
+      "sentences": 49,
+      "difference": 0.02381,
+      "ci95": [
+        -0.013605,
+        0.064626
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "all",
+      "n": 388,
+      "sentences": 194,
+      "difference": 0.002577,
+      "ci95": [
+        -0.017182,
+        0.022337
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "negation",
+      "n": 144,
+      "sentences": 72,
+      "difference": 0.011574,
+      "ci95": [
+        -0.00463,
+        0.032407
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "antonym",
+      "n": 154,
+      "sentences": 77,
+      "difference": -0.008658,
+      "ci95": [
+        -0.056277,
+        0.036797
+      ]
+    },
+    {
+      "model": "negation",
+      "against": "control",
+      "query_lang": "all",
+      "candidate_lang": "arb_Arab",
+      "edit_type": "number",
+      "n": 90,
+      "sentences": 45,
+      "difference": 0.007407,
+      "ci95": [
+        -0.007407,
+        0.025926
       ]
     }
   ]

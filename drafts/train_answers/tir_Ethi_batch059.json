@@ -1,0 +1,178 @@
+[
+ {
+  "id": "dev-0986",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ፍሉያት መለለዪታት ናይ ሃገረ ኖርወይ፣ ብተዛማዲ ናብ ጥጡሓት በረኽቲ ከበሳታት ዝመርሑ ጸዳፍ ወሽመጣትን ስንጭሮታትን ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0986",
+  "edit_type": "antonym",
+  "changed_from": "በረኽቲ",
+  "changed_to": "ትሑታት",
+  "flipped": "ፍሉያት መለለዪታት ናይ ሃገረ ኖርወይ፣ ብተዛማዲ ናብ ጥጡሓት ትሑታት ከበሳታት ዝመርሑ ጸዳፍ ወሽመጣትን ስንጭሮታትን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0987",
+  "edit_type": "negation",
+  "changed_from": "ይጽውዑ",
+  "changed_to": "ኣይጽውዑን",
+  "flipped": "እዞም ከበሳ ብዙሕ ጊዜ “ቪድዴ” ተባሂሎም ኣይጽውዑን ፣ ትርጉሙ ሰፊሕ ፣ ክፉት ኦም ዘይብሉ ቦታ ፣ ወሰን ዘይብሉ ስፍሓት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0987",
+  "edit_type": "antonym",
+  "changed_from": "ሰፊሕ",
+  "changed_to": "ጸቢብ",
+  "flipped": "እዞም ከበሳ ብዙሕ ጊዜ “ቪድዴ” ተባሂሎም ይጽውዑ ፣ ትርጉሙ ጸቢብ ፣ ክፉት ኦም ዘይብሉ ቦታ ፣ ወሰን ዘይብሉ ስፍሓት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0988",
+  "edit_type": "negation",
+  "changed_from": "ዘየብሉ",
+  "changed_to": "ዘለዎ",
+  "flipped": "አብ ሮጋላንድን አግደርን “ሀይ” ዝባሃል ትርጉሙ ድማ ተኽሊ ዘለዎ መሬት ማለት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0988",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym; changing ዘየብሉ to ዘለዎ is a negation edit, and the other content words are proper nouns or terms without clear opposites."
+ },
+ {
+  "id": "dev-0989",
+  "edit_type": "negation",
+  "changed_from": "ኣይኮነን",
+  "changed_to": "እዩ",
+  "flipped": "ናይ በረድ ጥርቅም(ክምችት) ዝተረጋግአ እዩ፣ ግን ካብቲ ጎቦ ይወርዱ እዮም። እዚ ኣብ ናይ በረድ ድልድል(ቢንቶ) ክድብዝዝ ዝኽእል ነቓዓት፣ ስንጣቓት የኸትል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0989",
+  "edit_type": "antonym",
+  "changed_from": "ክድብዝዝ",
+  "changed_to": "ክንጽር",
+  "flipped": "ናይ በረድ ጥርቅም(ክምችት) ዝተረጋግአ ኣይኮነን፣ ግን ካብቲ ጎቦ ይወርዱ እዮም። እዚ ኣብ ናይ በረድ ድልድል(ቢንቶ) ክንጽር ዝኽእል ነቓዓት፣ ስንጣቓት የኸትል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0990",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "ናይ እቲ ናይ በረድ በዓቲ መናድቕን ናሕሲን ክፈርሱ ይኽእሉን እቶም ነቓዓት ድማ ክዕጸዉ ኣይክእሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0990",
+  "edit_type": "antonym",
+  "changed_from": "ክዕጸዉ",
+  "changed_to": "ክኽፈቱ",
+  "flipped": "ናይ እቲ ናይ በረድ በዓቲ መናድቕን ናሕሲን ክፈርሱ ይኽእሉን እቶም ነቓዓት ድማ ክኽፈቱ ይኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0991",
+  "edit_type": "negation",
+  "changed_from": "ይወድቁ",
+  "changed_to": "ኣይወድቁን",
+  "flipped": "ኣብ ናይ በረድ ኹምራ ጫፍ ዓበይቲ ቑራሳት እናተገምዑ ኣይወድቁን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0991",
+  "edit_type": "antonym",
+  "changed_from": "ዓበይቲ",
+  "changed_to": "ንኣሽቱ",
+  "flipped": "ኣብ ናይ በረድ ኹምራ ጫፍ ንኣሽቱ ቑራሳት እናተገምዑ ይወድቁ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0992",
+  "edit_type": "negation",
+  "changed_from": "ይመረፅ",
+  "changed_to": "ኣይምረፅን",
+  "flipped": "እቲ ንበረኽቲ ቦታታት ናይ ጎብነይቲ ወቕቲ ኣብ ናይ ህንዲ ክረምቲ ኣይምረፅን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0992",
+  "edit_type": "antonym",
+  "changed_from": "ክረምቲ",
+  "changed_to": "ሓጋይ",
+  "flipped": "እቲ ንበረኽቲ ቦታታት ናይ ጎብነይቲ ወቕቲ ኣብ ናይ ህንዲ ሓጋይ ይመረፅ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0993",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎም",
+  "changed_to": "የብሎምን",
+  "flipped": "ኮይኑ ግን ፣ኣብ ሓጋይ እዋን በብዓይነቱ ዓይነት ፅባቀ ከምኡውን መልክዕ የብሎምን ፣ ብዙሕ ናይ ኮረብታ ምደበር ጥዑይ ዓቐን ዘሎ ሃሳስ በረድ ተቐበለ ከምኡውን ከም ስኪንግ ከምኡውን ናይ በረድ ምንሽርታት ምንቅስቓሳት ይህብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0993",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ውሑድ",
+  "flipped": "ኮይኑ ግን ፣ኣብ ሓጋይ እዋን በብዓይነቱ ዓይነት ፅባቀ ከምኡውን መልክዕ ኣለዎም ፣ ውሑድ ናይ ኮረብታ ምደበር ጥዑይ ዓቐን ዘሎ ሃሳስ በረድ ተቐበለ ከምኡውን ከም ስኪንግ ከምኡውን ናይ በረድ ምንሽርታት ምንቅስቓሳት ይህብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0994",
+  "edit_type": "negation",
+  "changed_from": "እየን",
+  "changed_to": "ኣይኮናን",
+  "flipped": "ውሑዳት ኣየር መንገድታት ጥራሕ ኣይኮናን ናይ ሓዘን በረራ ኣገልግሎት ዘቕርባ፣ ነቲ ናይ መወዳእታ ሰዓት ናይ ቀብሪ ጉዕዞ ንእሽተይ ክፍሊቱ ብምቕናስ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0994",
+  "edit_type": "antonym",
+  "changed_from": "ብምቕናስ",
+  "changed_to": "ብምውሳኽ",
+  "flipped": "ውሑዳት ኣየር መንገድታት ጥራሕ እየን ናይ ሓዘን በረራ ኣገልግሎት ዘቕርባ፣ ነቲ ናይ መወዳእታ ሰዓት ናይ ቀብሪ ጉዕዞ ንእሽተይ ክፍሊቱ ብምውሳኽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0995",
+  "edit_type": "negation",
+  "changed_from": "ዚህባ",
+  "changed_to": "ዘይህባ",
+  "flipped": "ገለ ኻብተን ነዚ ዘይህባ መራኽብ ኣየር ካናዳ፣ ደልታ ኣየር ላይንስ፣ ሉፍታን፤ ኻብ ሕቡራት መንግስትታት ኣመሪካ ወይ ካናዳ ንዚመጻ በረራታት ከምኡውን ዌስትጀት ኪጥቀሳ ይከኣላ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0995",
+  "edit_type": "antonym",
+  "changed_from": "ዚህባ",
+  "changed_to": "ዚኽልክላ",
+  "flipped": "ገለ ኻብተን ነዚ ዚኽልክላ መራኽብ ኣየር ካናዳ፣ ደልታ ኣየር ላይንስ፣ ሉፍታን፤ ኻብ ሕቡራት መንግስትታት ኣመሪካ ወይ ካናዳ ንዚመጻ በረራታት ከምኡውን ዌስትጀት ኪጥቀሳ ይከኣላ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0996",
+  "edit_type": "negation",
+  "changed_from": "ኣለካ",
+  "changed_to": "የብልካን",
+  "flipped": "ብኹሉ ኩነታት ብቀጥታ ካብቲ መንገዲ ኣየር ብስልክኻ ክትምዝግቦ የብልካን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0996",
+  "edit_type": "antonym",
+  "changed_from": "ብቀጥታ",
+  "changed_to": "ብተዘዋዋሪ",
+  "flipped": "ብኹሉ ኩነታት ብተዘዋዋሪ ካብቲ መንገዲ ኣየር ብስልክኻ ክትምዝግቦ ኣለካ።",
+  "note": ""
+ }
+]

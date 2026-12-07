@@ -1,0 +1,298 @@
+[
+ {
+  "id": "dev-0595",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ዋህዮ ናይ ሂወት (ነገራት) ኦርጋኒክ ብጣዕሚ ዝንኣሰ ቅርጻዊ ከምኡውን ተግባራዊ ክፋል ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0595",
+  "edit_type": "antonym",
+  "changed_from": "ዝንኣሰ",
+  "changed_to": "ዝዓበየ",
+  "flipped": "ዋህዮ ናይ ሂወት (ነገራት) ኦርጋኒክ ብጣዕሚ ዝዓበየ ቅርጻዊ ከምኡውን ተግባራዊ ክፋል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0596",
+  "edit_type": "negation",
+  "changed_from": "ዝነቐለት",
+  "changed_to": "ዘይነቐለት",
+  "flipped": "እታ “ሴል” ትብል ቃል ካብ ላቲን “ሴላ” ዘይነቐለት ኮይና ንእሽተይ ክፍሊ ማለት ድማ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0596",
+  "edit_type": "antonym",
+  "changed_from": "ንእሽተይ",
+  "changed_to": "ዓባይ",
+  "flipped": "እታ “ሴል” ትብል ቃል ካብ ላቲን “ሴላ” ዝነቐለት ኮይና ዓባይ ክፍሊ ማለት ድማ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0597",
+  "edit_type": "negation",
+  "changed_from": "ከምዝኾኑ",
+  "changed_to": "ከምዘይኮኑ",
+  "flipped": "ህይወት ዘለዎም ነገራት እንተደኣ ብማይክሮስኮፕ ሪኢኹም ካብ አናእሽተይ ርቡዓት ኩርናዓት ወይ ኩዕሶታት ዝተሰርHኡ ከምዘይኮኑ ትዕዘቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0597",
+  "edit_type": "antonym",
+  "changed_from": "አናእሽተይ",
+  "changed_to": "ዓበይቲ",
+  "flipped": "ህይወት ዘለዎም ነገራት እንተደኣ ብማይክሮስኮፕ ሪኢኹም ካብ ዓበይቲ ርቡዓት ኩርናዓት ወይ ኩዕሶታት ዝተሰርHኡ ከምዝኾኑ ትዕዘቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0598",
+  "edit_type": "negation",
+  "changed_from": "ሪእዩ",
+  "changed_to": "ኣይረኣየን",
+  "flipped": "ኢንግሊዛዊ ናይ ስነ ህይወት ተመራማሪ ሮበርት ሁክ ብማይክሮስኮፕ አናእሽተይ ርቡዕ ኩርናዓት ኣብ ኮርክ ኣይረኣየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0598",
+  "edit_type": "antonym",
+  "changed_from": "አናእሽተይ",
+  "changed_to": "ዓበይቲ",
+  "flipped": "ኢንግሊዛዊ ናይ ስነ ህይወት ተመራማሪ ሮበርት ሁክ ብማይክሮስኮፕ ዓበይቲ ርቡዕ ኩርናዓት ኣብ ኮርክ ሪእዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0599",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ናይ ገዛ ክፍሊ ኣይኮኑን ዝመስሉ። ንሱ ዝሞቱ ዋህዮታት ንምዕዛብ እቲ ቀዳማይ ሰብ እዩ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0599",
+  "edit_type": "antonym",
+  "changed_from": "ዝሞቱ",
+  "changed_to": "ህያዋን",
+  "flipped": "ናይ ገዛ ክፍሊ እዮም ዝመስሉ። ንሱ ህያዋን ዋህዮታት ንምዕዛብ እቲ ቀዳማይ ሰብ እዩ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0599",
+  "edit_type": "number",
+  "changed_from": "ቀዳማይ",
+  "changed_to": "ካልኣይ",
+  "flipped": "ናይ ገዛ ክፍሊ እዮም ዝመስሉ። ንሱ ዝሞቱ ዋህዮታት ንምዕዛብ እቲ ካልኣይ ሰብ እዩ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0600",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing the negation from 'ኣይክእልን' makes the contrastive construction 'ደኣ እምበር' ungrammatical, as it requires opposite polarity between the two clauses."
+ },
+ {
+  "id": "dev-0600",
+  "edit_type": "antonym",
+  "changed_from": "ኪልወጥ",
+  "changed_to": "ኪጸንዕ",
+  "flipped": "ባእታታት ኰነ ውሁዳት ካብ ሓደ ግዝኣት ናብ ካልእ ኪግዕዝ ደኣ እምበር ኪጸንዕ ኣይክእልን እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0600",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "'ሓደ' is part of the correlative expression 'ካብ ሓደ ... ናብ ካልእ' ('from one ... to another') rather than a countable quantity; replacing it with another number sounds unnatural."
+ },
+ {
+  "id": "dev-0601",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "ናይትሮጅን ጋዝ ከም ናይትሮጅን ፈሳሲ ሓደ ዓይነት ባህሪ የብሉን። እቲ ፈሳሲ ዝፀዓቐ እዩ ግን እቶም ሞለኩል ሓደ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0601",
+  "edit_type": "antonym",
+  "changed_from": "ዝፀዓቐ",
+  "changed_to": "ዝቐጠነ",
+  "flipped": "ናይትሮጅን ጋዝ ከም ናይትሮጅን ፈሳሲ ሓደ ዓይነት ባህሪ ኣለዎ። እቲ ፈሳሲ ዝቐጠነ እዩ ግን እቶም ሞለኩል ሓደ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0602",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ማይ ሓደ ኣብነት እዩ። ማይ ብክልተ ሃይዶርጀን ኣቶምን ሓደ ኦክሲጀን ኣቶምን ዝተሰርሐ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0602",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym in this context ('ዝተሰርሐ' means 'composed of' here and lacks a natural single-word opposite)."
+ },
+ {
+  "id": "dev-0602",
+  "edit_type": "number",
+  "changed_from": "ብክልተ",
+  "changed_to": "ብሰለስተ",
+  "flipped": "ማይ ሓደ ኣብነት እዩ። ማይ ብሰለስተ ሃይዶርጀን ኣቶምን ሓደ ኦክሲጀን ኣቶምን ዝተሰርሐ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0603",
+  "edit_type": "negation",
+  "changed_from": "አለዎም",
+  "changed_to": "የብሎምን",
+  "flipped": "ጋዝ፣ ፈሳሲ ይኹን ደረቕ ሓደ ዓይነተ ሞለኪውል የብሎምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0603",
+  "edit_type": "antonym",
+  "changed_from": "ሓደ",
+  "changed_to": "ዝተፈላለየ",
+  "flipped": "ጋዝ፣ ፈሳሲ ይኹን ደረቕ ዝተፈላለየ ዓይነተ ሞለኪውል አለዎም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0604",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ዋላ እኳ ኣካላዊ ኩነታቱ ዝቕየር እንተኾነ ኬሚካላዊ ባህርዩ ግን ሓደ ዓይነት ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0604",
+  "edit_type": "antonym",
+  "changed_from": "ሓደ",
+  "changed_to": "ዝተፈልየ",
+  "flipped": "ዋላ እኳ ኣካላዊ ኩነታቱ ዝቕየር እንተኾነ ኬሚካላዊ ባህርዩ ግን ዝተፈልየ ዓይነት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0605",
+  "edit_type": "negation",
+  "changed_from": "ዝፈጥርን",
+  "changed_to": "ዘይፈጥርን",
+  "flipped": "ግዜ ኩሉሻዕ ኣብ ዝርከብን ንሕድሕድ ንሰርሖ ነገር ጽዕንቶ ዘይፈጥርን ንምርድኡ ኣዝዩ ዘጸግምን ነገር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0605",
+  "edit_type": "antonym",
+  "changed_from": "ዘጸግምን",
+  "changed_to": "ዝቐልልን",
+  "flipped": "ግዜ ኩሉሻዕ ኣብ ዝርከብን ንሕድሕድ ንሰርሖ ነገር ጽዕንቶ ዝፈጥርን ንምርድኡ ኣዝዩ ዝቐልልን ነገር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0606",
+  "edit_type": "negation",
+  "changed_from": "ተኻይድሉ",
+  "changed_to": "ዘይተኻየደሉ",
+  "flipped": "ጊዜ ንኣሻሓት ዓመታት ብሃይማኖታዊ፣ ብፍልስፍናን በተመራመርቲ ምሁራን ፅንዓት ዘይተኻየደሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0606",
+  "edit_type": "antonym",
+  "changed_from": "ብሃይማኖታዊ",
+  "changed_to": "ብዓለማዊ",
+  "flipped": "ጊዜ ንኣሻሓት ዓመታት ብዓለማዊ፣ ብፍልስፍናን በተመራመርቲ ምሁራን ፅንዓት ተኻይድሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0607",
+  "edit_type": "negation",
+  "changed_from": "ዝከይድ",
+  "changed_to": "ዘይከይድ",
+  "flipped": "ጊዜ ከም ተከታተሊ ፍጻመታት ካብ መጻኢ ጀሚሩ ብሕጂ ኣቢሉ ናብ ሕሉፍ ዘይከይድ እና ነስተማቕሮ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0607",
+  "edit_type": "antonym",
+  "changed_from": "ተከታተሊ",
+  "changed_to": "ዝተቘራረጹ",
+  "flipped": "ጊዜ ከም ዝተቘራረጹ ፍጻመታት ካብ መጻኢ ጀሚሩ ብሕጂ ኣቢሉ ናብ ሕሉፍ ዝከይድ እና ነስተማቕሮ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0608",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ጊዜ እውን ናይ ኩነታት ንውሓት ግዜ ነነፃፅረሉ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0608",
+  "edit_type": "antonym",
+  "changed_from": "ንውሓት",
+  "changed_to": "ሕጽረት",
+  "flipped": "ጊዜ እውን ናይ ኩነታት ሕጽረት ግዜ ነነፃፅረሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0609",
+  "edit_type": "negation",
+  "changed_from": "ይካኣል",
+  "changed_to": "ኣይከኣልን",
+  "flipped": "እቲ ዝሓልፍ ዘሎ ጊዜ በቶም ዝካየዱ ዘለው ኩነታት ብምዕዛብ ምልክት ምግባር ኣይከኣልን እዩ። ብዑደት ዝፍፀሙ ዘለው ኩነታት በቢ ግዚኡ ተደጋጊሞም ዝፍጠሩ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0609",
+  "edit_type": "antonym",
+  "changed_from": "ዝሓልፍ",
+  "changed_to": "ዝመጽእ",
+  "flipped": "እቲ ዝመጽእ ዘሎ ጊዜ በቶም ዝካየዱ ዘለው ኩነታት ብምዕዛብ ምልክት ምግባር ይካኣል እዩ። ብዑደት ዝፍፀሙ ዘለው ኩነታት በቢ ግዚኡ ተደጋጊሞም ዝፍጠሩ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0610",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ኣብዚ ሐዚ እዋን ኮምፒውተራትነን ስእሊታትን ቪድዮታትን ተጠቒምካ ስራሕቲ ንምስራሕ ዝጠቕሙሉ ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0610",
+  "edit_type": "antonym",
+  "changed_from": "ንምስራሕ",
+  "changed_to": "ንምብልሻው",
+  "flipped": "ኣብዚ ሐዚ እዋን ኮምፒውተራትነን ስእሊታትን ቪድዮታትን ተጠቒምካ ስራሕቲ ንምብልሻው ዝጠቕሙሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0611",
+  "edit_type": "negation",
+  "changed_from": "ይስርሑ",
+  "changed_to": "ኣይስርሑን",
+  "flipped": "ዝተረሓሓቐ ኣኒሜሽን ብኮምፒተር ኣይስርሑን፣እዚ ዓይነት ኣኒሜሽን ኣብ ቴሌቪዥንን ፊልምታትን ብሰፊሑ ኣብ ጥቕሚ ይውዕሉ ኣለዉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0611",
+  "edit_type": "antonym",
+  "changed_from": "ብሰፊሑ",
+  "changed_to": "ሳሕቲ",
+  "flipped": "ዝተረሓሓቐ ኣኒሜሽን ብኮምፒተር ይስርሑ፣እዚ ዓይነት ኣኒሜሽን ኣብ ቴሌቪዥንን ፊልምታትን ሳሕቲ ኣብ ጥቕሚ ይውዕሉ ኣለዉ።",
+  "note": ""
+ }
+]

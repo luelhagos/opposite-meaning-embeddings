@@ -1,4 +1,4 @@
-"""Check the hand-written flips before they are used.
+"""Validate the flipped test sentences.
 
 Usage:
     python scripts/check_flips.py
@@ -119,6 +119,7 @@ def main():
 
     flores = {row["id"]: row for row in load_flores("devtest")}
     failed = False
+    edit_types = {}
     for lang in args.lang:
         path = args.flips_dir / f"flips_{lang}.csv"
         if not path.exists():
@@ -142,6 +143,15 @@ def main():
             write_html(lang, shown, problems, out)
             print("  Review page:", out)
         failed = failed or bool(problems)
+        edit_types[lang] = {f["id"]: f["edit_type"] for f in flips}
+    if len(edit_types) == 2:
+        first, second = edit_types.values()
+        shared = sorted(set(first) & set(second))
+        different = sum(first[i] != second[i] for i in shared)
+        print(
+            f"Both languages: {len(set(first) | set(second))} sentences have a flip in at least one language, "
+            f"{len(shared)} in both; {different} of these have a different edit type in the two languages."
+        )
     sys.exit(1 if failed else 0)
 
 

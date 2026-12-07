@@ -1,0 +1,322 @@
+[
+ {
+  "id": "dev-0442",
+  "edit_type": "negation",
+  "changed_from": "ወረርዋ",
+  "changed_to": "ኣይወረርዋን",
+  "flipped": "ኣብተን ናይ መወዳእታ ዓመታት መበል 18 ዘመን እውን ቭየትናም ንካምቦድያ ኣይወረርዋን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0442",
+  "edit_type": "antonym",
+  "changed_from": "መወዳእታ",
+  "changed_to": "መጀመርታ",
+  "flipped": "ኣብተን ናይ መጀመርታ ዓመታት መበል 18 ዘመን እውን ቭየትናም ንካምቦድያ ወረርዋ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0442",
+  "edit_type": "number",
+  "changed_from": "18",
+  "changed_to": "19",
+  "flipped": "ኣብተን ናይ መወዳእታ ዓመታት መበል 19 ዘመን እውን ቭየትናም ንካምቦድያ ወረርዋ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0443",
+  "edit_type": "negation",
+  "changed_from": "ዘይወግዓዊ",
+  "changed_to": "ወግዓዊ",
+  "flipped": "ካብ ቨነዝወላውያን ዓሰርተ ሸሞንተ ሚእታዊት ስራሕ ዘይብሎም ኢዮም መብዛሕትኦም ከኣ ኣብ ወግዓዊ ቝጠባ ኢዮም ዝሰርሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0443",
+  "edit_type": "antonym",
+  "changed_from": "መብዛሕትኦም",
+  "changed_to": "ውሑዳቶም",
+  "flipped": "ካብ ቨነዝወላውያን ዓሰርተ ሸሞንተ ሚእታዊት ስራሕ ዘይብሎም ኢዮም ውሑዳቶም ከኣ ኣብ ዘይወግዓዊ ቝጠባ ኢዮም ዝሰርሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0443",
+  "edit_type": "number",
+  "changed_from": "ሸሞንተ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ካብ ቨነዝወላውያን ዓሰርተ ሓሙሽተ ሚእታዊት ስራሕ ዘይብሎም ኢዮም መብዛሕትኦም ከኣ ኣብ ዘይወግዓዊ ቝጠባ ኢዮም ዝሰርሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0444",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኰኑን",
+  "flipped": "ክልተ ሲሶ ኻብቨነዝወላውያን ኣብ ክፍሊ ኣገልግሎት ኣይኰኑን ዚሰርሑ ፣ እዚ ኸኣ ዳርጋ ርብዒ ኣብ ኢንዱስትሪ ሓምሻይ ከኣ ኣብ ሕርሻ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0444",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No content word in the sentence has a natural lexical antonym (only fractions, economic sectors, and 'work')."
+ },
+ {
+  "id": "dev-0444",
+  "edit_type": "number",
+  "changed_from": "ሓምሻይ",
+  "changed_to": "ዓስራይ",
+  "flipped": "ክልተ ሲሶ ኻብቨነዝወላውያን ኣብ ክፍሊ ኣገልግሎት እዮም ዚሰርሑ ፣ እዚ ኸኣ ዳርጋ ርብዒ ኣብ ኢንዱስትሪ ዓስራይ ከኣ ኣብ ሕርሻ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0445",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ሓደ ሚእታዊት ጥራይ ኣብ ኢንዱስትሪ ነዳዲ ዘይቲ ዚሰርሑ እኳ እንተ ዀኑ ንቬንዝወላውያን ኣገዳሲ ኢንዱስትሪ ነዳዲ ዘይቲ ኣይኰነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0445",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word has a natural non-negated lexical antonym; the opposite of 'ኣገዳሲ' (important) is a negated form ('ዘየገድስ')."
+ },
+ {
+  "id": "dev-0445",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ዓሰርተ",
+  "flipped": "ዓሰርተ ሚእታዊት ጥራይ ኣብ ኢንዱስትሪ ነዳዲ ዘይቲ ዚሰርሑ እኳ እንተ ዀኑ ንቬንዝወላውያን ኣገዳሲ ኢንዱስትሪ ነዳዲ ዘይቲ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0446",
+  "edit_type": "negation",
+  "changed_from": "ሓጊዝዋ ኢዩ",
+  "changed_to": "ኣይሓገዛን",
+  "flipped": "እታ ሃገር ናጽነታ ኣብ ዝጀመረሉ እዋን እቲ ሲንጋፖር ኣትክልትን ስፍራ ኣታኽልትን ዝነበራ ክእለት ነታ ደሴት ናብ ትሮፒካዊት ከተማ ስፍራ ኣታኽልቲ ኣብ ምቕያር ኣይሓገዛን።",
+  "note": "Compound perfect 'ሓጊዝዋ ኢዩ' drops the auxiliary 'ኢዩ' when negated."
+ },
+ {
+  "id": "dev-0446",
+  "edit_type": "antonym",
+  "changed_from": "ዝጀመረሉ",
+  "changed_to": "ዘብቅዐሉ",
+  "flipped": "እታ ሃገር ናጽነታ ኣብ ዘብቅዐሉ እዋን እቲ ሲንጋፖር ኣትክልትን ስፍራ ኣታኽልትን ዝነበራ ክእለት ነታ ደሴት ናብ ትሮፒካዊት ከተማ ስፍራ ኣታኽልቲ ኣብ ምቕያር ሓጊዝዋ ኢዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0447",
+  "edit_type": "negation",
+  "changed_from": "ተመርጸት",
+  "changed_to": "ኣይተመርጸትን",
+  "flipped": "ብ1981 ቫንዳ ሚስ ዦኣኪም እትበሃል ድቓላ ዕምባባ ናይታ ሃገር ክትከውን ኣይተመርጸትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0447",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word admits a natural lexical antonym in this syntactic frame (e.g., 'ተነጽገት' is unnatural after 'ክትከውን')."
+ },
+ {
+  "id": "dev-0447",
+  "edit_type": "number",
+  "changed_from": "1981",
+  "changed_to": "1991",
+  "flipped": "ብ1991 ቫንዳ ሚስ ዦኣኪም እትበሃል ድቓላ ዕምባባ ናይታ ሃገር ክትከውን ተመርጸት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0448",
+  "edit_type": "negation",
+  "changed_from": "ይኸዱ",
+  "changed_to": "ኣይከዱን",
+  "flipped": "ኣብ ከባቢ ጥቅምቲ ዳርጋ 1.5 ሚልዮን ዝዀኑ በላዕቲ ኣታኽልቲ እንስሳታት ካብ ሰሜናዊ ዅድዅዶታት ዝናም ንምርካብ ንፈለግ ማራ ሰጊሮም ናብ ደቡባዊ ጐላጕል ኣይከዱን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0448",
+  "edit_type": "antonym",
+  "changed_from": "ደቡባዊ",
+  "changed_to": "ሰሜናዊ",
+  "flipped": "ኣብ ከባቢ ጥቅምቲ ዳርጋ 1.5 ሚልዮን ዝዀኑ በላዕቲ ኣታኽልቲ እንስሳታት ካብ ሰሜናዊ ዅድዅዶታት ዝናም ንምርካብ ንፈለግ ማራ ሰጊሮም ናብ ሰሜናዊ ጐላጕል ይኸዱ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0448",
+  "edit_type": "number",
+  "changed_from": "1.5",
+  "changed_to": "2.5",
+  "flipped": "ኣብ ከባቢ ጥቅምቲ ዳርጋ 2.5 ሚልዮን ዝዀኑ በላዕቲ ኣታኽልቲ እንስሳታት ካብ ሰሜናዊ ዅድዅዶታት ዝናም ንምርካብ ንፈለግ ማራ ሰጊሮም ናብ ደቡባዊ ጐላጕል ይኸዱ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0449",
+  "edit_type": "negation",
+  "changed_from": "ተመለስ",
+  "changed_to": "ኣይትመለስ",
+  "flipped": "ድሕሪኡ ኣብ ከባቢ ሚያዝያ ዝናም ምስ ዘነመ እንደገና ንፈለግ ማራ ሰጊርካ ብሸነኽ ምዕራብ ናብ ሰሜን ኣይትመለስ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0449",
+  "edit_type": "antonym",
+  "changed_from": "ምዕራብ",
+  "changed_to": "ምብራቕ",
+  "flipped": "ድሕሪኡ ኣብ ከባቢ ሚያዝያ ዝናም ምስ ዘነመ እንደገና ንፈለግ ማራ ሰጊርካ ብሸነኽ ምብራቕ ናብ ሰሜን ተመለስ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0450",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "ዞባ ሰረንጌቲ ሃገራዊ መናፈሻ ሰረንጌቲ ዞባ ዕቝባ ኖጎሮንጎሮ ከምኡውን ኣብ ታንዛንያ ዝርከብ ሕዛእቲ ጸወታታት ማስዋ ከምኡውን ኣብ ኬንያ ዝርከብ ሃገራዊ መዝገብ ማራ ማሳይ የብሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0450",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence lists proper names with only 'ዝርከብ' and 'ኣለዎ', none of which have a natural non-negated lexical antonym."
+ },
+ {
+  "id": "dev-0451",
+  "edit_type": "negation",
+  "changed_from": "የድሊ",
+  "changed_to": "ኣየድልን",
+  "flipped": "ኣሳታፊ መራኸቢ ብዙሓን ንምድላው ልሙድ ዝዀነ ባህላዊ ኽእለት ከምኡውን ኣብ ኣሳታፊ ኽፍልታት (ናይ ታሪኽ ኣውድዮን ቪድዮን ምትዕርራይ ዛንታ ምንጋር ወዘተ) ዝማሃር መሳርሒታት ኣየድልን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0451",
+  "edit_type": "antonym",
+  "changed_from": "ባህላዊ",
+  "changed_to": "ዘመናዊ",
+  "flipped": "ኣሳታፊ መራኸቢ ብዙሓን ንምድላው ልሙድ ዝዀነ ዘመናዊ ኽእለት ከምኡውን ኣብ ኣሳታፊ ኽፍልታት (ናይ ታሪኽ ኣውድዮን ቪድዮን ምትዕርራይ ዛንታ ምንጋር ወዘተ) ዝማሃር መሳርሒታት የድሊ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0452",
+  "edit_type": "negation",
+  "changed_from": "የገድድ",
+  "changed_to": "ኣየገድድን",
+  "flipped": "ብምይይጥ ዝግበር ዲዛይን ብዛዕባ ፍርያማት ሚዲያ ዘለኩም ግምታዊ ሓሳብ ዳግማይ ክትምርምሩን ብዘይ ትኹላዊ መንገዲ ክትመሃሩን ኣየገድድን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0452",
+  "edit_type": "antonym",
+  "changed_from": "ክትመሃሩን",
+  "changed_to": "ክትምህሩን",
+  "flipped": "ብምይይጥ ዝግበር ዲዛይን ብዛዕባ ፍርያማት ሚዲያ ዘለኩም ግምታዊ ሓሳብ ዳግማይ ክትምርምሩን ብዘይ ትኹላዊ መንገዲ ክትምህሩን የገድድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0453",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ኣሳታፊ ንድፊ ተዋጽኦታት ሓደ ፕሮጀክት ንሓድሕዱ ኺራኸብ ኣለዎ ፣ ኰይኑ ግና ከም እተፈልየ ኣካል መጠን ርትዓዊ ኣይኰነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0453",
+  "edit_type": "antonym",
+  "changed_from": "እተፈልየ",
+  "changed_to": "እተወሃሃደ",
+  "flipped": "ኣሳታፊ ንድፊ ተዋጽኦታት ሓደ ፕሮጀክት ንሓድሕዱ ኺራኸብ ኣለዎ ፣ ኰይኑ ግና ከም እተወሃሃደ ኣካል መጠን ርትዓዊ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0454",
+  "edit_type": "negation",
+  "changed_from": "ምዃኑ",
+  "changed_to": "ዘይምዃኑ",
+  "flipped": "ለንስታት ዕቤት ምግባር ዘለዎ ጕድኣት እቲ ንእተፈላለየ ንውሓት ማእከል ንምርካብ ዜድሊ ሕልኽላኻትን ቍጽርን ለንስታት ካብቲ ቐንዲ ለንስታት ኣጸቢቑ ዚዓቢ ዘይምዃኑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0454",
+  "edit_type": "antonym",
+  "changed_from": "ጕድኣት",
+  "changed_to": "ጥቕሚ",
+  "flipped": "ለንስታት ዕቤት ምግባር ዘለዎ ጥቕሚ እቲ ንእተፈላለየ ንውሓት ማእከል ንምርካብ ዜድሊ ሕልኽላኻትን ቍጽርን ለንስታት ካብቲ ቐንዲ ለንስታት ኣጸቢቑ ዚዓቢ ምዃኑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0455",
+  "edit_type": "negation",
+  "changed_from": "ዚረኽቡ",
+  "changed_to": "ዘይረኽቡ",
+  "flipped": "ኣፍረይቲ ለንስ ኣብ ምህርቲ ለንስ ዝለዓለ መዐቀኒታት ስለ ዘይረኽቡ እዚ ጕዳይ እዚ እናነከየ እዩ ዚኸይድ ዘሎ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0455",
+  "edit_type": "antonym",
+  "changed_from": "እናነከየ",
+  "changed_to": "እናወሰኸ",
+  "flipped": "ኣፍረይቲ ለንስ ኣብ ምህርቲ ለንስ ዝለዓለ መዐቀኒታት ስለ ዚረኽቡ እዚ ጕዳይ እዚ እናወሰኸ እዩ ዚኸይድ ዘሎ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0456",
+  "edit_type": "negation",
+  "changed_from": "ኣኽኢሉ እዩ",
+  "changed_to": "ኣየኽኣለን",
+  "flipped": "እዚ ናይ ለንስ መግሉሒ ምስ ቀዋሚ አትኩራዊ ንውሓት ምስ ዘለዎም ሌንሳት ክወዳደር ከሎ ንጹርነት ዘለዎም ስእልታት ንክስርሑ ኣየኽኣለን።",
+  "note": "Compound perfect 'ኣኽኢሉ እዩ' drops the auxiliary 'እዩ' when negated."
+ },
+ {
+  "id": "dev-0456",
+  "edit_type": "antonym",
+  "changed_from": "ቀዋሚ",
+  "changed_to": "ተለዋዋጢ",
+  "flipped": "እዚ ናይ ለንስ መግሉሒ ምስ ተለዋዋጢ አትኩራዊ ንውሓት ምስ ዘለዎም ሌንሳት ክወዳደር ከሎ ንጹርነት ዘለዎም ስእልታት ንክስርሑ ኣኽኢሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0457",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ካልእ ናይ የዕብዩ ዘርኢ ሌንስ ድሑር ጎኑ እቲ ዝዓበየ ናይቲ ሌንስ ኽፍቲ ቀዳድ(ፍጥነት) ንእሽተይ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0457",
+  "edit_type": "antonym",
+  "changed_from": "ንእሽተይ",
+  "changed_to": "ዓቢ",
+  "flipped": "ካልእ ናይ የዕብዩ ዘርኢ ሌንስ ድሑር ጎኑ እቲ ዝዓበየ ናይቲ ሌንስ ኽፍቲ ቀዳድ(ፍጥነት) ዓቢ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0458",
+  "edit_type": "negation",
+  "changed_from": "ዘጸግም",
+  "changed_to": "ዘየጸግም",
+  "flipped": "እዚ ኸኣ ኣብ ትሑት ብርሃን ኣብ ዘለዎ ዅነታት ብዘይ ገለ ብርሃን ክትጥቀመሉ ዘየጸግም ሕሱር ለንስታት ከም ዝህሉ ዝገብር ኢዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0458",
+  "edit_type": "antonym",
+  "changed_from": "ሕሱር",
+  "changed_to": "ክቡር",
+  "flipped": "እዚ ኸኣ ኣብ ትሑት ብርሃን ኣብ ዘለዎ ዅነታት ብዘይ ገለ ብርሃን ክትጥቀመሉ ዘጸግም ክቡር ለንስታት ከም ዝህሉ ዝገብር ኢዩ።",
+  "note": ""
+ }
+]

@@ -1,0 +1,346 @@
+[
+ {
+  "id": "dev-0306",
+  "edit_type": "negation",
+  "changed_from": "ምዃኑ",
+  "changed_to": "ዘይምዃኑ",
+  "flipped": "ምኽንያት ናይ'ቲ ሞት ኢንትራሄፓቲክ ባይል ዳክት ካንሰር ዘይምዃኑ ተሓቢሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0306",
+  "edit_type": "antonym",
+  "changed_from": "ተሓቢሩ",
+  "changed_to": "ተሓቢኡ",
+  "flipped": "ምኽንያት ናይ'ቲ ሞት ኢንትራሄፓቲክ ባይል ዳክት ካንሰር ምዃኑ ተሓቢኡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0307",
+  "edit_type": "negation",
+  "changed_from": "ሞይቱ እዩ",
+  "changed_to": "ኣይሞተን",
+  "flipped": "ብሰሉስ አብ ኦሳካ ኣይሞተን።",
+  "note": "Negating the compound past 'ሞይቱ እዩ' drops the auxiliary 'እዩ' in Tigrinya."
+ },
+ {
+  "id": "dev-0307",
+  "edit_type": "antonym",
+  "changed_from": "ሞይቱ",
+  "changed_to": "ተወሊዱ",
+  "flipped": "ብሰሉስ አብ ኦሳካ ተወሊዱ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0308",
+  "edit_type": "negation",
+  "changed_from": "ኔሩ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "ብዘይካ ነበር ናይ ኦሎምፒክን ናይ ዓለምን ሻምፒዮን ምዃን፣ ሳይቶ ኣብ እዋነ ሞቱ፣ ሙሉእ ናይ ጃፓን ጁዶ ፌዴሬሽን ስልጠና ኮሚቴ አቦ-መንበር ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0308",
+  "edit_type": "antonym",
+  "changed_from": "ነበር",
+  "changed_to": "ህሉው",
+  "flipped": "ብዘይካ ህሉው ናይ ኦሎምፒክን ናይ ዓለምን ሻምፒዮን ምዃን፣ ሳይቶ ኣብ እዋነ ሞቱ፣ ሙሉእ ናይ ጃፓን ጁዶ ፌዴሬሽን ስልጠና ኮሚቴ አቦ-መንበር ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0309",
+  "edit_type": "negation",
+  "changed_from": "ተረኺቦም",
+  "changed_to": "ኣይተረኽቡን",
+  "flipped": "ናይ'ቶም ዓሚ ዝተመርዓዉ ሰብ ሓዳር እዮቤል ንምኽባር ኣብ ዝተገብረ ጽምብል ብውሕዱ 100 ሰባት ኣይተረኽቡን ነይሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0309",
+  "edit_type": "antonym",
+  "changed_from": "ብውሕዱ",
+  "changed_to": "እንተበዝሐ",
+  "flipped": "ናይ'ቶም ዓሚ ዝተመርዓዉ ሰብ ሓዳር እዮቤል ንምኽባር ኣብ ዝተገብረ ጽምብል እንተበዝሐ 100 ሰባት ተረኺቦም ነይሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0309",
+  "edit_type": "number",
+  "changed_from": "100",
+  "changed_to": "50",
+  "flipped": "ናይ'ቶም ዓሚ ዝተመርዓዉ ሰብ ሓዳር እዮቤል ንምኽባር ኣብ ዝተገብረ ጽምብል ብውሕዱ 50 ሰባት ተረኺቦም ነይሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0310",
+  "edit_type": "negation",
+  "changed_from": "ሓቢሮም",
+  "changed_to": "ኣይሓበሩን",
+  "flipped": "ወግዓዊ እዮቤላዊ ጽንብል ኣብ ድሕር ዝበለ ዕለት ከምዝተመደ ሓለፍታት ኣይሓበሩን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0310",
+  "edit_type": "antonym",
+  "changed_from": "ድሕር",
+  "changed_to": "ቅድም",
+  "flipped": "ወግዓዊ እዮቤላዊ ጽንብል ኣብ ቅድም ዝበለ ዕለት ከምዝተመደ ሓለፍታት ሓቢሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0311",
+  "edit_type": "negation",
+  "changed_from": "መፂኦም",
+  "changed_to": "ኣይመፁን",
+  "flipped": "እዞም ፅምዲ ቅድሚ ሓደ ዓመት አብ ቴክሳስ ዝተመርዓዉ እንትኾን ምስ ስድራን ዓዕርኽቶምን ንምብዓል ድማ ናብ ቡፋሎ ኣይመፁን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0311",
+  "edit_type": "antonym",
+  "changed_from": "ዝተመርዓዉ",
+  "changed_to": "ዝተፋትሑ",
+  "flipped": "እዞም ፅምዲ ቅድሚ ሓደ ዓመት አብ ቴክሳስ ዝተፋትሑ እንትኾን ምስ ስድራን ዓዕርኽቶምን ንምብዓል ድማ ናብ ቡፋሎ መፂኦም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0311",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "እዞም ፅምዲ ቅድሚ ሓሙሽተ ዓመት አብ ቴክሳስ ዝተመርዓዉ እንትኾን ምስ ስድራን ዓዕርኽቶምን ንምብዓል ድማ ናብ ቡፋሎ መፂኦም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0312",
+  "edit_type": "negation",
+  "changed_from": "ኣይተጐድአትን",
+  "changed_to": "ተጐድአት",
+  "flipped": "እቲ ኣብ ቡፋሎ ዝተወልደ ወዲ 30 ዓመት ሰብኣይ ሓደ ኻብቶም ኣብቲ ተዅሲ ዝተቐትሉ ኣርባዕተ ሰባት እዩ ነይሩ፣ ሰበይቱ ግና ተጐድአት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0312",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No content word can be naturally replaced with an antonym: changing 'ዝተቐትሉ' (killed) to 'ዝደሓኑ' (survived) or 'ኣይተጐድአትን' (was not hurt) to 'ኣይደሓነትን' (did not survive) clashes with the contrastive conjunction 'ግና' (but) and/or preposition 'ኣብቲ', and changing 'ዝተወልደ' (born) to 'ዝሞተ' (died) is redundant."
+ },
+ {
+  "id": "dev-0312",
+  "edit_type": "number",
+  "changed_from": "ኣርባዕተ",
+  "changed_to": "ሽዱሽተ",
+  "flipped": "እቲ ኣብ ቡፋሎ ዝተወልደ ወዲ 30 ዓመት ሰብኣይ ሓደ ኻብቶም ኣብቲ ተዅሲ ዝተቐትሉ ሽዱሽተ ሰባት እዩ ነይሩ፣ ሰበይቱ ግና ኣይተጐድአትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0313",
+  "edit_type": "negation",
+  "changed_from": "ይዛረብ",
+  "changed_to": "ኣይዛረብን",
+  "flipped": "ካርኖ ኣብ ትሕቲ ዘመናዊ ትምህርትን ኪንግስ ግሎሪን ዘምህር ውሩይ ግን ክዓ ኣከራኻሪ መምህር እንግሊዝኛ እዩ፣ ኣብ ዝለዓለ ጠርዙ በጺሑ ዝነበረ 9,000 ተምሃሮ ኸምዘለዉዎ ድማ ኣይዛረብን ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0313",
+  "edit_type": "antonym",
+  "changed_from": "ዝለዓለ",
+  "changed_to": "ዝተሓተ",
+  "flipped": "ካርኖ ኣብ ትሕቲ ዘመናዊ ትምህርትን ኪንግስ ግሎሪን ዘምህር ውሩይ ግን ክዓ ኣከራኻሪ መምህር እንግሊዝኛ እዩ፣ ኣብ ዝተሓተ ጠርዙ በጺሑ ዝነበረ 9,000 ተምሃሮ ኸምዘለዉዎ ድማ ይዛረብ ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0313",
+  "edit_type": "number",
+  "changed_from": "9,000",
+  "changed_to": "2,000",
+  "flipped": "ካርኖ ኣብ ትሕቲ ዘመናዊ ትምህርትን ኪንግስ ግሎሪን ዘምህር ውሩይ ግን ክዓ ኣከራኻሪ መምህር እንግሊዝኛ እዩ፣ ኣብ ዝለዓለ ጠርዙ በጺሑ ዝነበረ 2,000 ተምሃሮ ኸምዘለዉዎ ድማ ይዛረብ ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0314",
+  "edit_type": "negation",
+  "changed_from": "ዝቑጸሩ",
+  "changed_to": "ዘይቑጸሩ",
+  "flipped": "ኣብ መዛግብቱ በቶም ገለ ተሓከምቲ ከም ብዕልግና ዘይቑጸሩ ቃላት ይጥቀም ነይሩ፣ ኣብ መንጎ ቤት-ትምህርቲ ድማ ኣጸያፊ ቋንቋ ይጥቀም ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0314",
+  "edit_type": "antonym",
+  "changed_from": "ኣጸያፊ",
+  "changed_to": "ጽሩይ",
+  "flipped": "ኣብ መዛግብቱ በቶም ገለ ተሓከምቲ ከም ብዕልግና ዝቑጸሩ ቃላት ይጥቀም ነይሩ፣ ኣብ መንጎ ቤት-ትምህርቲ ድማ ጽሩይ ቋንቋ ይጥቀም ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0315",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ዓበይቲ ረክለማት ኣብ ኣውቶቡሳት ብዘይ ፍቃድ ብምልጣፉን ዋና ናይ እንግሊዘኛ ሓጋዚ መምህር እየ ኢሉ ብምሕሳዉን ኣይኮነን ብዘመናዊ ትምህርቲ ዝተኸሰሰ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0315",
+  "edit_type": "antonym",
+  "changed_from": "ዓበይቲ",
+  "changed_to": "ንኣሽቱ",
+  "flipped": "ንኣሽቱ ረክለማት ኣብ ኣውቶቡሳት ብዘይ ፍቃድ ብምልጣፉን ዋና ናይ እንግሊዘኛ ሓጋዚ መምህር እየ ኢሉ ብምሕሳዉን እዩ ብዘመናዊ ትምህርቲ ዝተኸሰሰ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0316",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing or adding a single negation clashes with the concessive construction 'እኳ እንተነበረ' (although), producing a pragmatically contradictory sentence."
+ },
+ {
+  "id": "dev-0316",
+  "edit_type": "antonym",
+  "changed_from": "ኣቐዲሙ",
+  "changed_to": "ድሒሩ",
+  "flipped": "ድሒሩ መሰል ዋና ብምጥሓስ ተኸሲሱ እኳ እንተነበረ ኣይተኣሰረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0317",
+  "edit_type": "negation",
+  "changed_from": "ዘይስሩዕ",
+  "changed_to": "ስሩዕ",
+  "flipped": "ሓደ ናይ ቀደም ተምሃራይ ‘ስሩዕ ቋንቋ ኣብ ክላስ ይጥቀም ከምዝነበረን፣ ብዛዕባ ምስ ጓል ዝግበር ቆጸሮ ክእለታት ብጽሑፍ የምህር ከምዝነበረን፣ ነቶም ተምሃሮ ልክዕ ክም 'ዓርኮም' ነይሩ ክብል ገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0317",
+  "edit_type": "antonym",
+  "changed_from": "ቀደም",
+  "changed_to": "ሕጂ",
+  "flipped": "ሓደ ናይ ሕጂ ተምሃራይ ‘ዘይስሩዕ ቋንቋ ኣብ ክላስ ይጥቀም ከምዝነበረን፣ ብዛዕባ ምስ ጓል ዝግበር ቆጸሮ ክእለታት ብጽሑፍ የምህር ከምዝነበረን፣ ነቶም ተምሃሮ ልክዕ ክም 'ዓርኮም' ነይሩ ክብል ገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0318",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating either clause contradicts the concessive construction 'ዋላ'ውን ኮሚኒስት ሃገር ትኹን' (even though it is a communist state)."
+ },
+ {
+  "id": "dev-0318",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing content words such as 'ኮሚኒስት', 'ኣማዕቢላ', or 'ዝሓለፉ' with antonyms clashes either with the concessive clause 'ዋላ'ውን ኮሚኒስት ሃገር ትኹን' or with the past tense verb 'ኣማዕቢላ እያ'."
+ },
+ {
+  "id": "dev-0318",
+  "edit_type": "number",
+  "changed_from": "ሳላሳ",
+  "changed_to": "ሓምሳ",
+  "flipped": "ኣብ ዝሓለፉ ሓምሳ ዓመታት፣ ዋላ'ውን ኮሚኒስት ሃገር ትኹን፣ ቻይና ናይ ማርኬት ቁጠባ ኣማዕቢላ እያ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0319",
+  "edit_type": "negation",
+  "changed_from": "እዩ ተገይሩ",
+  "changed_to": "ኣይተገብረን",
+  "flipped": "እቲ ፋልማይ ቁጠባዊ ሕደሳ ኣብ ትሕቲ መሪሕነት ናይ ደንግ ጺያውፒንግ ኣይተገብረን።",
+  "note": "Negating the compound verb 'እዩ ተገይሩ' drops the auxiliary 'እዩ' in Tigrinya."
+ },
+ {
+  "id": "dev-0319",
+  "edit_type": "antonym",
+  "changed_from": "ፋልማይ",
+  "changed_to": "ዳሕረዋይ",
+  "flipped": "እቲ ዳሕረዋይ ቁጠባዊ ሕደሳ ኣብ ትሕቲ መሪሕነት ናይ ደንግ ጺያውፒንግ እዩ ተገይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0319",
+  "edit_type": "number",
+  "changed_from": "ፋልማይ",
+  "changed_to": "ሳልሳይ",
+  "flipped": "እቲ ሳልሳይ ቁጠባዊ ሕደሳ ኣብ ትሕቲ መሪሕነት ናይ ደንግ ጺያውፒንግ እዩ ተገይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0320",
+  "edit_type": "negation",
+  "changed_from": "ዓብዩ ኣሎ",
+  "changed_to": "ኣይዓበየን",
+  "flipped": "ካብቲ ግዜ እቲ ኣትሒዙ ቁጠባዊ ዓቕሚ ቻይና ብ90 ዕጽፊ ኣይዓበየን።",
+  "note": "Negating the compound perfect 'ዓብዩ ኣሎ' drops the auxiliary 'ኣሎ' in Tigrinya."
+ },
+ {
+  "id": "dev-0320",
+  "edit_type": "antonym",
+  "changed_from": "ዓብዩ",
+  "changed_to": "ነክዩ",
+  "flipped": "ካብቲ ግዜ እቲ ኣትሒዙ ቁጠባዊ ዓቕሚ ቻይና ብ90 ዕጽፊ ነክዩ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0320",
+  "edit_type": "number",
+  "changed_from": "90",
+  "changed_to": "10",
+  "flipped": "ካብቲ ግዜ እቲ ኣትሒዙ ቁጠባዊ ዓቕሚ ቻይና ብ10 ዕጽፊ ዓብዩ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0321",
+  "edit_type": "negation",
+  "changed_from": "ኾነት",
+  "changed_to": "ኣይኾነትን",
+  "flipped": "ዝሓለፈ ዓመት ቻይና ንመጀመርታ ግዜ ካብ ጀርመን ንላዕሊ ማካይን ሰደደት ካብ ሕቡራት መንግስታት ኣሜሪካ ድማ እቲ ዝዓበየ ዕዳጋ ናይዚ ኢንዱስትሪ እዚ ኣይኾነትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0321",
+  "edit_type": "antonym",
+  "changed_from": "ንላዕሊ",
+  "changed_to": "ንታሕቲ",
+  "flipped": "ዝሓለፈ ዓመት ቻይና ንመጀመርታ ግዜ ካብ ጀርመን ንታሕቲ ማካይን ሰደደት ካብ ሕቡራት መንግስታት ኣሜሪካ ድማ እቲ ዝዓበየ ዕዳጋ ናይዚ ኢንዱስትሪ እዚ ኾነት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0321",
+  "edit_type": "number",
+  "changed_from": "ንመጀመርታ",
+  "changed_to": "ንካልኣይ",
+  "flipped": "ዝሓለፈ ዓመት ቻይና ንካልኣይ ግዜ ካብ ጀርመን ንላዕሊ ማካይን ሰደደት ካብ ሕቡራት መንግስታት ኣሜሪካ ድማ እቲ ዝዓበየ ዕዳጋ ናይዚ ኢንዱስትሪ እዚ ኾነት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0322",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "ኣብ ውሽጢ ዕስራ ዓመታት፣ ናይ ቻይና ጃምላ ዘቤታዊ ምህርቲ (ጃ.ዘ.ም) ካብ ናይ ኣሜሪካ ክዓቢ ኣይክእልን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0322",
+  "edit_type": "antonym",
+  "changed_from": "ክዓቢ",
+  "changed_to": "ክንእስ",
+  "flipped": "ኣብ ውሽጢ ዕስራ ዓመታት፣ ናይ ቻይና ጃምላ ዘቤታዊ ምህርቲ (ጃ.ዘ.ም) ካብ ናይ ኣሜሪካ ክንእስ ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0322",
+  "edit_type": "number",
+  "changed_from": "ዕስራ",
+  "changed_to": "ዓሰርተ",
+  "flipped": "ኣብ ውሽጢ ዓሰርተ ዓመታት፣ ናይ ቻይና ጃምላ ዘቤታዊ ምህርቲ (ጃ.ዘ.ም) ካብ ናይ ኣሜሪካ ክዓቢ ይኽእል እዩ።",
+  "note": ""
+ }
+]

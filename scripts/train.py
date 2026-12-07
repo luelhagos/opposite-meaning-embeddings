@@ -72,6 +72,7 @@ from common import (
 
 TRAIN_DIR = ROOT / "data" / "train"
 MODELS_DIR = ROOT / "models"
+MAX_GRAD_NORM = 1.0  # gradients are clipped to this norm
 
 RUNS = {
     "arabic": {"langs": ["arb_Arab"], "negatives": "flipped", "edit_types": EDIT_TYPES},
@@ -173,23 +174,26 @@ def print_validation(label, scores):
 
 
 def main():
+    default = "(default: %(default)s)"
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--run", required=True, choices=list(RUNS))
-    parser.add_argument("--seed", type=int, default=0)
-    parser.add_argument("--base", default="e5", choices=list(MODELS), help="model to fine-tune")
-    parser.add_argument("--epochs", type=int, default=3)
-    parser.add_argument("--batch-size", type=int, default=32)
-    parser.add_argument("--lr", type=float, default=2e-5)
-    parser.add_argument("--scale", type=float, default=20.0, help="similarity scale of the loss")
+    parser.add_argument("--run", required=True, choices=list(RUNS), help="training condition")
+    parser.add_argument("--seed", type=int, default=0, help=f"random seed {default}")
+    parser.add_argument("--base", default="e5", choices=list(MODELS), help=f"model to fine-tune {default}")
+    parser.add_argument("--epochs", type=int, default=3, help=f"passes over the training examples {default}")
+    parser.add_argument("--batch-size", type=int, default=32, help=f"training examples per step {default}")
+    parser.add_argument("--lr", type=float, default=2e-5, help=f"peak learning rate {default}")
+    parser.add_argument("--scale", type=float, default=20.0, help=f"similarity scale of the loss {default}")
     parser.add_argument(
-        "--max-seq-length", type=int, default=None, help="token limit per sentence; default: the limit of the base model"
+        "--max-seq-length", type=int, help="token limit per sentence (default: the limit of the base model)"
     )
-    parser.add_argument("--val-sentences", type=int, default=100, help="sentences held out of every run")
-    parser.add_argument("--max-steps", type=int, default=-1, help="stop early; for a quick test")
-    parser.add_argument("--no-save", action="store_true", help="do not save the model; for a quick test")
-    parser.add_argument("--train-dir", type=Path, default=TRAIN_DIR)
-    parser.add_argument("--models-dir", type=Path, default=MODELS_DIR)
-    parser.add_argument("--results-dir", type=Path, default=RESULTS_DIR)
+    parser.add_argument(
+        "--val-sentences", type=int, default=100, help=f"sentences held out of every run {default}"
+    )
+    parser.add_argument("--max-steps", type=int, default=-1, help="stop after this many steps, for a quick test")
+    parser.add_argument("--no-save", action="store_true", help="do not save the model, for a quick test")
+    parser.add_argument("--train-dir", type=Path, default=TRAIN_DIR, help="folder with the training flips")
+    parser.add_argument("--models-dir", type=Path, default=MODELS_DIR, help="folder for the fine-tuned models")
+    parser.add_argument("--results-dir", type=Path, default=RESULTS_DIR, help="folder for the result file")
     args = parser.parse_args()
 
     import torch
@@ -201,6 +205,8 @@ def main():
     name = run_name(args.run, args.seed, args.base)
     set_seed(args.seed)
     device = pick_device()
+    if device != "cuda":
+        print("No GPU found: training runs on the CPU, without mixed precision, and is slow.")
 
     # The held-out sentences are the same for every run and seed.
     dev_ids = sorted(row["id"] for row in load_flores("dev"))
@@ -286,7 +292,7 @@ def main():
         optimizer.zero_grad()
         scaler.scale(loss).backward()
         scaler.unscale_(optimizer)
-        torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+        torch.nn.utils.clip_grad_norm_(model.parameters(), MAX_GRAD_NORM)
         scaler.step(optimizer)
         scaler.update()
         scheduler.step()
@@ -320,6 +326,8 @@ def main():
         "scale": args.scale,
         "warmup": "linear, 10% of the steps",
         "optimizer": "AdamW",
+        "weight_decay": optimizer.defaults["weight_decay"],
+        "max_grad_norm": MAX_GRAD_NORM,
         "mixed_precision": use_fp16,
         "max_seq_length": model.max_seq_length,
         "batching": "shuffled; no sentence occurs twice in a batch",

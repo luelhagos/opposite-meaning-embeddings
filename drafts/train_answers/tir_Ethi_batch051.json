@@ -1,0 +1,298 @@
+[
+ {
+  "id": "dev-0850",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እቲ ጉድጓድ ዝረስነሉ መንገዲ ብውዑይ ኣእማን ወይ ካብ ሓዊ፣ ወይ ድማ ካብ ገለ ተፈጥሮኣዊ ሙቐት ዝምንጭዉ ቦታታት ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0850",
+  "edit_type": "antonym",
+  "changed_from": "ብውዑይ",
+  "changed_to": "ብዝሑል",
+  "flipped": "እቲ ጉድጓድ ዝረስነሉ መንገዲ ብዝሑል ኣእማን ወይ ካብ ሓዊ፣ ወይ ድማ ካብ ገለ ተፈጥሮኣዊ ሙቐት ዝምንጭዉ ቦታታት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0851",
+  "edit_type": "negation",
+  "changed_from": "ይጠቅም",
+  "changed_to": "ኣይጠቅምን",
+  "flipped": "ሃንጊ ባህላዊ ጥብሲ ዝዓይነቱ ድራር ንምስራሕ ኣይጠቅምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0851",
+  "edit_type": "antonym",
+  "changed_from": "ባህላዊ",
+  "changed_to": "ዘመናዊ",
+  "flipped": "ሃንጊ ዘመናዊ ጥብሲ ዝዓይነቱ ድራር ንምስራሕ ይጠቅም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0852",
+  "edit_type": "negation",
+  "changed_from": "ይቕርቡ",
+  "changed_to": "ኣየቕርቡን",
+  "flipped": "ኣብ ክራይስትቸርች፣ ዌሊንልግቶንን ካልእን ናይ ጉድጓድ መብሰሊታት ክርአ እንከሎ፣ ሓያሎ ቦታታት ኣብ ሮቶርዋ ጂኦተርማዊ መብሰሊ ጉድጓድ ኣየቕርቡን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0852",
+  "edit_type": "antonym",
+  "changed_from": "ሓያሎ",
+  "changed_to": "ውሑዳት",
+  "flipped": "ኣብ ክራይስትቸርች፣ ዌሊንልግቶንን ካልእን ናይ ጉድጓድ መብሰሊታት ክርአ እንከሎ፣ ውሑዳት ቦታታት ኣብ ሮቶርዋ ጂኦተርማዊ መብሰሊ ጉድጓድ ይቕርቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0853",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "ሜትሮረይል ክልተ ደረጃ ክፍልታት ባቡር ኣብ ውሽጥን ዙርያን ኬፕ-ታውን የብሉን፡ ሜትሮፕላስን (ቀዳማይ ደረጃ ተባሂሉ ዝጽዋዕ) ሜትሮን (ብሳልሳይ ደረጃ ዝጽዋዕ)።",
+  "note": ""
+ },
+ {
+  "id": "dev-0853",
+  "edit_type": "antonym",
+  "changed_from": "ቀዳማይ",
+  "changed_to": "ዳሕረዋይ",
+  "flipped": "ሜትሮረይል ክልተ ደረጃ ክፍልታት ባቡር ኣብ ውሽጥን ዙርያን ኬፕ-ታውን ኣለዎ፡ ሜትሮፕላስን (ዳሕረዋይ ደረጃ ተባሂሉ ዝጽዋዕ) ሜትሮን (ብሳልሳይ ደረጃ ዝጽዋዕ)።",
+  "note": ""
+ },
+ {
+  "id": "dev-0853",
+  "edit_type": "number",
+  "changed_from": "ብሳልሳይ",
+  "changed_to": "ብኻልኣይ",
+  "flipped": "ሜትሮረይል ክልተ ደረጃ ክፍልታት ባቡር ኣብ ውሽጥን ዙርያን ኬፕ-ታውን ኣለዎ፡ ሜትሮፕላስን (ቀዳማይ ደረጃ ተባሂሉ ዝጽዋዕ) ሜትሮን (ብኻልኣይ ደረጃ ዝጽዋዕ)።",
+  "note": ""
+ },
+ {
+  "id": "dev-0854",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "መትሮፕላስ ዝበለጸ ምቹእ ከምኡውን ዝነኣሰ ዝተጨናነቐ እንተኾነ'ውን ግን ንእሽተይ ክቡር ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0854",
+  "edit_type": "antonym",
+  "changed_from": "ክቡር",
+  "changed_to": "ሕሱር",
+  "flipped": "መትሮፕላስ ዝበለጸ ምቹእ ከምኡውን ዝነኣሰ ዝተጨናነቐ እንተኾነ'ውን ግን ንእሽተይ ሕሱር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0855",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ነፍሲ-ወከፍ ባቡር ሜትሮፕላስ ን ሜትሮ ኣሰልጠንቲ ኣለዎም ፤ሜትሮፕላስ ኣሰልጠንቲ ኩሉ ጊዜ ኣብ ቀረባ ኣብ ዝርከብ ኬፕታዉን ባቡር መወዳእታ ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0855",
+  "edit_type": "antonym",
+  "changed_from": "ቀረባ",
+  "changed_to": "ርሑቕ",
+  "flipped": "ነፍሲ-ወከፍ ባቡር ሜትሮፕላስ ን ሜትሮ ኣሰልጠንቲ ኣለዎም ፤ሜትሮፕላስ ኣሰልጠንቲ ኩሉ ጊዜ ኣብ ርሑቕ ኣብ ዝርከብ ኬፕታዉን ባቡር መወዳእታ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0856",
+  "edit_type": "negation",
+  "changed_from": "ኣይትፍለዮ",
+  "changed_to": "ፍለዮ",
+  "flipped": "ናይ ካልኦት ምሽካም- ቦርሳኻ ካባኻ ፍለዮ፣ ብፍላይ ድማ ኣህጉራዊ ዶባት ኣብ ትሰግረሉ እዋን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0856",
+  "edit_type": "antonym",
+  "changed_from": "ኣህጉራዊ",
+  "changed_to": "ውሽጣዊ",
+  "flipped": "ናይ ካልኦት ምሽካም- ቦርሳኻ ካባኻ ኣይትፍለዮ፣ ብፍላይ ድማ ውሽጣዊ ዶባት ኣብ ትሰግረሉ እዋን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0857",
+  "edit_type": "negation",
+  "changed_from": "የውድቀካ",
+  "changed_to": "ኣየውድቀካን",
+  "flipped": "ብዘይ ፍላጥካ ዓርስኻ ከም መዛወሪ ሃሹሽ እጺ ተተቂሞምካ ክትረኽቦ ትኽእል፤ እዚ ከዓ ናብ ዓብይ ፀገም ኣየውድቀካን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0857",
+  "edit_type": "antonym",
+  "changed_from": "ዓብይ",
+  "changed_to": "ንእሽቶ",
+  "flipped": "ብዘይ ፍላጥካ ዓርስኻ ከም መዛወሪ ሃሹሽ እጺ ተተቂሞምካ ክትረኽቦ ትኽእል፤ እዚ ከዓ ናብ ንእሽቶ ፀገም የውድቀካ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0858",
+  "edit_type": "negation",
+  "changed_from": "ዘካተተ",
+  "changed_to": "ዘየካተተ",
+  "flipped": "እዚ ድማ አብ መስመር ምፅናሕ ምስ መደንዘዚ ዕጸፋርስ ዘጫኑ ከልቢ ብሃንደበት ብዘይመጠንቐቕታ ንክፍትሸካ ዘኸእል ዘየካተተ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0858",
+  "edit_type": "antonym",
+  "changed_from": "ዘካተተ",
+  "changed_to": "ዘግለለ",
+  "flipped": "እዚ ድማ አብ መስመር ምፅናሕ ምስ መደንዘዚ ዕጸፋርስ ዘጫኑ ከልቢ ብሃንደበት ብዘይመጠንቐቕታ ንክፍትሸካ ዘኸእል ዘግለለ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0859",
+  "edit_type": "negation",
+  "changed_from": "ይህባ",
+  "changed_to": "ኣይህባን",
+  "flipped": "ዝተወሰና ሃገራት ንፋልማይ ጥፍኣት ገበን ንልዕሊ 10 ዓመት ማእሰርቲ ወይ ድማ ሞት ዝሓወሰ ብጣዕሚ ዝተጋነነ መቕጻዕቲ ኣይህባን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0859",
+  "edit_type": "antonym",
+  "changed_from": "ንልዕሊ",
+  "changed_to": "ንትሕቲ",
+  "flipped": "ዝተወሰና ሃገራት ንፋልማይ ጥፍኣት ገበን ንትሕቲ 10 ዓመት ማእሰርቲ ወይ ድማ ሞት ዝሓወሰ ብጣዕሚ ዝተጋነነ መቕጻዕቲ ይህባ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0859",
+  "edit_type": "number",
+  "changed_from": "10",
+  "changed_to": "20",
+  "flipped": "ዝተወሰና ሃገራት ንፋልማይ ጥፍኣት ገበን ንልዕሊ 20 ዓመት ማእሰርቲ ወይ ድማ ሞት ዝሓወሰ ብጣዕሚ ዝተጋነነ መቕጻዕቲ ይህባ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0860",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "ብዘይ ሓለዋ ዝግደፉ ሻንጣታት ግዳይ ስርቂ ክኾኑን ኣቃልቦ ናይ'ቶም ስክፍታ ቦምብ ዘለዎም ሰበ-ስልጣን ክስሕብን ኣይክእልን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0860",
+  "edit_type": "antonym",
+  "changed_from": "ብዘይ",
+  "changed_to": "ምስ",
+  "flipped": "ምስ ሓለዋ ዝግደፉ ሻንጣታት ግዳይ ስርቂ ክኾኑን ኣቃልቦ ናይ'ቶም ስክፍታ ቦምብ ዘለዎም ሰበ-ስልጣን ክስሕብን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0861",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኣብ ገዛ፣ ብምኽንያት ቀጻሊ ምቅላዕ ንናይ ገዛ ጀርምታት፣ ብኣኣቶም ናይ ምልካፍ ዕድልካ ትሑት ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0861",
+  "edit_type": "antonym",
+  "changed_from": "ትሑት",
+  "changed_to": "ልዑል",
+  "flipped": "ኣብ ገዛ፣ ብምኽንያት ቀጻሊ ምቅላዕ ንናይ ገዛ ጀርምታት፣ ብኣኣቶም ናይ ምልካፍ ዕድልካ ልዑል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0862",
+  "edit_type": "negation",
+  "changed_from": "ኣለካ",
+  "changed_to": "የብልካን",
+  "flipped": "ግን ከኣ ኣብ ካልኦት ንዓኻ ዝሕድሱኻ ዝኽእሉ ባክተሪዮሎጂክ ፎውና ዘለዎም ክፋላት ዓለም፣ ሽግራት ከጋጥሙኻ ዝያዳ ተኽእሎ የብልካን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0862",
+  "edit_type": "antonym",
+  "changed_from": "ዝያዳ",
+  "changed_to": "ዝወሓደ",
+  "flipped": "ግን ከኣ ኣብ ካልኦት ንዓኻ ዝሕድሱኻ ዝኽእሉ ባክተሪዮሎጂክ ፎውና ዘለዎም ክፋላት ዓለም፣ ሽግራት ከጋጥሙኻ ዝወሓደ ተኽእሎ ኣለካ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0863",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "ኣብ ሙቅ ከባቢታት ባክተርያ ብቑልጡፍ ስለዝራባሕን ዝዓቢን ካብ ሰውነትና ወፃኢ ንነዊሕ ግዜ ምፅናሕ ኣይክእልን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0863",
+  "edit_type": "antonym",
+  "changed_from": "ንነዊሕ",
+  "changed_to": "ንሓጺር",
+  "flipped": "ኣብ ሙቅ ከባቢታት ባክተርያ ብቑልጡፍ ስለዝራባሕን ዝዓቢን ካብ ሰውነትና ወፃኢ ንሓጺር ግዜ ምፅናሕ ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0864",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence is a verbless noun-phrase fragment listing named ailments, so a negation cannot be added naturally."
+ },
+ {
+  "id": "dev-0864",
+  "edit_type": "antonym",
+  "changed_from": "ኧዕሩክቶም",
+  "changed_to": "ጸላእቶም",
+  "flipped": "ስለ'ዚ ናይ ደልሂ ከብዲ መቅዘፍትይ ፣ ናይ ፈርኦን መርገም ፣ ሞንቴዙማ ፍዳ ከምኡውን ናይ ብዙሕ ጸላእቶም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0865",
+  "edit_type": "negation",
+  "changed_from": "ኣይኮኑን",
+  "changed_to": "እዮም",
+  "flipped": "ኣብ ዝሑል ጸባይ ኣየር ናይ እስትፋስ ጸገም ፣ኣብ ውዕይ ጽባይ ኣየር ናይ መዓናጡ ጸገም ብጣዕሚ ዝተለመዱ እዮም ።መብዛሕቲኦም ጉዳያት ረበሽቲ እንተኮኑ ብሓቂ ግን ጎዳእቲ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0865",
+  "edit_type": "antonym",
+  "changed_from": "መብዛሕቲኦም",
+  "changed_to": "ውሑዳት",
+  "flipped": "ኣብ ዝሑል ጸባይ ኣየር ናይ እስትፋስ ጸገም ፣ኣብ ውዕይ ጽባይ ኣየር ናይ መዓናጡ ጸገም ብጣዕሚ ዝተለመዱ እዮም ።ውሑዳት ጉዳያት ረበሽቲ እንተኮኑ ብሓቂ ግን ጎዳእቲ ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0866",
+  "edit_type": "negation",
+  "changed_from": "ኣይትርኣዮ",
+  "changed_to": "ርኣዮ",
+  "flipped": "ናዓበያ ዘለዋ ሃገር ውሽጢ ንመጀመርታ ጊዜ ወይ ከዓ ሓድሽ ናይ ዓለም ክፋል ውሽጢ ክተዘዉር ከለኻ ዚመጽእ ደቂቕ ፍልልይ ናይ ባህሊ ስንባደ ኣትሒትካ ርኣዮ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0866",
+  "edit_type": "antonym",
+  "changed_from": "ኣትሒትካ",
+  "changed_to": "ኣዕቢኻ",
+  "flipped": "ናዓበያ ዘለዋ ሃገር ውሽጢ ንመጀመርታ ጊዜ ወይ ከዓ ሓድሽ ናይ ዓለም ክፋል ውሽጢ ክተዘዉር ከለኻ ዚመጽእ ደቂቕ ፍልልይ ናይ ባህሊ ስንባደ ኣዕቢኻ ኣይትርኣዮ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0866",
+  "edit_type": "number",
+  "changed_from": "ንመጀመርታ",
+  "changed_to": "ንሳልሳይ",
+  "flipped": "ናዓበያ ዘለዋ ሃገር ውሽጢ ንሳልሳይ ጊዜ ወይ ከዓ ሓድሽ ናይ ዓለም ክፋል ውሽጢ ክተዘዉር ከለኻ ዚመጽእ ደቂቕ ፍልልይ ናይ ባህሊ ስንባደ ኣትሒትካ ኣይትርኣዮ።",
+  "note": ""
+ }
+]

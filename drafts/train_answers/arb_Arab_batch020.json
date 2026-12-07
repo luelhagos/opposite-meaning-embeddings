@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0323",
+  "edit_type": "negation",
+  "changed_from": "تشكلت",
+  "changed_to": "لم تتشكل",
+  "flipped": "لم تتشكل العاصفة الاستوائية دانييل، العاصفة الرابعة المسماة في موسم الأعاصير الأطلسية 2010، في شرق المحيط الأطلنطي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0323",
+  "edit_type": "antonym",
+  "changed_from": "شرق",
+  "changed_to": "غرب",
+  "flipped": "تشكلت العاصفة الاستوائية دانييل، العاصفة الرابعة المسماة في موسم الأعاصير الأطلسية 2010، في غرب المحيط الأطلنطي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0323",
+  "edit_type": "number",
+  "changed_from": "الرابعة",
+  "changed_to": "الخامسة",
+  "flipped": "تشكلت العاصفة الاستوائية دانييل، العاصفة الخامسة المسماة في موسم الأعاصير الأطلسية 2010، في شرق المحيط الأطلنطي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0324",
+  "edit_type": "negation",
+  "changed_from": "هو",
+  "changed_to": "ليس",
+  "flipped": "الحد الأقصى للرياح المتواصلة للعاصفة، التي تبعد تقريباً 3,000 ميل عن ميامي، فلوريدا، ليس 40 ميل/ساعة (64 كم/ساعة).",
+  "note": ""
+ },
+ {
+  "id": "dev-0324",
+  "edit_type": "antonym",
+  "changed_from": "الأقصى",
+  "changed_to": "الأدنى",
+  "flipped": "الحد الأدنى للرياح المتواصلة للعاصفة، التي تبعد تقريباً 3,000 ميل عن ميامي، فلوريدا، هو 40 ميل/ساعة (64 كم/ساعة).",
+  "note": ""
+ },
+ {
+  "id": "dev-0324",
+  "edit_type": "number",
+  "changed_from": "3,000",
+  "changed_to": "2,000",
+  "flipped": "الحد الأقصى للرياح المتواصلة للعاصفة، التي تبعد تقريباً 2,000 ميل عن ميامي، فلوريدا، هو 40 ميل/ساعة (64 كم/ساعة).",
+  "note": ""
+ },
+ {
+  "id": "dev-0325",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يتوقّع العلماء في المركز الوطني للأعاصير أن تشتد قوة العاصفة دانييل لتتحول إلى إعصار بحلول الأربعاء.",
+  "note": ""
+ },
+ {
+  "id": "dev-0325",
+  "edit_type": "antonym",
+  "changed_from": "يتوقّع",
+  "changed_to": "يستبعد",
+  "flipped": "يستبعد العلماء في المركز الوطني للأعاصير أن تشتد قوة العاصفة دانييل لتتحول إلى إعصار بحلول الأربعاء.",
+  "note": ""
+ },
+ {
+  "id": "dev-0326",
+  "edit_type": "negation",
+  "changed_from": "فلا يمكن",
+  "changed_to": "فيمكن",
+  "flipped": "لأن العاصفة بعيدة عن اليابسة فيمكن تقييم مدى وقع التأثير المحتمل على الولايات المتحدة أو جزر الكاريبي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0326",
+  "edit_type": "antonym",
+  "changed_from": "يمكن",
+  "changed_to": "يستحيل",
+  "flipped": "لأن العاصفة بعيدة عن اليابسة فلا يستحيل تقييم مدى وقع التأثير المحتمل على الولايات المتحدة أو جزر الكاريبي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0327",
+  "edit_type": "negation",
+  "changed_from": "واشتُهِر",
+  "changed_to": "ولم يشتهر",
+  "flipped": "ولد بوبيك في العاصمة الكرواتية \"زغرب\"، ولم يشتهر أثناء لعبه مع بارتيزان بلغراد.",
+  "note": ""
+ },
+ {
+  "id": "dev-0327",
+  "edit_type": "antonym",
+  "changed_from": "مع",
+  "changed_to": "ضد",
+  "flipped": "ولد بوبيك في العاصمة الكرواتية \"زغرب\"، واشتُهِر أثناء لعبه ضد بارتيزان بلغراد.",
+  "note": ""
+ },
+ {
+  "id": "dev-0328",
+  "edit_type": "negation",
+  "changed_from": "وبقي",
+  "changed_to": "ولم يبق",
+  "flipped": "انضم إليهم عام 1945 ولم يبق حتى عام 1958.",
+  "note": ""
+ },
+ {
+  "id": "dev-0328",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym fits naturally without changing prepositions or producing an unnatural time expression (antonyms of 'انضم' do not take 'إليهم', and 'غادر' does not collocate with 'حتى عام 1958')."
+ },
+ {
+  "id": "dev-0328",
+  "edit_type": "number",
+  "changed_from": "1958",
+  "changed_to": "1962",
+  "flipped": "انضم إليهم عام 1945 وبقي حتى عام 1962.",
+  "note": ""
+ },
+ {
+  "id": "dev-0329",
+  "edit_type": "negation",
+  "changed_from": "سجل",
+  "changed_to": "لم يسجل",
+  "flipped": "وخلال الفترة التي قضاها مع الفريق، لم يسجل 403 هدفاً في 468 مباراة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0329",
+  "edit_type": "antonym",
+  "changed_from": "سجل",
+  "changed_to": "أهدر",
+  "flipped": "وخلال الفترة التي قضاها مع الفريق، أهدر 403 هدفاً في 468 مباراة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0329",
+  "edit_type": "number",
+  "changed_from": "403",
+  "changed_to": "450",
+  "flipped": "وخلال الفترة التي قضاها مع الفريق، سجل 450 هدفاً في 468 مباراة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0330",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing the negation 'لم' leaves the negative polarity item 'لأي' ('any') ungrammatical in an affirmative past clause without further edits."
+ },
+ {
+  "id": "dev-0330",
+  "edit_type": "antonym",
+  "changed_from": "أحرز",
+  "changed_to": "أهدر",
+  "flipped": "لم يسبق لأي شخص آخر أن سجل حضوراً أو أهدر أهدافاً للنادي مقارنة ببوبيك.",
+  "note": ""
+ },
+ {
+  "id": "dev-0330",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Arabic sentence contains no number, quantity, or unit."
+ },
+ {
+  "id": "dev-0331",
+  "edit_type": "negation",
+  "changed_from": "تم",
+  "changed_to": "لم يتم",
+  "flipped": "لم يتم التصويت له في سنة 1995 كأفضل لاعب في تاريخ البارتيزان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0331",
+  "edit_type": "antonym",
+  "changed_from": "كأفضل",
+  "changed_to": "كأسوأ",
+  "flipped": "تم التصويت له في سنة 1995 كأسوأ لاعب في تاريخ البارتيزان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0331",
+  "edit_type": "number",
+  "changed_from": "1995",
+  "changed_to": "1998",
+  "flipped": "تم التصويت له في سنة 1998 كأفضل لاعب في تاريخ البارتيزان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0332",
+  "edit_type": "negation",
+  "changed_from": "بدأت",
+  "changed_to": "لم تبدأ",
+  "flipped": "لم تبدأ الاحتفالات بعرض خاص لمجموعة سيرك دو سوليه ذات الشهرة العالمية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0332",
+  "edit_type": "antonym",
+  "changed_from": "بدأت",
+  "changed_to": "انتهت",
+  "flipped": "انتهت الاحتفالات بعرض خاص لمجموعة سيرك دو سوليه ذات الشهرة العالمية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0333",
+  "edit_type": "negation",
+  "changed_from": "وتبعتها",
+  "changed_to": "ولم تتبعها",
+  "flipped": "ولم تتبعها أوركسترا الدولة السيمفونية في اسطنبول، والفرقة الإنكشارية، والمغنيين اتح إركوش ومسلم جورسيس.",
+  "note": ""
+ },
+ {
+  "id": "dev-0333",
+  "edit_type": "antonym",
+  "changed_from": "وتبعتها",
+  "changed_to": "وسبقتها",
+  "flipped": "وسبقتها أوركسترا الدولة السيمفونية في اسطنبول، والفرقة الإنكشارية، والمغنيين اتح إركوش ومسلم جورسيس.",
+  "note": ""
+ },
+ {
+  "id": "dev-0334",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ما",
+  "flipped": "ما صعد الراقصون الصوفيون إلى المسرح.",
+  "note": ""
+ },
+ {
+  "id": "dev-0334",
+  "edit_type": "antonym",
+  "changed_from": "صعد",
+  "changed_to": "نزل",
+  "flipped": "نزل الراقصون الصوفيون إلى المسرح.",
+  "note": ""
+ },
+ {
+  "id": "dev-0335",
+  "edit_type": "negation",
+  "changed_from": "غنت",
+  "changed_to": "لم تغنِّ",
+  "flipped": "لم تغنِّ المغنية التركية \"سيزين أكسو\" مع الإيطالي \"أليساندرو سافينا\" والمغني اليوناني \"هاريس أليكسيو\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0335",
+  "edit_type": "antonym",
+  "changed_from": "مع",
+  "changed_to": "دون",
+  "flipped": "غنت المغنية التركية \"سيزين أكسو\" دون الإيطالي \"أليساندرو سافينا\" والمغني اليوناني \"هاريس أليكسيو\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0336",
+  "edit_type": "negation",
+  "changed_from": "قدمت",
+  "changed_to": "لم تقدم",
+  "flipped": "وفي الختام، لم تقدم فرقة رقص \"نيران الأناضول\" التركية عرضاً تحت اسم \"طروادة\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0336",
+  "edit_type": "antonym",
+  "changed_from": "الختام",
+  "changed_to": "الافتتاح",
+  "flipped": "وفي الافتتاح، قدمت فرقة رقص \"نيران الأناضول\" التركية عرضاً تحت اسم \"طروادة\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0337",
+  "edit_type": "negation",
+  "changed_from": "توفى",
+  "changed_to": "لم يتوفَّ",
+  "flipped": "لم يتوفَّ راكب الدراجات النارية ذا ال13 عام بيتر لينز بعد كونه جزءاً في حادث حلبة إنديانابوليس موتور سبيدواي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0337",
+  "edit_type": "antonym",
+  "changed_from": "توفى",
+  "changed_to": "نجا",
+  "flipped": "نجا راكب الدراجات النارية ذا ال13 عام بيتر لينز بعد كونه جزءاً في حادث حلبة إنديانابوليس موتور سبيدواي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0337",
+  "edit_type": "number",
+  "changed_from": "13",
+  "changed_to": "15",
+  "flipped": "توفى راكب الدراجات النارية ذا ال15 عام بيتر لينز بعد كونه جزءاً في حادث حلبة إنديانابوليس موتور سبيدواي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0338",
+  "edit_type": "negation",
+  "changed_from": "سقط",
+  "changed_to": "لم يسقط",
+  "flipped": "بينما كان لينز في جولة الإحماء، لم يسقط من دراجته، ثم صدمه المتسابق زافيير زيات زميله.",
+  "note": ""
+ },
+ {
+  "id": "dev-0338",
+  "edit_type": "antonym",
+  "changed_from": "صدمه",
+  "changed_to": "تفاداه",
+  "flipped": "بينما كان لينز في جولة الإحماء، سقط من دراجته، ثم تفاداه المتسابق زافيير زيات زميله.",
+  "note": ""
+ },
+ {
+  "id": "dev-0339",
+  "edit_type": "negation",
+  "changed_from": "عولج",
+  "changed_to": "لم يُعالَج",
+  "flipped": "لم يُعالَج على الفور من قبل الطاقم الطبي على الطريق ونُقل إلى مستشفى محلي حيث توفي لاحقاً.",
+  "note": ""
+ },
+ {
+  "id": "dev-0339",
+  "edit_type": "antonym",
+  "changed_from": "توفي",
+  "changed_to": "تعافى",
+  "flipped": "عولج على الفور من قبل الطاقم الطبي على الطريق ونُقل إلى مستشفى محلي حيث تعافى لاحقاً.",
+  "note": ""
+ }
+]

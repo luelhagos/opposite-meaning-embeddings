@@ -1,0 +1,290 @@
+[
+ {
+  "id": "dev-0391",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ሳንስክሪት ኣዝዩ እተሓላለኸን ሃብታምን ቋንቋ ኣይኰነን ፣ ልክዕ ከምቲ ላቲን ምንጪ ኸም ፍራንዝ ዝኣመሰለ ቛንቋታት ኤውሮጳ ዝዀነ ምንጪ ሓያሎ ዘመናዊ ቛንቋታት ህንዲ ዀይኑ ኣገልጊሉ እ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0391",
+  "edit_type": "antonym",
+  "changed_from": "ዘመናዊ",
+  "changed_to": "ጥንታዊ",
+  "flipped": "ሳንስክሪት ኣዝዩ እተሓላለኸን ሃብታምን ቋንቋ እዩ ፣ ልክዕ ከምቲ ላቲን ምንጪ ኸም ፍራንዝ ዝኣመሰለ ቛንቋታት ኤውሮጳ ዝዀነ ምንጪ ሓያሎ ጥንታዊ ቛንቋታት ህንዲ ዀይኑ ኣገልጊሉ እ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0392",
+  "edit_type": "negation",
+  "changed_from": "ጀመረት",
+  "changed_to": "ኣይጀመረትን",
+  "flipped": "እቲ ንፈረንሳ እተገብረ ውግእ ምስ ተዛዘመ ጀርመን ንደሴት ብሪጣንያ ንኽትወርራ ኽትዳሎ ኣይጀመረትን",
+  "note": ""
+ },
+ {
+  "id": "dev-0392",
+  "edit_type": "antonym",
+  "changed_from": "ተዛዘመ",
+  "changed_to": "ጀመረ",
+  "flipped": "እቲ ንፈረንሳ እተገብረ ውግእ ምስ ጀመረ ጀርመን ንደሴት ብሪጣንያ ንኽትወርራ ኽትዳሎ ጀመረት",
+  "note": ""
+ },
+ {
+  "id": "dev-0393",
+  "edit_type": "negation",
+  "changed_from": "ሰመየቶ",
+  "changed_to": "ኣይሰመየቶን",
+  "flipped": "ጀርመን ነቲ መጥቃዕቲ \"ኦፐሬሽን ሲ ሊዮን\" ኢላ ኣይሰመየቶን። መብዛሕትኡ ኸቢድ ኣጽዋርን ኣቕሑን ሰራዊት ብሪጣንያ ኻብ ዱንከርክ ምስ ገዓዘ ስለ ዝጠፍአ እቲ ሰራዊት ቍሩብ ድኹም ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0393",
+  "edit_type": "antonym",
+  "changed_from": "ኸቢድ",
+  "changed_to": "ፈኲስ",
+  "flipped": "ጀርመን ነቲ መጥቃዕቲ \"ኦፐሬሽን ሲ ሊዮን\" ኢላ ሰመየቶ። መብዛሕትኡ ፈኲስ ኣጽዋርን ኣቕሑን ሰራዊት ብሪጣንያ ኻብ ዱንከርክ ምስ ገዓዘ ስለ ዝጠፍአ እቲ ሰራዊት ቍሩብ ድኹም ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0394",
+  "edit_type": "negation",
+  "changed_from": "ምኸኣለ",
+  "changed_to": "ኣይምኸኣለን",
+  "flipped": "እንተዀነ ግን ንጉሳዊ ሓይሊ ባሕሪ ኻብ ሓይሊ ባሕሪ ጀርመን (ክሪግስማሪን) ኣጸቢቑ ዝሓየለ ኢዩ ነይሩ ንዝዀነ ይኹን ናብ መትረብ እንግሊዝኛ እተላእከ መራኽብ እውን ከጥፍአን ኣይምኸኣለን ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0394",
+  "edit_type": "antonym",
+  "changed_from": "ዝሓየለ",
+  "changed_to": "ዝደኸመ",
+  "flipped": "እንተዀነ ግን ንጉሳዊ ሓይሊ ባሕሪ ኻብ ሓይሊ ባሕሪ ጀርመን (ክሪግስማሪን) ኣጸቢቑ ዝደኸመ ኢዩ ነይሩ ንዝዀነ ይኹን ናብ መትረብ እንግሊዝኛ እተላእከ መራኽብ እውን ከጥፍአን ምኸኣለ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0395",
+  "edit_type": "negation",
+  "changed_from": "ዝኽእል",
+  "changed_to": "ዘይክእል",
+  "flipped": "ይኹን እምበር እቶም ኣድሚራላት ብናይ ጀርመን መጥቃዕቲ ኣየር ከይጥሕላ ስለ ዝፈርሁ ኣብጥቓ እቲ ወራር ክግበረሉ ዘይክእል መገድታት ዝነበራ መራኽብ ንጉሳዊ ሓይሊ ባሕሪ ሒደት ኢየን ነይረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0395",
+  "edit_type": "antonym",
+  "changed_from": "ሒደት",
+  "changed_to": "ብዙሓት",
+  "flipped": "ይኹን እምበር እቶም ኣድሚራላት ብናይ ጀርመን መጥቃዕቲ ኣየር ከይጥሕላ ስለ ዝፈርሁ ኣብጥቓ እቲ ወራር ክግበረሉ ዝኽእል መገድታት ዝነበራ መራኽብ ንጉሳዊ ሓይሊ ባሕሪ ብዙሓት ኢየን ነይረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0396",
+  "edit_type": "negation",
+  "changed_from": "እያ",
+  "changed_to": "ኣይኰነትን",
+  "flipped": "ብዛዕባ መደባት ኢጣልያ ብዚገልጽ መግለጺ እስከ ንጀምር። ኢጣልያ ብቐንዱ \"ንእሽቶ ሓው\" ጀርመንን ጃፓንን ኣይኰነትን ነይራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0396",
+  "edit_type": "antonym",
+  "changed_from": "ንእሽቶ",
+  "changed_to": "ዓቢ",
+  "flipped": "ብዛዕባ መደባት ኢጣልያ ብዚገልጽ መግለጺ እስከ ንጀምር። ኢጣልያ ብቐንዱ \"ዓቢ ሓው\" ጀርመንን ጃፓንን እያ ነይራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0397",
+  "edit_type": "negation",
+  "changed_from": "ነበራ",
+  "changed_to": "ኣይነበራን",
+  "flipped": "እቲ ውግእ ቅድሚ ምጅማሩ ኣርባዕተ ሓደስቲ መራኽብ እኳ እንተ ሃነጹ ዝደኸመ ሰራዊትን ዝደኸመ ሓይሊ ባሕርን ግን ኣይነበራን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0397",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "እቲ ውግእ ድሕሪ ምጅማሩ ኣርባዕተ ሓደስቲ መራኽብ እኳ እንተ ሃነጹ ዝደኸመ ሰራዊትን ዝደኸመ ሓይሊ ባሕርን ግን ነበራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0397",
+  "edit_type": "number",
+  "changed_from": "ኣርባዕተ",
+  "changed_to": "ሽዱሽተ",
+  "flipped": "እቲ ውግእ ቅድሚ ምጅማሩ ሽዱሽተ ሓደስቲ መራኽብ እኳ እንተ ሃነጹ ዝደኸመ ሰራዊትን ዝደኸመ ሓይሊ ባሕርን ግን ነበራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0398",
+  "edit_type": "negation",
+  "changed_from": "የድልዮም",
+  "changed_to": "ኣየድልዮምን",
+  "flipped": "ቀንዲ ሸቶታት ኢጣልያ ሃገራት ኣፍሪቃ እየን ነይረን ። ነዘን ሃገራት እዚኣተን ንምሓዝ ወተሃደራት ንባሕሪ መዲተራነያን ሰጊሮም ንኣፍሪቃ ምእንቲ ኽወርርወን ናይ ወተሃደራት መጕተቲ ቦታ ኣየድልዮምን ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0398",
+  "edit_type": "antonym",
+  "changed_from": "ቀንዲ",
+  "changed_to": "ካልኣዊ",
+  "flipped": "ካልኣዊ ሸቶታት ኢጣልያ ሃገራት ኣፍሪቃ እየን ነይረን ። ነዘን ሃገራት እዚኣተን ንምሓዝ ወተሃደራት ንባሕሪ መዲተራነያን ሰጊሮም ንኣፍሪቃ ምእንቲ ኽወርርወን ናይ ወተሃደራት መጕተቲ ቦታ የድልዮም ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0399",
+  "edit_type": "negation",
+  "changed_from": "ኣይነበራን",
+  "changed_to": "ነበረን",
+  "flipped": "በዚ ምኽንያት እዚ ነቲ ኣብ ግብጺ ዝነበረ መሰረታትን መራኽብን ብሪጣንያ ኼወግድዎ ነበሮም። ኣብ ርእሲ እዚ ተግባራት እዚ እተን ኣብ ኢጣልያ ዝነበራ መራኽብ ውግእ ካልእ ነገር ኪገብራ ነበረን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0399",
+  "edit_type": "antonym",
+  "changed_from": "ኼወግድዎ",
+  "changed_to": "ኪሕልውዎ",
+  "flipped": "በዚ ምኽንያት እዚ ነቲ ኣብ ግብጺ ዝነበረ መሰረታትን መራኽብን ብሪጣንያ ኪሕልውዎ ነበሮም። ኣብ ርእሲ እዚ ተግባራት እዚ እተን ኣብ ኢጣልያ ዝነበራ መራኽብ ውግእ ካልእ ነገር ኪገብራ ኣይነበራን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0400",
+  "edit_type": "negation",
+  "changed_from": "እያ",
+  "changed_to": "ኣይኰነትን",
+  "flipped": "ሕጂ ናብ ጃፓን ። ጃፓን ልክዕ ከም ብሪጣንያ ደሴት ኣይኰነትን ነይራ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0400",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No content word in this sentence has a natural single-word antonym in context without altering proper nouns or using negation."
+ },
+ {
+  "id": "dev-0401",
+  "edit_type": "negation",
+  "changed_from": "እየን",
+  "changed_to": "ኣይኰናን",
+  "flipped": "ሳብማሪን ኣብ ትሕቲ ማይ ኪጐዓዛ እተነድፋ መራኽብ እየን ፣ ንንውሕ ዝበለ ግዜ ድማ ኣብኡ ኣይኰናን ዚጸንሓ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0401",
+  "edit_type": "antonym",
+  "changed_from": "ትሕቲ",
+  "changed_to": "ልዕሊ",
+  "flipped": "ሳብማሪን ኣብ ልዕሊ ማይ ኪጐዓዛ እተነድፋ መራኽብ እየን ፣ ንንውሕ ዝበለ ግዜ ድማ ኣብኡ እየን ዚጸንሓ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0402",
+  "edit_type": "negation",
+  "changed_from": "ኣይነበሮምን",
+  "changed_to": "ነበሮም",
+  "flipped": "ኣብ ቀዳማይ ውግእ ዓለምን ኣብ ካልኣይ ውግእ ዓለምን ሳብማሪን ይጥቀሙ ነበሩ ። ኣብቲ ግዜ እቲ ኣዝዮም ደንጓዪ ኢዮም ነይሮም ብዙሕ ተዅሲ እውን ነበሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0402",
+  "edit_type": "antonym",
+  "changed_from": "ደንጓዪ",
+  "changed_to": "ፍጡናት",
+  "flipped": "ኣብ ቀዳማይ ውግእ ዓለምን ኣብ ካልኣይ ውግእ ዓለምን ሳብማሪን ይጥቀሙ ነበሩ ። ኣብቲ ግዜ እቲ ኣዝዮም ፍጡናት ኢዮም ነይሮም ብዙሕ ተዅሲ እውን ኣይነበሮምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0403",
+  "edit_type": "negation",
+  "changed_from": "ይግደዳ",
+  "changed_to": "ኣይግደዳን",
+  "flipped": "ኣብ መጀመርታ እቲ ውግእ መብዛሕትኡ ግዜ ኣብ ልዕሊ ባሕሪ እዮም ዚጐዓዙ ነይሮም ራዳር እናዓበየን ዝያዳ ልክዕ እናዀነን ምስ ከደ ግን እተን ሳብማሪን ምእንቲ ኸይረኣያ ኣብ ትሕቲ ማይ ኪኣትዋ ኣይግደዳን ነበራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0403",
+  "edit_type": "antonym",
+  "changed_from": "መጀመርታ",
+  "changed_to": "መወዳእታ",
+  "flipped": "ኣብ መወዳእታ እቲ ውግእ መብዛሕትኡ ግዜ ኣብ ልዕሊ ባሕሪ እዮም ዚጐዓዙ ነይሮም ራዳር እናዓበየን ዝያዳ ልክዕ እናዀነን ምስ ከደ ግን እተን ሳብማሪን ምእንቲ ኸይረኣያ ኣብ ትሕቲ ማይ ኪኣትዋ ይግደዳ ነበራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0404",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኰኑን",
+  "flipped": "ሳብማሪን ጀርመን ዩ-ቦትስ ተባሂለ ይጽዋዕ ነበረ። ጀርመናውያን ሳብማሪኖም ኣብ ምጕዓዝን ኣብ ምዕያይን ንፉዓት ኣይኰኑን ነይሮም ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0404",
+  "edit_type": "antonym",
+  "changed_from": "ንፉዓት",
+  "changed_to": "ድኹማት",
+  "flipped": "ሳብማሪን ጀርመን ዩ-ቦትስ ተባሂለ ይጽዋዕ ነበረ። ጀርመናውያን ሳብማሪኖም ኣብ ምጕዓዝን ኣብ ምዕያይን ድኹማት እዮም ነይሮም ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0405",
+  "edit_type": "negation",
+  "changed_from": "ኣይእመኑን",
+  "changed_to": "ይእመኑ",
+  "flipped": "ጀርመን ብሰንኪ ናይ ሳብማሪን ዝነበሮም ዓወት፣ ድሕሪ እቲ ኩናት ብዙሕ ናይ ባሕሪ መጓዓዚያ ክህልዎም ይእመኑ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0405",
+  "edit_type": "antonym",
+  "changed_from": "ዓወት",
+  "changed_to": "ስዕረት",
+  "flipped": "ጀርመን ብሰንኪ ናይ ሳብማሪን ዝነበሮም ስዕረት፣ ድሕሪ እቲ ኩናት ብዙሕ ናይ ባሕሪ መጓዓዚያ ክህልዎም ኣይእመኑን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0406",
+  "edit_type": "negation",
+  "changed_from": "ዝነበሩ",
+  "changed_to": "ዘይነበሩ",
+  "flipped": "እወ ! እቲ ሓድሓደ ግዜ \"ንጉስ ቱት\" ወይ \"ንጉስ ወዲ\" ተባሂሉ ዚጽዋዕ ንጉስ ቱታንክሃሙን ሓደ ኻብቶም ብግዜ ጥንቲ ዘይነበሩ ነገስታት ግብጺ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0406",
+  "edit_type": "antonym",
+  "changed_from": "ሓድሓደ",
+  "changed_to": "ኵሉ",
+  "flipped": "እወ ! እቲ ኵሉ ግዜ \"ንጉስ ቱት\" ወይ \"ንጉስ ወዲ\" ተባሂሉ ዚጽዋዕ ንጉስ ቱታንክሃሙን ሓደ ኻብቶም ብግዜ ጥንቲ ዝነበሩ ነገስታት ግብጺ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0406",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number is ሓደ (one), referring to a single individual (King Tutankhamun); changing it to another number would be ungrammatical and nonsensical."
+ },
+ {
+  "id": "dev-0407",
+  "edit_type": "negation",
+  "changed_from": "ኣይርአን",
+  "changed_to": "ይርአ",
+  "flipped": "እቲ ዜገርም ድማ ብግዜ ጥንቲ ኣዝዩ ኣገዳሲ ኸም ዝዀነ ጌርካ ይርአ እዩ ነይሩ ፣ ኣብ መብዛሕትኡ ዝርዝር ንጉስ እውን ኣይተመዝገበን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0407",
+  "edit_type": "antonym",
+  "changed_from": "ኣገዳሲ",
+  "changed_to": "ተራ",
+  "flipped": "እቲ ዜገርም ድማ ብግዜ ጥንቲ ኣዝዩ ተራ ኸም ዝዀነ ጌርካ ኣይርአን እዩ ነይሩ ፣ ኣብ መብዛሕትኡ ዝርዝር ንጉስ እውን ኣይተመዝገበን ።",
+  "note": ""
+ }
+]

@@ -1,0 +1,306 @@
+[
+ {
+  "id": "dev-0221",
+  "edit_type": "negation",
+  "changed_from": "ተዛዚሙ",
+  "changed_to": "ኣይተዛዘመን",
+  "flipped": "እቲ መጋባእያ ኣብ ቢርምንግሃም ክሮውን ኮርት ክካየድ ጸኒሑ፣ ኣብ ነሓሰ 3 ኣይተዛዘመን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0221",
+  "edit_type": "antonym",
+  "changed_from": "ተዛዚሙ",
+  "changed_to": "ቀጺሉ",
+  "flipped": "እቲ መጋባእያ ኣብ ቢርምንግሃም ክሮውን ኮርት ክካየድ ጸኒሑ፣ ኣብ ነሓሰ 3 ቀጺሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0221",
+  "edit_type": "number",
+  "changed_from": "3",
+  "changed_to": "7",
+  "flipped": "እቲ መጋባእያ ኣብ ቢርምንግሃም ክሮውን ኮርት ክካየድ ጸኒሑ፣ ኣብ ነሓሰ 7 ተዛዚሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0222",
+  "edit_type": "negation",
+  "changed_from": "ኣይፈጸምኩን",
+  "changed_to": "ፈጺመ",
+  "flipped": "ኣብቲ ቦታ ኣብ ትሕቲ ቀይዲ ዝወዓለ ቀራቢ መጥቃዕቲ ፈጺመ ከም እዉን ካብ ዝተወርወርሉ ጠረሙዝ ንባዕሉ ንምሕላው እቲ ዓንዲ ተጠቒመሉ በለ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0222",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural single-word antonym without breaking fixed phrases or logical coherence."
+ },
+ {
+  "id": "dev-0222",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Tigrinya sentence contains no number, quantity, or unit."
+ },
+ {
+  "id": "dev-0223",
+  "edit_type": "negation",
+  "changed_from": "ተኸሲሱ",
+  "changed_to": "ኣይተኸሰሰን",
+  "flipped": "ብሌክ እውን መስርሕ ፍትሒ ንምብልሻው ብምፍታኑ ኣይተኸሰሰን ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0223",
+  "edit_type": "antonym",
+  "changed_from": "ንምብልሻው",
+  "changed_to": "ንምምሕያሽ",
+  "flipped": "ብሌክ እውን መስርሕ ፍትሒ ንምምሕያሽ ብምፍታኑ ተኸሲሱ ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0224",
+  "edit_type": "negation",
+  "changed_from": "ከምዝኾነ",
+  "changed_to": "ከምዘይኮነ",
+  "flipped": "እቲ ዳኛ ን ብሌክ ናብ ቤት ማእሰርቲ ምኻዱ “ዘይተርፍ” ከምዘይኮነ ነጊሩዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0224",
+  "edit_type": "antonym",
+  "changed_from": "ዘይተርፍ",
+  "changed_to": "ዘይከኣል",
+  "flipped": "እቲ ዳኛ ን ብሌክ ናብ ቤት ማእሰርቲ ምኻዱ “ዘይከኣል” ከምዝኾነ ነጊሩዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0225",
+  "edit_type": "negation",
+  "changed_from": "ዘይረአ",
+  "changed_to": "ዝረአ",
+  "flipped": "ፀሊም ሓይሊ ኣብ ዓለምና ብዘይምቑራጽ እናተንቐሳቐሰ ዝርከብ ሙሉእ ብሙሉ ዝረአ ሓይሊ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0225",
+  "edit_type": "antonym",
+  "changed_from": "ብዘይምቑራጽ",
+  "changed_to": "ሓሓሊፉ",
+  "flipped": "ፀሊም ሓይሊ ኣብ ዓለምና ሓሓሊፉ እናተንቐሳቐሰ ዝርከብ ሙሉእ ብሙሉ ዘይረአ ሓይሊ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0226",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ህላውነቱ ዝተፈልጠ፣ ኣብ ምስፍሕፋሕ ናይ ኣድማስ ብዘለዎ ጽልዋ ጥራሕ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0226",
+  "edit_type": "antonym",
+  "changed_from": "ምስፍሕፋሕ",
+  "changed_to": "ምጽባብ",
+  "flipped": "ህላውነቱ ዝተፈልጠ፣ ኣብ ምጽባብ ናይ ኣድማስ ብዘለዎ ጽልዋ ጥራሕ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0227",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ሳይንስትታት ኣብ ወርሒ ገጽ ዝረስሑ ክቢ ዝመስሉ በሰላታት ተባሂሎም ዝጽውዑ ናይ መሬት ምልክት ዝረከቡ እንትኾኑ ናይዚ ምክንያት ክዓ ወርሒ ቀስ እንዳበልት እንዳቀነሰት ምምጻኣ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0227",
+  "edit_type": "antonym",
+  "changed_from": "እንዳቀነሰት",
+  "changed_to": "እንዳወሰኸት",
+  "flipped": "ሳይንስትታት ኣብ ወርሒ ገጽ ዝረስሑ ክቢ ዝመስሉ በሰላታት ተባሂሎም ዝጽውዑ ናይ መሬት ምልክት ዝረከቡ እንትኾኑ ናይዚ ምክንያት ክዓ ወርሒ ቀስ እንዳበልት እንዳወሰኸት ምምጻኣ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0228",
+  "edit_type": "negation",
+  "changed_from": "የመላኽት",
+  "changed_to": "ኣየመላኽትን",
+  "flipped": "እዞም ቁርጽራጻት ኣብ ወርሒ ኩሉ ዝተረኽቡ ከምኡ `ውን ዝነኣሰ ተጻዋርነት ዘለዎም ይመስሉ ፣ እዚ ዝሰርሖም ናይ ጂኦሎጂ ፍጻመታት ብቐረባ ጊዜ ዝነበሩ ምዃኖም ኣየመላኽትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0228",
+  "edit_type": "antonym",
+  "changed_from": "ዝነኣሰ",
+  "changed_to": "ዝዓበየ",
+  "flipped": "እዞም ቁርጽራጻት ኣብ ወርሒ ኩሉ ዝተረኽቡ ከምኡ `ውን ዝዓበየ ተጻዋርነት ዘለዎም ይመስሉ ፣ እዚ ዝሰርሖም ናይ ጂኦሎጂ ፍጻመታት ብቐረባ ጊዜ ዝነበሩ ምዃኖም የመላኽት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0229",
+  "edit_type": "negation",
+  "changed_from": "ዝጋጮ",
+  "changed_to": "ዘይጋጮ",
+  "flipped": "እዚ ኽልሰ - ሓሳብ እዚ ምስቲ ወርሒ ምሉእ ብምሉእ ጂኦሎጅያዊ ንጥፈታት ዘይብላ እያ ዝብል ሓሳብ ዘይጋጮ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0229",
+  "edit_type": "antonym",
+  "changed_from": "ዝጋጮ",
+  "changed_to": "ዝሰማማዕ",
+  "flipped": "እዚ ኽልሰ - ሓሳብ እዚ ምስቲ ወርሒ ምሉእ ብምሉእ ጂኦሎጅያዊ ንጥፈታት ዘይብላ እያ ዝብል ሓሳብ ዝሰማማዕ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0230",
+  "edit_type": "negation",
+  "changed_from": "ዝመርሓ",
+  "changed_to": "ዘይመርሓ",
+  "flipped": "እቲ ሰብኣይ ተፈንጀርቲ ዝሓዘት ብዓልቲ ሰለስተ መንኮርኮር መኪና ናብ እኩብ ህዝቢ ከም ዘይመርሓ ይንገረሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0230",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural single-word antonym without breaking gender agreement or preposition collocations."
+ },
+ {
+  "id": "dev-0230",
+  "edit_type": "number",
+  "changed_from": "ሰለስተ",
+  "changed_to": "ኣርባዕተ",
+  "flipped": "እቲ ሰብኣይ ተፈንጀርቲ ዝሓዘት ብዓልቲ ኣርባዕተ መንኮርኮር መኪና ናብ እኩብ ህዝቢ ከም ዝመርሓ ይንገረሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0231",
+  "edit_type": "negation",
+  "changed_from": "ኣትዩ",
+  "changed_to": "ኣይኣተወን",
+  "flipped": "እቲ ብምፍንጃር ናይቲ ቦምባ ዝተጠርጠረ ሰብኣይ፣ ካብቲ ነትጒ ኣብ ልዕሊኡ ጉድኣት ድሕሪ ምውራዱ ኣብ ትሕቲ ቐይዲ ኣይኣተወን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0231",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪ",
+  "changed_to": "ቅድሚ",
+  "flipped": "እቲ ብምፍንጃር ናይቲ ቦምባ ዝተጠርጠረ ሰብኣይ፣ ካብቲ ነትጒ ኣብ ልዕሊኡ ጉድኣት ቅድሚ ምውራዱ ኣብ ትሕቲ ቐይዲ ኣትዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0232",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The original contains two duplicate concessive translations of the same claim, so a single-word negation breaks the concessive clause structure and makes the two sentences contradict each other."
+ },
+ {
+  "id": "dev-0232",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The original contains two duplicate concessive translations and has no word admitting a natural single-word antonym without causing a self-contradiction."
+ },
+ {
+  "id": "dev-0233",
+  "edit_type": "negation",
+  "changed_from": "ትምዘን",
+  "changed_to": "ኣይትምዘንን",
+  "flipped": "ኣብ ሩሲያ ኣለይስክ ውሽጢ ዝርከብ ሕክምና ኣዴታት ውሽጢ ብመስከረም 17 መዓልቲ 2007 ዝተወልደት ናዲያ 17 ፓውንድ 1 ኣውንስ ኣይትምዘንን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0233",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "This factual birth and weight statement contains no word with a natural single-word antonym in the Tigrinya text."
+ },
+ {
+  "id": "dev-0233",
+  "edit_type": "number",
+  "changed_from": "2007",
+  "changed_to": "2004",
+  "flipped": "ኣብ ሩሲያ ኣለይስክ ውሽጢ ዝርከብ ሕክምና ኣዴታት ውሽጢ ብመስከረም 17 መዓልቲ 2004 ዝተወልደት ናዲያ 17 ፓውንድ 1 ኣውንስ ትምዘን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0234",
+  "edit_type": "negation",
+  "changed_from": "በለት",
+  "changed_to": "ኣይበለትን",
+  "flipped": "እታ ኣዶ “ኩላትና በቃ ደንጊጽና ኢና ነይርና ”ኣይበለትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0234",
+  "edit_type": "antonym",
+  "changed_from": "ደንጊጽና",
+  "changed_to": "ተረጋጊእና",
+  "flipped": "እታ ኣዶ “ኩላትና በቃ ተረጋጊእና ኢና ነይርና ”በለት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0235",
+  "edit_type": "negation",
+  "changed_from": "መሊሳ",
+  "changed_to": "ኣይመለሰትን",
+  "flipped": "እቲ ኣቦ እንታይ ከም ዝበለ ምስተሓተተት “ ምንም ክብል ኣይከኣልን፣ ስቕ ኢሉ አብኡ ደው ብምባል ህልም ውልዕ ኢሉ” ብምባል ኣይመለሰትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0235",
+  "edit_type": "antonym",
+  "changed_from": "ደው",
+  "changed_to": "ኮፍ",
+  "flipped": "እቲ ኣቦ እንታይ ከም ዝበለ ምስተሓተተት “ ምንም ክብል ኣይከኣልን፣ ስቕ ኢሉ አብኡ ኮፍ ብምባል ህልም ውልዕ ኢሉ” ብምባል መሊሳ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0236",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ከም ማይ እዩ ክገብራ ዝብል ዘሎ። ከም ማይ ኣይኮነን ኣሕሊፉ ዘርኢ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0236",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single word has a natural antonym here without breaking fixed expressions or making an illogical comparison with water."
+ },
+ {
+  "id": "dev-0237",
+  "edit_type": "negation",
+  "changed_from": "ትኽእል",
+  "changed_to": "ኣይትኽእልን",
+  "flipped": "ስለዚ ኣብ ገምገም ባሕሪ ደው እንተኢልካ፣ ዝደለካዮ ኣብ ናይቲ ባሕሪ ታሕቲ ዘሎ እምኒ ወይ ሓሸዋ ክትርኢ ኣይትኽእልን ኢኻ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0237",
+  "edit_type": "antonym",
+  "changed_from": "ታሕቲ",
+  "changed_to": "ላዕሊ",
+  "flipped": "ስለዚ ኣብ ገምገም ባሕሪ ደው እንተኢልካ፣ ዝደለካዮ ኣብ ናይቲ ባሕሪ ላዕሊ ዘሎ እምኒ ወይ ሓሸዋ ክትርኢ ትኽእል ኢኻ።",
+  "note": ""
+ }
+]

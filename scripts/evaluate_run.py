@@ -17,6 +17,7 @@ Outputs, where <name> is the name of the model folder:
 """
 
 import argparse
+import sys
 from pathlib import Path
 
 from baseline_triplets import load_test_flips, score_triplets, write_questions
@@ -38,15 +39,20 @@ from sanity_retrieval import retrieval_scores
 
 
 def main():
+    default = "(default: %(default)s)"
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--model-dir", required=True, help="folder of a fine-tuned model")
-    parser.add_argument("--base", default="e5", choices=list(MODELS), help="model it was fine-tuned from")
-    parser.add_argument("--name", help="label for the result files; default: the folder name")
-    parser.add_argument("--flips-dir", type=Path, default=TEST_DIR)
-    parser.add_argument("--batch-size", type=int, default=32)
-    parser.add_argument("--seed", type=int, default=0)
-    parser.add_argument("--results-dir", type=Path, default=RESULTS_DIR)
+    parser.add_argument(
+        "--base", default="e5", choices=list(MODELS), help=f"model it was fine-tuned from {default}"
+    )
+    parser.add_argument("--name", help="label for the result files (default: the name of the model folder)")
+    parser.add_argument("--flips-dir", type=Path, default=TEST_DIR, help="folder with the test flips")
+    parser.add_argument("--batch-size", type=int, default=32, help=f"sentences encoded at a time {default}")
+    parser.add_argument("--seed", type=int, default=0, help=f"random seed {default}")
+    parser.add_argument("--results-dir", type=Path, default=RESULTS_DIR, help="folder for the result files")
     args = parser.parse_args()
+    if not Path(args.model_dir).is_dir():
+        sys.exit(f"{args.model_dir} not found. Train the model first: python scripts/train.py --run <run> --seed <seed>")
 
     from sentence_transformers import SentenceTransformer
 

@@ -15,8 +15,12 @@ __pycache__/
 data/raw/
 data/flores/
 
-# Drafted flips waiting for review
-drafts/
+# Drafted flips waiting for review. The answers from which data/train/ was built are kept.
+drafts/*
+!drafts/train_answers/
+
+# Review pages written by: python scripts/check_flips.py --html-dir review
+/review/
 
 # Training prompts. Recreate with: python scripts/make_train_prompts.py
 prompts/train_flips/*.txt

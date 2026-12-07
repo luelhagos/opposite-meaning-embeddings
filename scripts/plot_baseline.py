@@ -23,7 +23,7 @@ from matplotlib.ticker import FuncFormatter
 from common import RESULTS_DIR
 
 LANG_NAMES = {"eng_Latn": "English", "tir_Ethi": "Tigrinya", "arb_Arab": "Arabic"}
-# Each model keeps its colour in every chart, whatever else is plotted.
+# Each model keeps its color in every chart, whatever else is plotted.
 MODEL_STYLE = {
     "sentence-transformers/LaBSE": ("LaBSE", "#257de0"),
     "intfloat/multilingual-e5-base": ("multilingual-E5", "#f47230"),
@@ -136,14 +136,14 @@ def main():
     ax.spines["bottom"].set_color(AXIS)
 
     counts = sorted({r["n"] for r in results})
-    sentences = str(counts[0]) if len(counts) == 1 else f"{counts[0]} to {counts[-1]}"
+    sentences = " or ".join(str(count) for count in counts)
     fig.text(
         0.09, 0.93, "Triplet accuracy of the unmodified models",
         color=INK, fontsize=13, fontweight="bold", ha="left",
     )
     fig.text(
         0.09, 0.875,
-        f"Test set, {sentences} sentences per direction. Error bars show the 95% confidence interval.",
+        f"Test set, {sentences} sentences per direction. Error bars show the 95% Wilson interval.",
         color=INK_SECONDARY, fontsize=10, ha="left",
     )
     ax.legend(
