@@ -150,6 +150,17 @@ done
 Models are saved to `models/`, which is not tracked. Results are written to
 `results/train_<run>_seed<seed>.json` and `results/eval_<run>_seed<seed>.json`.
 
+To compare the runs:
+
+```bash
+python scripts/summarize_runs.py
+```
+
+This writes `results/summary.md` and `results/summary.json`: triplet accuracy by direction
+and edit type as the mean over seeds, translation retrieval accuracy, and paired
+differences of every run against the baseline and of every run trained on flips against
+its control. Each difference has a 95% interval from resampling the test sentences.
+
 ## Extending the test set
 
 `data/test/flips_tir_Ethi.csv` and `data/test/flips_arb_Arab.csv` contain the same 200
@@ -225,6 +236,7 @@ scripts/
   build_train_flips.py      filters drafted training flips and writes data/train/
   train.py                  fine-tunes a model on the training flips
   evaluate_run.py           scores a fine-tuned model on the test set
+  summarize_runs.py         compares the runs: means over seeds and paired differences
   sanity_retrieval.py       translation retrieval check
   baseline_triplets.py      baseline triplet accuracy
   plot_baseline.py          plots the baseline results
