@@ -1,0 +1,354 @@
+[
+ {
+  "id": "dev-0204",
+  "edit_type": "negation",
+  "changed_from": "እንተነበረት",
+  "changed_to": "እንተዘይነበረት",
+  "flipped": "እቲ ማንታ ኦተር ብስም መንገዲ ኣየር PNG በረራ CG4684 አብ ኮኮዳ ክትዓርፍ እናሞከረት እንተዘይነበረት ሓደ ግዘ ግን ተሰሪዙ እዩ ፀኒሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0204",
+  "edit_type": "antonym",
+  "changed_from": "ክትዓርፍ",
+  "changed_to": "ክትለዓል",
+  "flipped": "እቲ ማንታ ኦተር ብስም መንገዲ ኣየር PNG በረራ CG4684 አብ ኮኮዳ ክትለዓል እናሞከረት እንተነበረት ሓደ ግዘ ግን ተሰሪዙ እዩ ፀኒሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0204",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ሰለስተ",
+  "flipped": "እቲ ማንታ ኦተር ብስም መንገዲ ኣየር PNG በረራ CG4684 አብ ኮኮዳ ክትዓርፍ እናሞከረት እንተነበረት ሰለስተ ግዘ ግን ተሰሪዙ እዩ ፀኒሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0205",
+  "edit_type": "negation",
+  "changed_from": "ጠፊኣ",
+  "changed_to": "ኣይጠፍአትን",
+  "flipped": "ካብ'ቲ ካልኣይ መንገዳ ንክትዓርፍ ዳርጋ ዓሰርተ ደቒቕ ምስ ተረፋ ህልም ኢላ ኣይጠፍአትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0205",
+  "edit_type": "antonym",
+  "changed_from": "ንክትዓርፍ",
+  "changed_to": "ንክትብገስ",
+  "flipped": "ካብ'ቲ ካልኣይ መንገዳ ንክትብገስ ዳርጋ ዓሰርተ ደቒቕ ምስ ተረፋ ህልም ኢላ ጠፊኣ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0205",
+  "edit_type": "number",
+  "changed_from": "ዓሰርተ",
+  "changed_to": "ዕስራ",
+  "flipped": "ካብ'ቲ ካልኣይ መንገዳ ንክትዓርፍ ዳርጋ ዕስራ ደቒቕ ምስ ተረፋ ህልም ኢላ ጠፊኣ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0206",
+  "edit_type": "negation",
+  "changed_from": "ወሪዶም",
+  "changed_to": "ኣይወረዱን",
+  "flipped": "እቲ ሓደጋ ዘጋጠመሉ ቦታ ሎማዓንቲ ዝተፈለጠ እንትኾን እቲ ቦታ ተብፃሓይ ስለዘይኮነ ካብቲ ሓደጋ ዝተረፉ ሰባት ሓዂሮም ንኽደልዩ ክልተ ፖሊስ ካብ ላዕሊ ናብቲ ጫካ ኣይወረዱን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0206",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym fits naturally: replacing 'ላዕሊ' (above) or 'ወሪዶም' (descended) contradicts the other, 'ተብፃሓይ' (accessible) lacks a non-negated single-word antonym, and replacing 'ዝተረፉ' clashes with 'ካብቲ ሓደጋ'."
+ },
+ {
+  "id": "dev-0206",
+  "edit_type": "number",
+  "changed_from": "ክልተ",
+  "changed_to": "ኣርባዕተ",
+  "flipped": "እቲ ሓደጋ ዘጋጠመሉ ቦታ ሎማዓንቲ ዝተፈለጠ እንትኾን እቲ ቦታ ተብፃሓይ ስለዘይኮነ ካብቲ ሓደጋ ዝተረፉ ሰባት ሓዂሮም ንኽደልዩ ኣርባዕተ ፖሊስ ካብ ላዕሊ ናብቲ ጫካ ወሪዶም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0207",
+  "edit_type": "negation",
+  "changed_from": "ንከይዓርፍ",
+  "changed_to": "ንክዓርፍ",
+  "flipped": "እቲ ፍተሻ ነቲ ኣውሮፕላን ንክዓርፍ ዝገበሮ ሕማቕ ኩነታት ኣየር ተኣጓጉሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0207",
+  "edit_type": "antonym",
+  "changed_from": "ሕማቕ",
+  "changed_to": "ጽቡቕ",
+  "flipped": "እቲ ፍተሻ ነቲ ኣውሮፕላን ንከይዓርፍ ዝገበሮ ጽቡቕ ኩነታት ኣየር ተኣጓጉሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0208",
+  "edit_type": "negation",
+  "changed_from": "ተባሪዑ",
+  "changed_to": "ኣይተባርዐን",
+  "flipped": "ብመሰረት ሓበሬታታት፣ ኣብ ጎደና ማክቤዝ ዝርከብ ኣፓርታማ ብሰንኪ ምንፋስ ጋዝ ኣይተባርዐን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0208",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym that fits the context of an apartment exploding due to a gas leak."
+ },
+ {
+  "id": "dev-0209",
+  "edit_type": "negation",
+  "changed_from": "ኣቕረበ",
+  "changed_to": "ኣየቕረበን",
+  "flipped": "ሓደ ብዓል ስልጣን ናይቲ ኩባንያ ነዳዲ ሓደ ጐረቤቱ ብዛዕባ ዘልሕዅ ጋዝ ምስ ጸውዐ ናብቲ ቦታ ጸብጻብ ኣየቕረበን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0209",
+  "edit_type": "antonym",
+  "changed_from": "ናብቲ",
+  "changed_to": "ካብቲ",
+  "flipped": "ሓደ ብዓል ስልጣን ናይቲ ኩባንያ ነዳዲ ሓደ ጐረቤቱ ብዛዕባ ዘልሕዅ ጋዝ ምስ ጸውዐ ካብቲ ቦታ ጸብጻብ ኣቕረበ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0210",
+  "edit_type": "negation",
+  "changed_from": "ነባሪዑ",
+  "changed_to": "ኣይተባርዐን",
+  "flipped": "እቲ በዓል መዚ ምስ መጸ፣ እቲ መንበሪ ገዛ ኣይተባርዐን።",
+  "note": "Original 'ነባሪዑ' is a typo for 'ተባሪዑ' (exploded); negated using the standard form 'ኣይተባርዐን'."
+ },
+ {
+  "id": "dev-0210",
+  "edit_type": "antonym",
+  "changed_from": "መጸ",
+  "changed_to": "ከደ",
+  "flipped": "እቲ በዓል መዚ ምስ ከደ፣ እቲ መንበሪ ገዛ ነባሪዑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0211",
+  "edit_type": "negation",
+  "changed_from": "ተገይርሎም",
+  "changed_to": "ኣይተገብረሎምን",
+  "flipped": "ዝኮነ ዓቢ መጉዳእቲ ኣይተነግረን፣ ግን ኣብቲ ነትጒ ዘጋጠመሉ ቦታ ዝነበሩ ብውሑዱ 5 ሰባት ናይ ስንባደ ምልክታት ሕክምና ኣይተገብረሎምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0211",
+  "edit_type": "antonym",
+  "changed_from": "ዓቢ",
+  "changed_to": "ንእሽቶ",
+  "flipped": "ዝኮነ ንእሽቶ መጉዳእቲ ኣይተነግረን፣ ግን ኣብቲ ነትጒ ዘጋጠመሉ ቦታ ዝነበሩ ብውሑዱ 5 ሰባት ናይ ስንባደ ምልክታት ሕክምና ተገይርሎም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0211",
+  "edit_type": "number",
+  "changed_from": "5",
+  "changed_to": "12",
+  "flipped": "ዝኮነ ዓቢ መጉዳእቲ ኣይተነግረን፣ ግን ኣብቲ ነትጒ ዘጋጠመሉ ቦታ ዝነበሩ ብውሑዱ 12 ሰባት ናይ ስንባደ ምልክታት ሕክምና ተገይርሎም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0212",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "'ዋላ ሓደ' (not even one) is a negative polarity item that requires the negative verb 'ኣይነበረን', so removing the negation grammatically requires changing two words."
+ },
+ {
+  "id": "dev-0212",
+  "edit_type": "antonym",
+  "changed_from": "ውሽጢ",
+  "changed_to": "ደገ",
+  "flipped": "ኣብ ደገ እቲ ኣፓርታማ ዋላ ሓደ ሰብ ኣይነበረን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0212",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ኣብ ውሽጢ እቲ ኣፓርታማ ዋላ ሓሙሽተ ሰብ ኣይነበረን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0213",
+  "edit_type": "negation",
+  "changed_from": "ተመዛበሉ",
+  "changed_to": "ኣይተመዛበሉን",
+  "flipped": "ኣብቲ ግዜ እቲ ዳርጋ 100 ዝኾኑ ነበርቲ ኻብቲ ኸባቢ ኣይተመዛበሉን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0213",
+  "edit_type": "antonym",
+  "changed_from": "ኻብቲ",
+  "changed_to": "ናብቲ",
+  "flipped": "ኣብቲ ግዜ እቲ ዳርጋ 100 ዝኾኑ ነበርቲ ናብቲ ኸባቢ ተመዛበሉ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0213",
+  "edit_type": "number",
+  "changed_from": "100",
+  "changed_to": "250",
+  "flipped": "ኣብቲ ግዜ እቲ ዳርጋ 250 ዝኾኑ ነበርቲ ኻብቲ ኸባቢ ተመዛበሉ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0214",
+  "edit_type": "negation",
+  "changed_from": "ክምለሱ",
+  "changed_to": "ከይምለሱ",
+  "flipped": "ክልቲኦም ጎልፍን ራግቢን ናብ ኦሎምፒክ ጸወታታት ከይምለሱ ተወሲኑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0214",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing 'ክምለሱ' (return) with an antonym like 'ክወጹ' (exit) clashes with 'ናብ' (to), and no other word has a natural single-word antonym in this construction."
+ },
+ {
+  "id": "dev-0215",
+  "edit_type": "negation",
+  "changed_from": "ተመሪጾም",
+  "changed_to": "ኣይተመርጹን",
+  "flipped": "ዓለም-ለኻዊ ኮሚቴ ኦሎምፒክ ኣብቲ ሎሚ ፈጻሚ ቦርድ ኣብ በርሊን ዝገበሮ ኣኼባ ነቲ ስፖርት ከጠቓልሎ ድምጺ ሃበ። ራግቢ ፣ ብፍላይ ናይ ራግቢ ሕብረት ከምኡ `ውን ጎልፍ ብኦሎምፒክ ካብ ሓሙሽት ካልኦት ስፖርትታት ተፈልዮም ንክሳተፉ ኣይተመርጹን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0215",
+  "edit_type": "antonym",
+  "changed_from": "ከጠቓልሎ",
+  "changed_to": "ከግልሎ",
+  "flipped": "ዓለም-ለኻዊ ኮሚቴ ኦሎምፒክ ኣብቲ ሎሚ ፈጻሚ ቦርድ ኣብ በርሊን ዝገበሮ ኣኼባ ነቲ ስፖርት ከግልሎ ድምጺ ሃበ። ራግቢ ፣ ብፍላይ ናይ ራግቢ ሕብረት ከምኡ `ውን ጎልፍ ብኦሎምፒክ ካብ ሓሙሽት ካልኦት ስፖርትታት ተፈልዮም ንክሳተፉ ተመሪጾም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0215",
+  "edit_type": "number",
+  "changed_from": "ሓሙሽት",
+  "changed_to": "ሸውዓተ",
+  "flipped": "ዓለም-ለኻዊ ኮሚቴ ኦሎምፒክ ኣብቲ ሎሚ ፈጻሚ ቦርድ ኣብ በርሊን ዝገበሮ ኣኼባ ነቲ ስፖርት ከጠቓልሎ ድምጺ ሃበ። ራግቢ ፣ ብፍላይ ናይ ራግቢ ሕብረት ከምኡ `ውን ጎልፍ ብኦሎምፒክ ካብ ሸውዓተ ካልኦት ስፖርትታት ተፈልዮም ንክሳተፉ ተመሪጾም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0216",
+  "edit_type": "negation",
+  "changed_from": "ተገይሩ",
+  "changed_to": "ኣይተገብረን",
+  "flipped": "ኣብ 2005 ካብ ጸወታታት ኦሎምፒክ ንኽወጹ ዝተወሰነሎም ጸወታታት ስኳሽ፣ ካራቴ፣ ሮለር ስፖርት፣ ቤዝ ቦልን ሶፍት ቦልን ናብ መደባት ኦሎምፒክ ንኽኣትዉ ፈተነ ኣይተገብረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0216",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Both directional verbs ('ንኽወጹ' exit, 'ንኽኣትዉ' enter) are paired with matching prepositions ('ካብ' from, 'ናብ' to), so replacing only one word is ungrammatical, and no other word has a natural single-word antonym."
+ },
+ {
+  "id": "dev-0216",
+  "edit_type": "number",
+  "changed_from": "2005",
+  "changed_to": "2001",
+  "flipped": "ኣብ 2001 ካብ ጸወታታት ኦሎምፒክ ንኽወጹ ዝተወሰነሎም ጸወታታት ስኳሽ፣ ካራቴ፣ ሮለር ስፖርት፣ ቤዝ ቦልን ሶፍት ቦልን ናብ መደባት ኦሎምፒክ ንኽኣትዉ ፈተነ ተገይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0217",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "ዋላ ሕጂ'ውን እቲ ምርጫ በቲ ኣብ ጥቅምቲ ኣብ ኮፐንሄገን ዝግበር ኣኼባ ብመላእ IOC ተቐባልነት ክረክብ የብሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0217",
+  "edit_type": "antonym",
+  "changed_from": "ክረክብ",
+  "changed_to": "ክስእን",
+  "flipped": "ዋላ ሕጂ'ውን እቲ ምርጫ በቲ ኣብ ጥቅምቲ ኣብ ኮፐንሄገን ዝግበር ኣኼባ ብመላእ IOC ተቐባልነት ክስእን ኣለዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0218",
+  "edit_type": "negation",
+  "changed_from": "አይነበሩን",
+  "changed_to": "ነበሩ",
+  "flipped": "ናይ ደቂ ኣነስትዮ ደረጃ ንኽካተት ኩሎም ደገፍቲ ነበሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0218",
+  "edit_type": "antonym",
+  "changed_from": "ደገፍቲ",
+  "changed_to": "ተቓወምቲ",
+  "flipped": "ናይ ደቂ ኣነስትዮ ደረጃ ንኽካተት ኩሎም ተቓወምቲ አይነበሩን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0219",
+  "edit_type": "negation",
+  "changed_from": "ከምዘይብለን",
+  "changed_to": "ከምዘለወን",
+  "flipped": "ኣብ ናይ 2004 ኦሊምፒክስ ብሩር ተሸላማይ ኣሚር ካን ከምዘብሎ፡ “ኣብ ውሽጢ ውሽጠይ ደቀንስትዮ ክደባደባ ከምዘለወን ይመስለኒ። እዚ ናተይ ርእይቶ እዩ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0219",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing 'ደቀንስትዮ' (women) with 'ደቂተባዕትዮ' (men) breaks feminine plural agreement on 'ክደባደባ' and 'ከምዘይብለን', and no other word has a natural single-word antonym in context."
+ },
+ {
+  "id": "dev-0219",
+  "edit_type": "number",
+  "changed_from": "2004",
+  "changed_to": "2008",
+  "flipped": "ኣብ ናይ 2008 ኦሊምፒክስ ብሩር ተሸላማይ ኣሚር ካን ከምዘብሎ፡ “ኣብ ውሽጢ ውሽጠይ ደቀንስትዮ ክደባደባ ከምዘይብለን ይመስለኒ። እዚ ናተይ ርእይቶ እዩ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0220",
+  "edit_type": "negation",
+  "changed_from": "ከምዝኾነ",
+  "changed_to": "ከምዘይኮነ",
+  "flipped": "እቲ ዝሃቦ ርእይቶ ብዘይ ገድስ፣ ነቶም ኢንግሊዛውያን ተወዳደርቲ ኣብ'ቲ ናይ 2012 ኣብ ላንደን ዝግበር ኦሊምፒክስ ክድግፎም ከምዘይኮነ ሓቢሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0220",
+  "edit_type": "antonym",
+  "changed_from": "ክድግፎም",
+  "changed_to": "ክቃወሞም",
+  "flipped": "እቲ ዝሃቦ ርእይቶ ብዘይ ገድስ፣ ነቶም ኢንግሊዛውያን ተወዳደርቲ ኣብ'ቲ ናይ 2012 ኣብ ላንደን ዝግበር ኦሊምፒክስ ክቃወሞም ከምዝኾነ ሓቢሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0220",
+  "edit_type": "number",
+  "changed_from": "2012",
+  "changed_to": "2016",
+  "flipped": "እቲ ዝሃቦ ርእይቶ ብዘይ ገድስ፣ ነቶም ኢንግሊዛውያን ተወዳደርቲ ኣብ'ቲ ናይ 2016 ኣብ ላንደን ዝግበር ኦሊምፒክስ ክድግፎም ከምዝኾነ ሓቢሩ።",
+  "note": ""
+ }
+]

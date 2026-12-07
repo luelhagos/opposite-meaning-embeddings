@@ -1,0 +1,331 @@
+You are helping to build a test set of minimal sentence pairs in Tigrinya.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Tigrinya. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Tigrinya sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ እዩ።",
+  "edit_type": "negation",
+  "flipped": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ ኣይኮነን።"
+ },
+ {
+  "original": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ይጠቅም፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።",
+  "edit_type": "negation",
+  "flipped": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ኣይጠቅምን፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።"
+ },
+ {
+  "original": "ኣብቲ ምዉቕ ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።",
+  "edit_type": "antonym",
+  "flipped": "ኣብቲ ዝሑል ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።"
+ },
+ {
+  "original": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ላዕለዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።",
+  "edit_type": "antonym",
+  "flipped": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ታሕተዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።"
+ },
+ {
+  "original": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሚሊ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።",
+  "edit_type": "number",
+  "flipped": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሴንቲ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።"
+ },
+ {
+  "original": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 2.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።",
+  "edit_type": "number",
+  "flipped": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 1.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።"
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0844",
+  "edit_type": "antonym",
+  "original": "ሓደ ጋላቢ ካብ ፈረስ ኣብ እዋን ዑደቱ፣ እግሩ እንተተታሒዙ እቲ ፈረስ ድማ እንተሃዲሙ ክጉተት ይኽእል እዩ። እዚ ሓደጋ እዚ ንምቕናስ በርካታ ናይ ድሕንነት ስጉምትታት ምውሳድ ይከኣል።",
+  "english": "If a rider is thrown from a horse but has a foot caught in the stirrup, they could be dragged if the horse runs away. To minimize this risk, a number of safety precautions can be taken."
+ },
+ {
+  "id": "devtest-0803",
+  "edit_type": "antonym",
+  "original": "ጽርግያ ብበረድ ክሽፈን ከሎ፣ ፍሕፍሕ ስለዝቅንስ ልክዕ ከምቲ ኣብ በረድ ዘይብሉ ጽርግያ ጌርካ ክትዝውር ኣይትኽእልን።",
+  "english": "On icy and snowy roadways, friction is low and you cannot drive as if you were on bare asphalt."
+ },
+ {
+  "id": "devtest-0684",
+  "edit_type": "antonym",
+  "original": "ቴክኖሎጂ ምስ ብቨርቹዋል ዓውዲ ጉዕዞታት ምክያድ መፍትሒ ይህብ። ተማሃሮ ናይ መስሕብ ቅርሲ ንምዕዛብ ፣ ኣኳርየም ምርኣይ ከምኡውን ስሓብቲ ጥበብ ምድናቕ ኣብ ክፍሎም ኮፍ ኢሎም ይኽእሉ።",
+  "english": "Technology offers the solution with virtual field trips. Students can look at museum artifacts, visit an aquarium, or admire beautiful art while sitting with their class."
+ },
+ {
+  "id": "devtest-0640",
+  "edit_type": "negation",
+  "original": "ከምኡውን ከም ካርቦን ከም በዓል ንኣሽቱ ከምኡውን ንኣሽቱ ዘይኮኑ ጥረ ነገራት ዘጠቃልሉ ኣሎይ ክህልውዎ ይኽእሉ።",
+  "english": "You can also have alloys that include small amounts of non-metallic elements like carbon."
+ },
+ {
+  "id": "devtest-0001",
+  "edit_type": "antonym",
+  "original": "ኣብ ሃሊፋክስ፣ ኖቫ ስኮቲያ ናይ ዶልሆሲ ዩኒቨርሲቲ ፕሮፌሰር ሕክምና ከምኡውን ናይ ማሕበር ሕሙማት ሽኮር ካናዳ ኣካቢ ጨንፈር ክሊኒካውን ሳይንሳውን፣ ዶክተር ኢሁድ ዩር ዝምርምር ስራሕ ገና ኣጸቢቁ ዘይማዕበለ ከምዝኮነ ኣጠንቂቑ።",
+  "english": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days."
+ },
+ {
+  "id": "devtest-0626",
+  "edit_type": "number",
+  "original": "ኣማዞን እቲ ካብ ዓለም ዝሰፍሐ ሩባ ኮይኑ፣ ኣብ ሓደ ሹድሽተ ማይልስ ስፍሓት ኣለዎ።",
+  "english": "The Amazon is also the widest river on Earth, at times six miles wide."
+ },
+ {
+  "id": "devtest-0505",
+  "edit_type": "negation",
+  "original": "ዘይተላመዱ ህፃናት ቕድሚ ምግዳፎም ወይ ድማ ምርሓቖም መጥቓዕቲ ወይ ድማ ጉድኣት ክበፅሖም ይኽእል እዩ።",
+  "english": "Feral children may have experienced severe child abuse or trauma before being abandoned or running away."
+ },
+ {
+  "id": "devtest-0847",
+  "edit_type": "negation",
+  "original": "ኮቻሞ ቫሊ ናይ ቺለ ዝላዓለ መደየቢ ቦታ ኮይኑ፣ምስ ብዙሕ እምኒ ዓረ ክውሒታትን፣ ናይ ደቡብ ኣሜሪካ እምባ ተባሂሉ ድማ ይፍለጥ።",
+  "english": "Cochamó Valley - Chile's premier climbing destination, known as the Yosemite of South America, with a variety of granite big walls and crags."
+ },
+ {
+  "id": "devtest-0888",
+  "edit_type": "antonym",
+  "original": "ምስጣቅ ባሕሪ ምልሲት ናይ ማዕብል ቆረፃ እዮም ፤ ብዙሕ ግዜ ኣብ ሓሸዋ ወይ ድማ ካሊእ ተመሳሳሊ ክኸውን ይኽእል እዩ።",
+  "english": "Rip currents are the returning flow from waves breaking off the beach, often at a reef or similar."
+ },
+ {
+  "id": "devtest-0341",
+  "edit_type": "antonym",
+  "original": "ወርቂ ናብ ኩሎም ዓይነት ቅርጽታት ክስራሕ ይኽእል ይኸውን እዩ። ናብ ደቀቕቲ ቅርጽታት ክኸብብ ይኽእል እዩ።",
+  "english": "Gold may be worked into all sorts of shapes. It can be rolled into tiny shapes."
+ },
+ {
+  "id": "devtest-0249",
+  "edit_type": "negation",
+  "original": "ኤን. ኤች. ከይ. እቲ ኣብ ኣውራጃ ኒጋታ ዝርከብ ካሺዋዛኪ ካሪዋ ዝበሃል ኑክልየሳዊ መመንጨዊ ኤሌክትሪክ ብስሩዕ ይሰርሕ ኸምዝነበረ ጸብጸበ ።",
+  "english": "NHK also reported that the Kashiwazaki Kariwa nuclear power plant in Niigata prefecture was operating normally."
+ },
+ {
+  "id": "devtest-0971",
+  "edit_type": "antonym",
+  "original": "ሓደ ቀሊል ፍቱው ድራር፣ ብፍላይ ድማ ኣብ ግዘ ክራማት ፓ-ኣምቦ-ሊ እዩ፥ ባኒ ምስ ዘይቲ ኣውሊዕ፣ ኮሚደረን ዝኾነ ዝርከብ መማቕርትታትን ከም ፎርማጆ፣ ቱናዓሳ ወዘተ…።",
+  "english": "A simple popular dinner, especially during the summer, is the Pa amb Oli: Bread with olive oil, tomato, and any available condiments such as cheese, tunafish, etc."
+ },
+ {
+  "id": "devtest-0333",
+  "edit_type": "antonym",
+  "original": "እቲ ኣሉባልታ ክዕናይ ፖለቲካ ጸወታን ዕሽነትን ክብል ገሊጽዎ።",
+  "english": "He referred to the rumors as \"political chatter and silliness\"."
+ },
+ {
+  "id": "devtest-0720",
+  "edit_type": "number",
+  "original": "ናይ ሄንሪ ሉዊስ ጌትስ ናይ PBS ፍሉይ ድንቅታት ኣፍሪካ ዝተገብረ መደብ ካብ'ቶም ዋና መዕረፊ ሓደ ነይሩ።",
+  "english": "It was one of the major stops during Henry Louis Gates' PBS special Wonders of the African World."
+ },
+ {
+  "id": "devtest-0891",
+  "edit_type": "antonym",
+  "original": "ካብቲ ዋሕዚ እንድሕሪ ወጺኻ፣ ናብ ድሕሪት ገጽካ ምሕንባስ ልዕሊ እቲ ንቡር እዋን ኣሸጋሪ ኣይኮነን።",
+  "english": "As soon as you get out of the current, swimming back is no more difficult than normally."
+ },
+ {
+  "id": "devtest-0064",
+  "edit_type": "number",
+  "original": "ኮንግረስ ኣብ 2005 ባጀት ዓመት ስእለ ንጽዩፍ ተበግሶ ተ ናይ ገንዘብ ደገፍ ምግባር ዝጀመረ ኮይኑ ኤፍ ቢ ኣይ ንናይ ዓበይቲ ስእለ ጽዩፍ ስእልታት 10 ወከልቲ ምሃብ ከምዘለዎ ኣመልኪቱ ።",
+  "english": "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography."
+ },
+ {
+  "id": "devtest-0195",
+  "edit_type": "negation",
+  "original": "እቲ ሰኣላይ ናብ'ቲ ናይ ሮናልድ ሬገን UCLA ሕክምናዊ ማእከልተወሲዱ፣ ድሕሪኡ ድማ ሞይቱ።",
+  "english": "The photographer was transported to Ronald Reagan UCLA Medical Center, where he subsequently died."
+ },
+ {
+  "id": "devtest-0581",
+  "edit_type": "number",
+  "original": "ነዚ ፍሉይ መርዚ ነቲ ምልክት ዝተገበሮ ብምርኣይ ናይ መጀመሪያ ርዳእታ መምርሒ ምርካብ ይካኣል።",
+  "english": "Check the label for specific first aid instructions for that specific poison."
+ },
+ {
+  "id": "devtest-0227",
+  "edit_type": "number",
+  "original": "ክልቲኦም ተወዳደርቲ ንነፍስወከፍ ሰርቭ ናይ'ቲ ሰት ብዘይ ምስሓቶም፣ መሬይ ኣብ'ቲ ፋልማይ ግጥም ብማዕረ ነጥቢ ተሸኒፉ።",
+  "english": "Murray lost the first set in a tie break after both men held each and every serve in the set."
+ },
+ {
+  "id": "devtest-0244",
+  "edit_type": "number",
+  "original": "ምሳሕ ምስተጀመረ ድሕሪ 3 ደቒቓ እቲ ካሜራ ዝተፈላለዩ ዝተሰበሩ ብረትን ካብቲ ነዳዲ ታንከር ዝፈሰስን የርኢ ኔሩ።",
+  "english": "Around 3 minutes into the launch, an on-board camera showed numerous pieces of insulation foam break away from the fuel tank."
+ },
+ {
+  "id": "devtest-0822",
+  "edit_type": "negation",
+  "original": "መፃረይቲ ውፅእነቶም ይፈላለ እዩ፣ ዝተሓሳስበኩም ነገር እንተሃልዩ፣ ማይኹም ፅቡቅ ስም ካብ ዘለዎ ኩባንያ ብዝተዓሸገ ጠርሙዝ ንምግዛእ ምሕሳብ ይግበኣኩም።",
+  "english": "Filters vary in effectiveness, and should you have a concern, then you should consider buying your water in a sealed bottle from a reputable company."
+ },
+ {
+  "id": "devtest-0145",
+  "edit_type": "antonym",
+  "original": "ናይ ናሚቢያ ፕረዚዳንታዊ መረፃ ናይ መወዳእታ ውፅኢት እቲ ፕረዚደንት ኮይኑ ዝፀነሐ ሂፍኪፑኜ ፖሃምባ ደጊሙ ብዓብላሊ ድምፂ ከምዝተመረፀ አመልኪቱ።",
+  "english": "Final results from Namibian presidential and parliamentary elections have indicated that the incumbent president, Hifikepunye Pohamba, has been reelected by a large margin."
+ },
+ {
+  "id": "devtest-0918",
+  "edit_type": "antonym",
+  "original": "ኣብ ደሴታት ከምኡውን ቅላያት ውሽጢ ናይ ግድን ጃልባ ኣየድልዮምን'ዩ።",
+  "english": "In the archipelagos and lakes you do not necessarily need a yacht."
+ },
+ {
+  "id": "devtest-0556",
+  "edit_type": "antonym",
+  "original": "ናይ ዘቤት ኣጣል ብሓፈሻ ኣብቲ ጎቦታት ወይ ከኣ ኣብ ካልኦት ሳዕሪ ምብላዕ ከባቢታት ዝዞራ መጓሰ ውሽጢ ይቅመጣ ኔይረን ፣ ብዙሕ ጊዜ ብሰፊሑ ናይ ኣጣል ጓሶት ቆልዑ ን ወጣታት እዮም፥ እዚ ምስ ፍሉጥ ዝኮነ መጓሰ ይመሳሰል እዩ። ኣብልዕሊ ኮኑ ኣጣል ምሕላዉ እዮም። እዚኣቶም መጓሰ ሜላታት ክሳብ ሎሚ ኣብ ረብሓ ይውዕሉ እዮም።",
+  "english": "Domestic goats were generally kept in herds that wandered on hills or other grazing areas, often tended by goatherds who were frequently children or adolescents, similar to the more widely known shepherd. These methods of herding are still used today."
+ },
+ {
+  "id": "devtest-0458",
+  "edit_type": "antonym",
+  "original": "ሙሐመድ ኣብ ልዕሊ ካብዚ ተራ ሂወት ሓሊፎም ዘለዉ ጉዳያት ዓሚቕ ተመስጦ ኔሩዎ። ንምስትንታን ናብ ኣብ ልዕሊ “ኑር” (ብርሃን) ጎቦ ዝርከብ “ሃይራ” ዝበሃል ብዓቲ ምኻድ የዘውትር ነይሩ።",
+  "english": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as “Hira‘” on the Mountain of “Noor” (light) for contemplation."
+ },
+ {
+  "id": "devtest-0093",
+  "edit_type": "antonym",
+  "original": "ናይ ቴሌቪዥን ሪፖርት ጻዕዳ ትኪ ካብቲ ፋብሪካ ይመጽእ ከምዘሎ ኣመላኪቶም",
+  "english": "Television reports show white smoke coming from the plant."
+ },
+ {
+  "id": "devtest-0082",
+  "edit_type": "number",
+  "original": "ናይ ኣሜሪካ ማሕበር ኢንጂኔራት 6 ኢንች መጠን ዘለዎ ዝናብ ቅድም ክብል ተጎዲኦም ዝፀንሑ ግድባት አንኲሉ ከፍርሶም ከምዝኽእል ገሚቶም።",
+  "english": "The U.S. Corps of Engineers estimated that 6 inches of rainfall could breach the previously damaged levees."
+ },
+ {
+  "id": "devtest-0327",
+  "edit_type": "antonym",
+  "original": "ካብ'ቶም ጸወታታት ዝተኸልከሉ ስለዝኾኑ፣ ነቶም ዘድልይዎ መድሃኒታት ንቃንዝኡ ክወስድ ኣይከኣለን።",
+  "english": "He has been unable to take the drugs needed to overcome his pain as they are banned from the Games."
+ },
+ {
+  "id": "devtest-0896",
+  "edit_type": "number",
+  "original": "መጀመሪያ ናብ ወፃኢ ዓዲ እንትትከይድ ናብ ሓዳሽ ሃገር ዝኸዱ ሰባት ክላመዱ ከምዘለዎም ስለዝርድኡን ስለዝፈልጡን ዕጉሳትን እዮም ።",
+  "english": "When you went abroad at first, people were probably patient and understanding, knowing that travellers in a new country need to adapt."
+ },
+ {
+  "id": "devtest-0520",
+  "edit_type": "number",
+  "original": "“ናይ ግሊ ተሳትፎን” እና “ቐጻሊ ርክባት” ብኢግሚን እና ማኮርድ (1998) ናይ ድሕረገጽ ጣቢያታት ናይ ተዓደምቲ ጥያቄታት ምላሽ እንትምርምሩ ከምሓዱሽ ተበግሶ ኩነታትም ተለልዮም።",
+  "english": "“Personal involvement” and “continuing relationships” were also identified as new motivation aspects by Eighmey and McCord (1998) when they investigated audience reactions to websites."
+ },
+ {
+  "id": "devtest-0501",
+  "edit_type": "antonym",
+  "original": "ንኡስ ባህሊ ከም ፍሉይ ተውህቦ ክውስን ዝኽእል ብቓዓት ቋንቋ፣ ሃይማኖት፣ ፖሎቲካ፣ ፆታን፣ ኣቐማምጣ ቦታ፣ ወይ ድማ ናይዚኦም ጥሙር ምኽንያታት ክኸውን ይኽእል እዩ።",
+  "english": "The qualities that determine a subculture as distinct may be linguistic, aesthetic, religious, political, sexual, geographical, or a combination of factors."
+ },
+ {
+  "id": "devtest-0111",
+  "edit_type": "antonym",
+  "original": "ፖሊስ እቲ ኣስከሬን ንሓደ መዓልቲ ዝኣክል ዝጸንሐ ይመስል ኢሉ።",
+  "english": "Police said that the body appeared to have been there for about a day."
+ },
+ {
+  "id": "devtest-0308",
+  "edit_type": "antonym",
+  "original": "እቲ ኣብ ፓሲፊክ ዝርከብ ማእኸል መጠንቀቕታ ሱናሚ እውን ብዛዕባ ሱናሚ ዝሕብር ነገር ከምዘየለ ሓበረ ።",
+  "english": "Also the Pacific Tsunami Warning Center said that there was no Tsunami indication."
+ },
+ {
+  "id": "devtest-0564",
+  "edit_type": "number",
+  "original": "ፍሉይነት ድርብ ኣእጋር ኣብ ኣሰረ-ህይወት ኦስትራሎፒተከስ ካብ 4.2-3.9 ሚልዮን ዓመታት ኣትሒዙ ተረኺቡ እዩ፣ ኰይኑ ግና ሳሀላንትሮፐስ ቅድሚ ሸውዓተ ሚልዮን ዓመት ብኽልተ ኣእጋሩ ተጓዒዙ ኪኸውን ይኽእል እዩ።",
+  "english": "Bipedal specializations are found in Australopithecus fossils from 4.2-3.9 million years ago, although Sahelanthropus may have walked on two legs as early as seven million years ago."
+ },
+ {
+  "id": "devtest-0298",
+  "edit_type": "number",
+  "original": "አብ ውሽጢ ኣርባዕተ ዓመታት ናይ ማርቴሊ ሓምሻይ CEP እዩ።",
+  "english": "It is Martelly's fifth CEP in four years."
+ },
+ {
+  "id": "devtest-0723",
+  "edit_type": "number",
+  "original": "እዚ ፓርክ 19,500 ስ.ኪ.ሜ. ዝሽፍን ኮይኑ ናብ 14 ዝተፈላለዩ ነናይ ውልቆም ፍሉያት ዓይነታት እንስሳ ዝሓቆፉ ኢኮዞናት ይከፋፈል።",
+  "english": "The park covers 19,500 km² and is divided in 14 different ecozones, each supporting different wildlife."
+ },
+ {
+  "id": "devtest-0127",
+  "edit_type": "negation",
+  "original": "ካልኦት ኣርእስታት ኣብ'ቲ ኣጀንዳ ናይ ባሊ፥ ዝተረፉ ጫካታት ዓለም ምዕቃብ፣ ከምኡ'ውን ምስ ዝምዕብሉ ሃገራት ትሑት ብከላ ኣየር ዘምጽኡ ቴክኖሎጂታት ምክፋል የጠቓልል።",
+  "english": "Other subjects on the agenda in Bali include saving the world's remaining forests, and sharing technologies to help developing nations grow in less-polluting ways."
+ },
+ {
+  "id": "devtest-0560",
+  "edit_type": "antonym",
+  "original": "እዚ ልሙድ ስራሕ ኮይኑ ኣሎ፡ እንተኾነ ግን እቲ ሓጺን ኣብ ልዕሊ እቲ ናይ ዕንጸይቲ መንኮራኹር ናይቶም ሰረገላታት ዝያዳ ምሕቃቕ ኣስዒቡ።",
+  "english": "This became common practice, but the iron caused more wear on the wooden wheels of the wagons."
+ },
+ {
+  "id": "devtest-0340",
+  "edit_type": "number",
+  "original": "ተመራመርቲ ካብ ዩኒቨርስቲ ፕሪንስተን ኣሜሪካን ኡፕሳላ ዩኒቨርስቲ ስዊድንን ሓዱሽ ፍጥረት ኣብ ክልተ ትውልዲ ጥራይ ከምዝማዕበለ ጸብጺቦም፣ ዋላ'ኳ ከባብያውያን ዳርዊን ፊንችን፣ ጂኦስፒዛ ኮኖሪስትሪስን ብምድቓል እዚ ከይዲ ነዊሕ እዋን ከምዝወስድ ይእመን ነይሩ።",
+  "english": "Researchers from Princeton University in the United States and Uppsala University in Sweden reported the new species evolved in just two generations, though this process had been believed to take much longer, due to breeding between an endemic Darwin finch, Geospiza fortes, and the immigrant cactus finch, Geospiza conirostris."
+ },
+ {
+  "id": "devtest-0834",
+  "edit_type": "antonym",
+  "original": "ብዙሓት ናይ ጀርመን መሰንከቲ ምህርትታት ከምኡ እውን ለውዝ፣ሃዘልን ካልኦት ፍረታት ተኽልን።ፍልጣት ኬካት ብፍላይ ምስ ጠንካራ ኩባያ ብደንቢ ይስማዕምዑ።",
+  "english": "Many German baked goods also feature almonds, hazelnuts, and other tree nuts. Popular cakes often pair particularly well with a cup of strong coffee."
+ },
+ {
+  "id": "devtest-0553",
+  "edit_type": "antonym",
+  "original": "እቶም መሻርኽቲ ተዝወድቁ ኔሮም ጀርመን ከምቲ ዝተረፈ ኣውሮፓ ዝገበረቶ ንብሪቴን እውን ከትቆጻጸራ ኔራ እያ።",
+  "english": "Had the Allies failed, Germany probably would have been able to conquer Britain as it had the rest of Europe."
+ },
+ {
+  "id": "devtest-0208",
+  "edit_type": "antonym",
+  "original": "ዳንየል ላንቴን ዝበሃል ክኢላ ውድብ ሕቡራት ሃገራት ብዛዕባ እቲ ሕማም ከም ዝገለጾ፣ እቲ ለበዳ ብሰንኪ እቶም ሓለውቲ ሰላም ክኸውን ይኽእል እዩ ።",
+  "english": "Danielle Lantagne, a UN expert on the disease, stated the outbreak was likely caused by the peacekeepers."
+ },
+ {
+  "id": "devtest-0982",
+  "edit_type": "antonym",
+  "original": "መብዛሕትኡ ቅድመ-ዘመናዊ ምልክታት ኣብዚ ሕዚ ግዜ ዝሓለፎም እዮም፣ከም ሙዝየምን ትምህርቲ ቦታታት ዝጸንሑ እዮም።",
+  "english": "Pre-modern observatories are usually obsolete today, and remain as museums, or sites of education."
+ }
+]

@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0629",
+  "edit_type": "negation",
+  "changed_from": "هو",
+  "changed_to": "ليس",
+  "flipped": "الإنسان ليس أكثر الكائنات موهبةً في قراءة عقول الآخرين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0629",
+  "edit_type": "antonym",
+  "changed_from": "أكثر",
+  "changed_to": "أقل",
+  "flipped": "الإنسان هو أقل الكائنات موهبةً في قراءة عقول الآخرين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0630",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يعني ذلك أننا قادرون على التنبؤ بشكل ناجح بمنظور البشر الآخرين أو نواياهم أو إيمانهم أو معرفتهم أو رغبتهم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0630",
+  "edit_type": "antonym",
+  "changed_from": "ناجح",
+  "changed_to": "فاشل",
+  "flipped": "يعني ذلك أننا قادرون على التنبؤ بشكل فاشل بمنظور البشر الآخرين أو نواياهم أو إيمانهم أو معرفتهم أو رغبتهم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0631",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "من بين هذه القدرات، فهم نية الآخرين أمرٌ بالغُ الأهمية. حيث يسمح لنا بتحليل الغموض غير المحتمل في الأفعال الجسدية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0631",
+  "edit_type": "antonym",
+  "changed_from": "الجسدية",
+  "changed_to": "العقلية",
+  "flipped": "من بين هذه القدرات، فهم نية الآخرين أمرٌ بالغُ الأهمية. حيث يسمح لنا بتحليل الغموض المحتمل في الأفعال العقلية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0632",
+  "edit_type": "negation",
+  "changed_from": "أن",
+  "changed_to": "ألا",
+  "flipped": "على سبيل المثال، إذا رأيت شخصاً يكسر نافذة سيارة، فمن المحتمل ألا تفترض أنه كان يحاول سرقة سيارة شخص غريب.",
+  "note": ""
+ },
+ {
+  "id": "dev-0632",
+  "edit_type": "antonym",
+  "changed_from": "المحتمل",
+  "changed_to": "المستبعد",
+  "flipped": "على سبيل المثال، إذا رأيت شخصاً يكسر نافذة سيارة، فمن المستبعد أن تفترض أنه كان يحاول سرقة سيارة شخص غريب.",
+  "note": ""
+ },
+ {
+  "id": "dev-0633",
+  "edit_type": "negation",
+  "changed_from": "ويمكن",
+  "changed_to": "ولا يمكن",
+  "flipped": "ولا يمكن الحكم عليه بشكل مختلف إذا فقد مفاتيح سيارته وكانت سيارته هي التي يحاول اقتحامها.",
+  "note": ""
+ },
+ {
+  "id": "dev-0633",
+  "edit_type": "antonym",
+  "changed_from": "مختلف",
+  "changed_to": "مماثل",
+  "flipped": "ويمكن الحكم عليه بشكل مماثل إذا فقد مفاتيح سيارته وكانت سيارته هي التي يحاول اقتحامها.",
+  "note": ""
+ },
+ {
+  "id": "dev-0634",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يعتمد التصوير بالرنين المغناطيسي على ظاهرة فيزيائية تسمى الرنين المغناطيسي النووي (NMR)، والتي اكتشفت في ثلاثينيات القرن الماضي عن طريق فيليكس بلوخ (من جامعة ستانفورد) وإدوارد بورسيل (من جامعة هارفارد)",
+  "note": ""
+ },
+ {
+  "id": "dev-0634",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this factual sentence has a natural antonym without breaking grammar or tense logic (e.g., replacing 'الماضي' with 'القادم' or 'الحالي' clashes with the past-tense verb 'اكتشفت' for the 1930s)."
+ },
+ {
+  "id": "dev-0634",
+  "edit_type": "number",
+  "changed_from": "ثلاثينيات",
+  "changed_to": "خمسينيات",
+  "flipped": "يعتمد التصوير بالرنين المغناطيسي على ظاهرة فيزيائية تسمى الرنين المغناطيسي النووي (NMR)، والتي اكتشفت في خمسينيات القرن الماضي عن طريق فيليكس بلوخ (من جامعة ستانفورد) وإدوارد بورسيل (من جامعة هارفارد)",
+  "note": ""
+ },
+ {
+  "id": "dev-0635",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "في هذا الرنين، لا تجعل المجالات المغناطيسيّة والموجات الراديويّة الذرّات تبعث إشارات راديو دقيقة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0635",
+  "edit_type": "antonym",
+  "changed_from": "تبعث",
+  "changed_to": "تمتص",
+  "flipped": "في هذا الرنين، تجعل المجالات المغناطيسيّة والموجات الراديويّة الذرّات تمتص إشارات راديو دقيقة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0636",
+  "edit_type": "negation",
+  "changed_from": "اكتشف",
+  "changed_to": "لم يكتشف",
+  "flipped": "في عام 1970، لم يكتشف رايموند داماديان، وهو طبيب وعالم أبحاث، الأساس الذي بُني عليه استخدام التصوير بالرنين المغناطيسي كأداة للتشخيص الطبّي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0636",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this factual sentence has a natural single-word antonym that fits the context and syntax."
+ },
+ {
+  "id": "dev-0636",
+  "edit_type": "number",
+  "changed_from": "1970",
+  "changed_to": "1960",
+  "flipped": "في عام 1960، اكتشف رايموند داماديان، وهو طبيب وعالم أبحاث، الأساس الذي بُني عليه استخدام التصوير بالرنين المغناطيسي كأداة للتشخيص الطبّي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0637",
+  "edit_type": "negation",
+  "changed_from": "كانت",
+  "changed_to": "لم تكن",
+  "flipped": "بعد أريع سنوات، تم منح براءة اختراع، والتي لم تكن أول براءة اختراع في العالم يتم منحها في مجال التصوير بالرنين المغناطيسي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0637",
+  "edit_type": "antonym",
+  "changed_from": "بعد",
+  "changed_to": "قبل",
+  "flipped": "قبل أريع سنوات، تم منح براءة اختراع، والتي كانت أول براءة اختراع في العالم يتم منحها في مجال التصوير بالرنين المغناطيسي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0637",
+  "edit_type": "number",
+  "changed_from": "أريع",
+  "changed_to": "عشر",
+  "flipped": "بعد عشر سنوات، تم منح براءة اختراع، والتي كانت أول براءة اختراع في العالم يتم منحها في مجال التصوير بالرنين المغناطيسي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0638",
+  "edit_type": "negation",
+  "changed_from": "استكمل",
+  "changed_to": "لم يستكمل",
+  "flipped": "في عام 1977 لم يستكمل الدكتور داماديان إنشاء أول ماسح ضوئي للتصوير بالرنين المغناطيسي \"لكامل الجسم\"، والذي يسمى اليوم ب\"الذي لا يقهر\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0638",
+  "edit_type": "antonym",
+  "changed_from": "استكمل",
+  "changed_to": "بدأ",
+  "flipped": "في عام 1977 بدأ الدكتور داماديان إنشاء أول ماسح ضوئي للتصوير بالرنين المغناطيسي \"لكامل الجسم\"، والذي يسمى اليوم ب\"الذي لا يقهر\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0638",
+  "edit_type": "number",
+  "changed_from": "أول",
+  "changed_to": "ثاني",
+  "flipped": "في عام 1977 استكمل الدكتور داماديان إنشاء ثاني ماسح ضوئي للتصوير بالرنين المغناطيسي \"لكامل الجسم\"، والذي يسمى اليوم ب\"الذي لا يقهر\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0639",
+  "edit_type": "negation",
+  "changed_from": "غير",
+  "changed_to": "",
+  "flipped": "يحفّز الاتصال المتزامن لتخصيص الوقت للتأمل والتفاعل تجاه الآخرين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0639",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym fits naturally given the sentence's prepositional syntax (antonyms of 'يحفّز' do not take 'لتخصيص', and antonyms of 'التفاعل' do not collocate with 'تجاه')."
+ },
+ {
+  "id": "dev-0640",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يتيح للطلاب القدرة على العمل وفقاً لسرعتهم الخاصة والتحكم في وتيرة المعلومات التعليمية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0640",
+  "edit_type": "antonym",
+  "changed_from": "الخاصة",
+  "changed_to": "المشتركة",
+  "flipped": "يتيح للطلاب القدرة على العمل وفقاً لسرعتهم المشتركة والتحكم في وتيرة المعلومات التعليمية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0641",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "عدم",
+  "flipped": "علاوة على ذلك، يوجد قيود زمنية أقل مع عدم إمكانية تحديد ساعات عمل مرنة. (بريمر، 1998)",
+  "note": ""
+ },
+ {
+  "id": "dev-0641",
+  "edit_type": "antonym",
+  "changed_from": "مرنة",
+  "changed_to": "ثابتة",
+  "flipped": "علاوة على ذلك، يوجد قيود زمنية أقل مع إمكانية تحديد ساعات عمل ثابتة. (بريمر، 1998)",
+  "note": ""
+ },
+ {
+  "id": "dev-0641",
+  "edit_type": "number",
+  "changed_from": "ساعات",
+  "changed_to": "أيام",
+  "flipped": "علاوة على ذلك، يوجد قيود زمنية أقل مع إمكانية تحديد أيام عمل مرنة. (بريمر، 1998)",
+  "note": ""
+ },
+ {
+  "id": "dev-0642",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يتيح استخدام الإنترنت والشبكة العنكبوتية العالمية للمتعلمين الوصول إلى المعلومات في أي وقت.",
+  "note": ""
+ },
+ {
+  "id": "dev-0642",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym fits naturally without breaking prepositional grammar (antonyms of 'يتيح' or 'الوصول' require different prepositions) or altering the fixed term 'الشبكة العنكبوتية العالمية'."
+ },
+ {
+  "id": "dev-0643",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يمكن للطلاب أيضاً إرسال أسئلة إلى المدرسين في أي وقت من اليوم وتوقع إجابات سريعة بشكل معقول، بدلاً من الانتظار حتى الاجتماع التالي وجهاً لوجه.",
+  "note": ""
+ },
+ {
+  "id": "dev-0643",
+  "edit_type": "antonym",
+  "changed_from": "سريعة",
+  "changed_to": "بطيئة",
+  "flipped": "يمكن للطلاب أيضاً إرسال أسئلة إلى المدرسين في أي وقت من اليوم وتوقع إجابات بطيئة بشكل معقول، بدلاً من الانتظار حتى الاجتماع التالي وجهاً لوجه.",
+  "note": ""
+ },
+ {
+  "id": "dev-0644",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يوفر منهج ما بعد التمدن التعليمي التحرر من المطلقات، فليس هناك طريقة واحدة جيدة للتعلم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0644",
+  "edit_type": "antonym",
+  "changed_from": "جيدة",
+  "changed_to": "سيئة",
+  "flipped": "يوفر منهج ما بعد التمدن التعليمي التحرر من المطلقات، فليس هناك طريقة واحدة سيئة للتعلم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0644",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Changing the cardinal number 'واحدة' to another number requires changing 'طريقة' to dual or plural and/or reordering the phrase, which cannot be done with a single-word edit."
+ },
+ {
+  "id": "dev-0645",
+  "edit_type": "negation",
+  "changed_from": "لا",
+  "changed_to": "",
+  "flipped": "في الواقع، يوجد شيء واحد جيد يمكن تعلمه، فالتعلم يحدث في التجربة بين المُتعلم والمعرفة المُقدَمة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0645",
+  "edit_type": "antonym",
+  "changed_from": "جيد",
+  "changed_to": "سيئ",
+  "flipped": "في الواقع، لا يوجد شيء واحد سيئ يمكن تعلمه، فالتعلم يحدث في التجربة بين المُتعلم والمعرفة المُقدَمة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0645",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Changing the cardinal number 'واحد' to another number requires changing 'شيء' to dual or plural and/or reordering the phrase, which cannot be done with a single-word edit."
+ }
+]

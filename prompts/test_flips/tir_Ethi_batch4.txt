@@ -1,0 +1,319 @@
+You are helping to build a test set of minimal sentence pairs in Tigrinya.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Tigrinya. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Tigrinya sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ እዩ።",
+  "edit_type": "negation",
+  "flipped": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ ኣይኮነን።"
+ },
+ {
+  "original": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ይጠቅም፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።",
+  "edit_type": "negation",
+  "flipped": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ኣይጠቅምን፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።"
+ },
+ {
+  "original": "ኣብቲ ምዉቕ ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።",
+  "edit_type": "antonym",
+  "flipped": "ኣብቲ ዝሑል ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።"
+ },
+ {
+  "original": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ላዕለዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።",
+  "edit_type": "antonym",
+  "flipped": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ታሕተዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።"
+ },
+ {
+  "original": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሚሊ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።",
+  "edit_type": "number",
+  "flipped": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሴንቲ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።"
+ },
+ {
+  "original": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 2.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።",
+  "edit_type": "number",
+  "flipped": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 1.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።"
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0220",
+  "edit_type": "antonym",
+  "original": "ዓለምለኻዊ ማዕቐባት ሓደሽቲ ኣውሮፕላናት ክግዝኣ ኣይኽእላን ማለት እዩ።",
+  "english": "International sanctions have meant that new aircraft cannot be purchased."
+ },
+ {
+  "id": "devtest-0871",
+  "edit_type": "number",
+  "original": "መማኸሪቲ ብዛዕባ እቲ ኣብ ሓንቲ ሃገር ዘሎ ፖለቲካዊ ዅነታት ኣሕጽር ኣቢሉም ጥራይ እዩ ዚገልጹ ።",
+  "english": "Advisories are merely a brief summary of the political situation in one country."
+ },
+ {
+  "id": "devtest-0603",
+  "edit_type": "negation",
+  "original": "ብጀርም መስመር ዋህዮታት ውሽጢ ሚውቴሽን ጥራይ ናብ ቆልዑ ክሓልፍይኽእል ፣ ብኻልእ ቦታ ኸኣ ሚውቴሽን ዋህዮ-ሞት ወይ ከኣ ካንሰር የኸትል።",
+  "english": "Only mutations in germ-line cells can be passed on to children, while mutations elsewhere can cause cell-death or cancer."
+ },
+ {
+  "id": "devtest-0845",
+  "edit_type": "number",
+  "original": "መጀመርያ ኩሎም ጋለብቲ ታኮ ዘለዎን ልሙጽን ኣብ ጫፉ ከዓ ሾጣጥ መጋለቢ ጫማ ይገብሩ።",
+  "english": "First, most riders wear riding boots with a heel and a smooth, quite narrow, sole."
+ },
+ {
+  "id": "devtest-0429",
+  "edit_type": "number",
+  "original": "ብ1976 ሰላሳ ሚእታዊት ማቹ ፒቹ ተመሊሱ ክሳዕ ሎሚ እውን ይቕጽል ኣሎ ።",
+  "english": "By 1976, thirty percent of Machu Picchu had been restored and restoration continues till today."
+ },
+ {
+  "id": "devtest-0593",
+  "edit_type": "negation",
+  "original": "ተፈጥሮኣውያንን ፈላስፋታትን ኣብ ክላሲካዊ ጽሑፋት ብፍላይ ከኣ ኣብ መጽሓፍ ቅዱስ ላቲን እዮም ዜተኵሩ ነይሮም።",
+  "english": "Naturalists and philosophers focused on classical texts and, in particular, on the Bible in Latin."
+ },
+ {
+  "id": "devtest-0281",
+  "edit_type": "number",
+  "original": "እታ መኪና ክትጋጮ ከላ ሰለስተ ሰባት ኣብቲ ገዛ ዋላ'ኳ እንተነበሩ፣ ዋላ ሓደ ሰብ ኣይተጎድአን።",
+  "english": "Although three people were inside the house when the car impacted it, none of them were hurt."
+ },
+ {
+  "id": "devtest-0461",
+  "edit_type": "number",
+  "original": "ከም ሓቂ እኳ ደኣስ ዋላ እውን ከም ዘሎ ዚፈልጥ እንተ ዀነ ብቐሊሉ ኽትረኽቦ ኣይትኽእልን ኢኻ ።",
+  "english": "In fact, it is not easy to find at all even if one knew it existed. Once inside the cave, it is a total isolation."
+ },
+ {
+  "id": "devtest-0504",
+  "edit_type": "negation",
+  "original": "ከምዚኦም ዓይነት ህጻናት “ፈራል” ወይ ዘገዳማዊ ይበሃሉ። ገሊኦም ፈራል ህጻናት ኣብ ትሕቲ ቁጽጽር ሰባት(መብዛሕቲኡ ግዜ ገዛእ ወለዶም) ዝኾኑ እዮም፣ ኣብ ገሊኡ እዋን እዚ ናይ ኣታዓባብያ ሸለልትነት ብሰንኪ ምንጻግ ናይ'ቲ ህጻን ክቱር ኣካላዊ ወይ ኣእምሮኣዊ ስንክልና በቶም ወለዲ እዩ።",
+  "english": "Such children are called \"feral\" or wild. Some feral children have been confined by people (usually their own parents); in some cases this child abandonment was due to the parents' rejection of a child's severe intellectual or physical impairment."
+ },
+ {
+  "id": "devtest-0676",
+  "edit_type": "antonym",
+  "original": "ናይ ሓደሽቲ ቴክኖሎጂታት ምዕባይ ቅድሚ ሐዚ ተራእዩ ዘይፈልጥ ናይ ሐንጎል መዋቅርን ከይድታትን ንምምልካትን ንምምርማርን የኽእለና።",
+  "english": "The rise of new technologies allows us to see and investigate brain structures and processes never seen before."
+ },
+ {
+  "id": "devtest-0656",
+  "edit_type": "negation",
+  "original": "እዞም ክልስ ሓሳባት፣ ሰባት ብዛዕባ ዝደልይዎም ነገራት ንምንታይ ከም ዝደልዩዎምን፣ ኣብ ከባቢኦም እንታይ ነገራት ንኽሰርሑን ንኸይሰርሑን ከምዝገብርዎምን ይሓቱ።",
+  "english": "These theories look at what it is about certain people that make them want the things that they do and what things in their environment will make them do or not do certain things."
+ },
+ {
+  "id": "devtest-0717",
+  "edit_type": "negation",
+  "original": "ምስቲ ተናፃፃሪ ዘይርሕውነት ዝትሓሓዘ ፣ \"ቲምቡክቱ\" ን ባዕዳውያንን ርሑቓት ምድርን ተምሳሊያዊት ኮይና ተገልግል ኣላ።",
+  "english": "Combined with its relative inaccessibility, \"Timbuktu\" has come to be used as a metaphor for exotic, distant lands."
+ },
+ {
+  "id": "devtest-0812",
+  "edit_type": "number",
+  "original": "እቲ ፓራኦሊምፒክስ ካብ 24 ነሓሰ ክሳብ 5 መስከረም 2021 ክካየድ እዩ። ገለ ገለ ግጥማት ኣብ ካልኦት ቦታታት ኣብ መላእ ጃፓን ክካየድ እዩ።",
+  "english": "The Paralympics will take place from 24 August to 5 September 2021. Some events will be held in other locations throughout Japan."
+ },
+ {
+  "id": "devtest-0365",
+  "edit_type": "negation",
+  "original": "ስድራ ኣንበሳ ከም ጉጅለ ናይ ተኹላ ወይ ከልቢ ዝተመሳሰለ ባህሪ ኣሎዎም። ብዘይትጽበዮ ልክዕ ከም ኣንበሳ(ዘይከምካልኦት ዓበይቲ ደማሙ) ብጠባይ ንግዳይዮም ኣዝዮም ቐተልቲ ኢዮም።",
+  "english": "Lion prides act much like packs of wolves or dogs, animals surprisingly similar to lions (but not other big cats) in behavior, and also very deadly to their prey."
+ },
+ {
+  "id": "devtest-0084",
+  "edit_type": "number",
+  "original": "ማይ ካብ ምሒር ምልኣት ካብ 100 ፊት ዝንውሓቱ ክፋል ናይ'ቲ ገምገም ሩባ ይፈስስ ኣሎ።",
+  "english": "Water is spilling over the levee in a section 100 feet wide."
+ },
+ {
+  "id": "devtest-0332",
+  "edit_type": "number",
+  "original": "ኩሞ ዝበሃል 53 ዓመት ዝዕድሚኡ ሰብኣይ ኣብ መጀመርታ እዚ ዓመት እዚ ኣመሓዳሪ ኾይኑ ከመሓድር ጀመረ፣ ኣብ ዝሓለፈ ወርሒ ድማ ንመውስቦ ሓደ ዓይነት ጾታ ዕላዊ ዝገብር ሕጊ ፈረመ።",
+  "english": "Cuomo, 53, began his governorship earlier this year and signed a bill last month legalizing same-sex marriage."
+ },
+ {
+  "id": "devtest-0877",
+  "edit_type": "negation",
+  "original": "ተጓዓዝቲ ኣብልዕሊ ዝኾነ ናይ ጉዕዞ መደባት ተጽዕኖ ከሕድሩ ስለዝክእሉ ኣከባቢኩም ዝጎድእ ኩነታት ስግኣት ክግንዘቡ ብጥብቂ ይምከር ።",
+  "english": "Travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans."
+ },
+ {
+  "id": "devtest-0118",
+  "edit_type": "number",
+  "original": "ንስዊድንን ካልኦት 28 ሀገራት ልዕሊ 1000 ዝኸውን ማሕተም ሰሪሑ፡፡",
+  "english": "He produced over 1,000 stamps for Sweden and 28 other countries."
+ },
+ {
+  "id": "devtest-0498",
+  "edit_type": "antonym",
+  "original": "ታሪኽ ከምዝሕብሮ መብዛሕትኦም ሓረስቶት ኣብ መነባብሮኣዊ ሕርሻ ዝተጸመዱ እዮም ነይሮም፣ ክሳብ ሐዚ እዉን ኣብ ምምዕባል ዝርከባ ሃገራት ዝርአ ዘሎ ጉዳይ እዩ።",
+  "english": "Historically most farmers were engaged in subsistence agriculture and this is still the case in many developing nations."
+ },
+ {
+  "id": "devtest-0893",
+  "edit_type": "negation",
+  "original": "ንኣይ መእተዊ ድንጋጸ ካብ ናይ ባህሊ ድንጋጸ ብዝበለጸ ቀልጢፉ ይመጽእ(ናይ መርዓ ምዝንናይ ብርኪ ንእሽተይ እዩ)፣ካብኡ ንውሕ ንዝበለ ግዜ ይጸንሕን ከቢድ ክኸውን ይኽእልን እዩ።",
+  "english": "Re-entry shock comes on sooner than culture shock (there's less of a honeymoon phase), lasts longer, and can be more severe."
+ },
+ {
+  "id": "devtest-0645",
+  "edit_type": "antonym",
+  "original": "ሰባት ሕጂ መልእክትታት ኣብልዕሊ ኮምፒተር መርኣዪ ገጻት ይጽሕፉ ፣ ብፍጹም ናብ መብልሒ ምቅራብ ኣየድልዮምን።",
+  "english": "People now write messages on computer screens, never having to come close to a sharpener."
+ },
+ {
+  "id": "devtest-0343",
+  "edit_type": "antonym",
+  "original": "ኣዝዩ ቁጢን ክግባር ይክኣል እዩ፣ ምስ ካሊእ ሓጺን ድማ ክጣበቕ ይከኣል እዩ። ብጣዕሚ ቀጢን ክኸውን ምግባር ዝከኣል ብምዃኑ ኣብ ገለ ግዜያት ኣብ እቶም \"ናይ ብርሃን ጽሑፋት\" ዝበሃሉ መጻሕፍቲታት ዝርከቡ ብኢድ ዝቕብኡ ስእሊታት ውሽጢ ኣብ ጥቕሚ ዝውዕሉ እዮም።",
+  "english": "It can be made very thin, and stuck onto other metal. It can be made so thin that it was sometimes used to decorate the hand-painted pictures in books called \"illuminated manuscripts\"."
+ },
+ {
+  "id": "devtest-0194",
+  "edit_type": "negation",
+  "original": "እታ ብ ነሓሰ ኣሜስ ስትራው ፖል ዝተዓወተት ባችማን፣ ነቲ ተሳትፎኣ ኣብ ምርጫዊ ውድድር ክትዛዝሞ ወሲና።",
+  "english": "Bachmann, who won the Ames Straw Poll in August, decided to end her campaign."
+ },
+ {
+  "id": "devtest-0248",
+  "edit_type": "number",
+  "original": "ኣርማንድ ቨርሳክ“ ሓፍተይን ዓርካን ሲእነየን ከምእዉን እናመጻኩ እናሃለኩ ኣብ ዊልቸር ኣካለ ጉዱኣት ሰባት ነበሩ፣ ሰባት እናከዱ ይደፍእዎም ነበሩ” በለ።",
+  "english": "I lost my sister and her friend, and on my way there were two disabled people in wheelchairs, people just jumping over and pushing them,\" Armand Versace said."
+ },
+ {
+  "id": "devtest-0016",
+  "edit_type": "negation",
+  "original": "ጂምናስቲክ ኣሜሪካን ዩኤስኦሲንን ተመሳሳሊ ዕላማ ኣለዎም-- ንሱ እውን ነቲ ጂምናስተክስ ስፖርቲን ካልኦትን ንኣትሌታት ሕልሞም ንከሳኽዑ ድሕንነቱ ዝታሓለወን፣ ኣዎናተዊን መበረታትዒ ኩነታት ዝፈጥር ንኽኸውን ምግባር እዩ።",
+  "english": "USA Gymnastics and the USOC have the same goal — making the sport of gymnastics, and others, as safe as possible for athletes to follow their dreams in a safe, positive and empowered environment."
+ },
+ {
+  "id": "devtest-0749",
+  "edit_type": "number",
+  "original": "ብ1537 ዓ.ም ኣሱሱንዮን ካብ ዝተመስረተሉ ግዘ ጀሚሩ፣ ፓራጓይ ብዙሕ ፍሉ መግለፂ እታ ዓዲን መንነታን ሓልያ ፀኒሓ እያ።",
+  "english": "Since the foundation of Asunción in 1537, Paraguay has managed to keep a lot of its indigenous character and identity."
+ },
+ {
+  "id": "devtest-0277",
+  "edit_type": "antonym",
+  "original": "ናይ ማድያ ፕራደሽ ፖሊስ እተን ዝተሰርቃ ላፕቶፕን ቴለፎንን ኣምሊሱ።",
+  "english": "The Madhya Pradesh Police recovered the stolen laptop and mobile phone."
+ },
+ {
+  "id": "devtest-0119",
+  "edit_type": "number",
+  "original": "ስራሕቱ ፍሉጥ ጽፈትን ዝርዝርን ስለዘለዎ ካብቶም “ውሩያት ሽማት” ዘለዎም ፊልቴሊስታት ሓደ እዩ። ሒደት ሰባት ንስራሕቱ ምእካብ ጥራይ ሞይኦም ይገብሩዎ።",
+  "english": "His work is of such recognized quality and detail that he is one of the very few \"household names\" among philatelists. Some specialize in collecting his work alone."
+ },
+ {
+  "id": "devtest-0858",
+  "edit_type": "number",
+  "original": "ይኹን እምበር ግዛአት ሼንገን ከም ሓንቲ ዓዲ ክበሃል ብዝኽእል እዩ ዝሰርሕ ብ አንፃር እዚ።",
+  "english": "The Schengen zone, however, works somewhat like one country in this respect."
+ },
+ {
+  "id": "devtest-0225",
+  "edit_type": "number",
+  "original": "ሮክባንድ ክሳብ መስከረም 16 ናብ ኣሜሪካን ካናዳን ዝጓዓዘሉ እዋን እዩ ኔሩ።",
+  "english": "The rock band was due to tour the United States and Canada until September 16."
+ },
+ {
+  "id": "devtest-0380",
+  "edit_type": "antonym",
+  "original": "ኣባይትና ኻብ ኣትክልቲ ንሰርሕ ካብ ኣትክልቲ ድማ ክዳውንቲ ንሰርሕ። መብዛሕትኡ እንበልዖ ምግቢ ኣትክልቲ እዩ ። ብዘይ ኣትክልቲ እንስሳታት ብህይወት ኪነብሩ ኣይክእሉን እዮም ነይሮም ።",
+  "english": "We make our houses from plants and make clothes from plants. Most foods that we eat are plants. Without plants, animals could not survive."
+ },
+ {
+  "id": "devtest-0813",
+  "edit_type": "number",
+  "original": "ቶክዮ ክልተ ግዘ ክረምታዊ ኦሎምፒክ ዘዳለወት ብሕታዊት ናይ ኤሲያ ከተማ ትኸዉን አብ 1964 ኦሎምፒክ ድሕሪ ስለዘዳለወት።",
+  "english": "Tokyo will be the only Asian city to have hosted two summer Olympics, having hosted the games in 1964."
+ },
+ {
+  "id": "devtest-0174",
+  "edit_type": "number",
+  "original": "ኣብ ቢሽከክ ጉጅለ ዕዋላታት ናብ ጎደናታት ወጺኦም ናይ ሸቐጥ ዱካናት ድሕሪ ምስራቖም፡ ብሓደ ተዓዛባይ ናብ ኩነታት “ሕጊ ኣልባነት” ትጥሕል ከምዘላ ትግለጽ።",
+  "english": "Bishkek was described as sinking into a state of \"anarchy\" by one observer, as gangs of people roamed the streets and plundered stores of consumer goods."
+ },
+ {
+  "id": "devtest-0900",
+  "edit_type": "negation",
+  "original": "ክኡሉ ግዜ ናይ ጎብነይትን ሸየጥትን ድምፂ ትሰምዕ። ናይቲ ድምፅን ብርሃንን ታሪኽ ከም ናይ ታሪኽ መፅሓፍ እዩ።",
+  "english": "Usually you always here the sound of tourists and vendors. The story of the sound and light is just like a story book."
+ },
+ {
+  "id": "devtest-0436",
+  "edit_type": "negation",
+  "original": "እቲ ቐንዲ ርእሰ ነገር ልዕሊ ዅሉ ውጽኢታዊ ዝዀነሉ ቦታ ነቲ ምስሊ ንትኽሎ ዀነ ንጋድም ኣብ ሲሶ ዚመቕሎ መስመራት መስቀላዊ መገዲ ምዃኑ ይገልጽ (ኣብነት ርአ) ።",
+  "english": "It states that the most effective place for the main subject is at the intersection of lines dividing the image into thirds vertically and horizontally (see example)."
+ },
+ {
+  "id": "devtest-0949",
+  "edit_type": "number",
+  "original": "ስኩቱርብ ኣውቶቡስ 403 ብስሩዕ ናብ ሲንትራ ጉዕዞ ዝገብር ኮይኑ፡ ኣብ ካቦ ዳ ሮካ ድማ ጠጠው ይብል።",
+  "english": "Scotturb Bus 403 travels regularly to Sintra, stopping at Cabo da Roca."
+ },
+ {
+  "id": "devtest-0963",
+  "edit_type": "antonym",
+  "original": "ብሰንኪ ናቱ ማይክሮክሊማዝርግሐ፣ ብዝሒ ዓይነታት ሓመድን ዝተፈላለዩ ደረጃታት ብራኸን፣ ብፍሉይ ዝተፈላለዩ ዓይነታት ኣታኽልቲ ኣለዎ።",
+  "english": "It has a notably wide variety of plant communities, due to its range of microclimates, differing soils and varying levels of altitude."
+ },
+ {
+  "id": "devtest-0801",
+  "edit_type": "negation",
+  "original": "ኣብ ውሽጢ ሓደሓደ ቦታታት ናይ ኣልኮል መስተታት ይቐርቡ። ኮይኑ ግና ምስካር ናይ ምሕሳብ ዓቕሚ የዳኽም፣ ስለዝኾነ ኹሉ ጎበዝ ጠላዕ ተፃዋታይ ጥቅሚ ብንቅሓት ምፅዋት ይፈልጥ እዩ።",
+  "english": "Some venues offer alcoholic beverages on the house. However, drunkenness impairs judgement, and all good gamblers know the importance of staying sober."
+ },
+ {
+  "id": "devtest-0149",
+  "edit_type": "antonym",
+  "original": "ሕማቕ ክሊማን ክፉእ መሬትን ነቲ ዝወደቐሉ ቦታ ናይ ምርካብ ጻዕርታት ዕንቕፋት ይኾንዎ ኣለዉ።",
+  "english": "Efforts to search for the crash site are being met by bad weather and harsh terrain."
+ },
+ {
+  "id": "devtest-0714",
+  "edit_type": "negation",
+  "original": "ጎማ ብመጠኑ ውሕስቲ ዋላ እንተኾነት፣ ዝኾነ ካብ ጎማ ወጻኢ ዝግበሩ ዑደታት ኩነታት ናይቲ ኣብ ሰሜናዊ ክፍለ ሃገር ኪቩ ዝቐጽል ዘሎ ውግእ ድሕሪ ምጽራይ ክኾኑ ይግባእ።",
+  "english": "While Goma is reasonably safe, any visits outside of Goma should be researched to understand the state of the fighting that persists in the North Kivu province."
+ },
+ {
+  "id": "devtest-0224",
+  "edit_type": "antonym",
+  "original": "ኤሮስሚዝ ነቲ ኣብ ጉዕዘኦም ዝተረፈ ሙዚቃዊ ምርኢት ሰሪዛቶ እያ።",
+  "english": "Aerosmith have cancelled their remaining concerts on their tour."
+ }
+]

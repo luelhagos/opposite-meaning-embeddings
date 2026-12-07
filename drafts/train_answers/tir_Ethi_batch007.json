@@ -1,0 +1,354 @@
+[
+ {
+  "id": "dev-0102",
+  "edit_type": "negation",
+  "changed_from": "ኣይመልአን",
+  "changed_to": "መሊኡ",
+  "flipped": "ካልእ ኣብ ትሕቲ እቶም ባስካታት ዝርከብ፣ 104,500 በርሚላት ናይ ምሓዝ ዓቕሚ ዘለዎ ካልኣይ ደረጃ መዕቆሪ ዞባ ክሳብ ዓቕሙ መሊኡ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0102",
+  "edit_type": "antonym",
+  "changed_from": "ትሕቲ",
+  "changed_to": "ልዕሊ",
+  "flipped": "ካልእ ኣብ ልዕሊ እቶም ባስካታት ዝርከብ፣ 104,500 በርሚላት ናይ ምሓዝ ዓቕሚ ዘለዎ ካልኣይ ደረጃ መዕቆሪ ዞባ ክሳብ ዓቕሙ ኣይመልአን ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0102",
+  "edit_type": "number",
+  "changed_from": "104,500",
+  "changed_to": "50,000",
+  "flipped": "ካልእ ኣብ ትሕቲ እቶም ባስካታት ዝርከብ፣ 50,000 በርሚላት ናይ ምሓዝ ዓቕሚ ዘለዎ ካልኣይ ደረጃ መዕቆሪ ዞባ ክሳብ ዓቕሙ ኣይመልአን ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0103",
+  "edit_type": "negation",
+  "changed_from": "ዝነበሩ",
+  "changed_to": "ዘይነበሩ",
+  "flipped": "እቶም ኣብቲ ቴሌቪዥን ኣብ ቅጥታ ፈነወ ዘይነበሩ ሪኢቶታት ኢራናውያን ሓለፍቲ ንመጀመርያ ጊዜ እቲ ማዕቐብምንም ለዉጢ ከምዘየምፀእ ዛአመኑሉ እዩ ነይሩ",
+  "note": ""
+ },
+ {
+  "id": "dev-0103",
+  "edit_type": "antonym",
+  "changed_from": "ንመጀመርያ",
+  "changed_to": "ንመወዳእታ",
+  "flipped": "እቶም ኣብቲ ቴሌቪዥን ኣብ ቅጥታ ፈነወ ዝነበሩ ሪኢቶታት ኢራናውያን ሓለፍቲ ንመወዳእታ ጊዜ እቲ ማዕቐብምንም ለዉጢ ከምዘየምፀእ ዛአመኑሉ እዩ ነይሩ",
+  "note": ""
+ },
+ {
+  "id": "dev-0103",
+  "edit_type": "number",
+  "changed_from": "ንመጀመርያ",
+  "changed_to": "ንካልኣይ",
+  "flipped": "እቶም ኣብቲ ቴሌቪዥን ኣብ ቅጥታ ፈነወ ዝነበሩ ሪኢቶታት ኢራናውያን ሓለፍቲ ንካልኣይ ጊዜ እቲ ማዕቐብምንም ለዉጢ ከምዘየምፀእ ዛአመኑሉ እዩ ነይሩ",
+  "note": ""
+ },
+ {
+  "id": "dev-0104",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ፋይናንሳዊ ገደብ ከምኡ ድማ መንግስቲ ኢራን 80% ናይ ወፃኢ ዓዲ እቶት ዝረኽበሉ ድፍድፍ ዘይቲ ካብ ምሻጥ ዝኽልክል ብሕብረት ኤውሮጳ ዝተኣወጀ እገዳ እውን ዘጠቓለለ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0104",
+  "edit_type": "antonym",
+  "changed_from": "ወፃኢ",
+  "changed_to": "ውሽጢ",
+  "flipped": "ፋይናንሳዊ ገደብ ከምኡ ድማ መንግስቲ ኢራን 80% ናይ ውሽጢ ዓዲ እቶት ዝረኽበሉ ድፍድፍ ዘይቲ ካብ ምሻጥ ዝኽልክል ብሕብረት ኤውሮጳ ዝተኣወጀ እገዳ እውን ዘጠቓለለ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0104",
+  "edit_type": "number",
+  "changed_from": "80%",
+  "changed_to": "30%",
+  "flipped": "ፋይናንሳዊ ገደብ ከምኡ ድማ መንግስቲ ኢራን 30% ናይ ወፃኢ ዓዲ እቶት ዝረኽበሉ ድፍድፍ ዘይቲ ካብ ምሻጥ ዝኽልክል ብሕብረት ኤውሮጳ ዝተኣወጀ እገዳ እውን ዘጠቓለለ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0105",
+  "edit_type": "negation",
+  "changed_from": "ከምዝወረደ",
+  "changed_to": "ከምዘይወረደ",
+  "flipped": "ኣብ'ቲ ናይ ቀረባ እዋን ዝወጸ ወርሓዊ ጸብጻብ፣ ኦ.ፔ.ክ ሰደድ ዘይተጻረየ ነዳዲ ኣብ ዕስራ ዓመታት ናብ ዝተሓተ ደረጅኡ፣ ማለት ናብ 2.8 ሚልዮን በርሚል ኣብ መዓልቲ ከምዘይወረደ ሓቢሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0105",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing ዝተሓተ (lowest) or ከምዝወረደ (fell) alone creates a contradiction ('fell to its highest level' or 'rose to its lowest level'), and removing negation from ዘይተጻረየ (unrefined) is a negation edit rather than an antonym."
+ },
+ {
+  "id": "dev-0105",
+  "edit_type": "number",
+  "changed_from": "ዕስራ",
+  "changed_to": "ዓሰርተ",
+  "flipped": "ኣብ'ቲ ናይ ቀረባ እዋን ዝወጸ ወርሓዊ ጸብጻብ፣ ኦ.ፔ.ክ ሰደድ ዘይተጻረየ ነዳዲ ኣብ ዓሰርተ ዓመታት ናብ ዝተሓተ ደረጅኡ፣ ማለት ናብ 2.8 ሚልዮን በርሚል ኣብ መዓልቲ ከምዝወረደ ሓቢሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0106",
+  "edit_type": "negation",
+  "changed_from": "ከምዘለዋ",
+  "changed_to": "ከምዘይብላ",
+  "flipped": "ላዕለዋይ መራሒ ናይ'ታ ሃገር፣ ኣያቶላህ ዓሊ ካመኒ፣ ቕድሚ 1979 ዝነበረ እስላማዊ መፈናቅለ ኢራን ኣትሒዙ ዝተፈጥረ ጽግዕተኝነት ነዳዲ ከም “መጻወድያ” ዝገልጾ ኮይኑ፣ እታ ሃገር ነጻነታ ክትረኽበሉ ከምዘይብላ ድማ ይነግር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0106",
+  "edit_type": "antonym",
+  "changed_from": "ቕድሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "ላዕለዋይ መራሒ ናይ'ታ ሃገር፣ ኣያቶላህ ዓሊ ካመኒ፣ ድሕሪ 1979 ዝነበረ እስላማዊ መፈናቅለ ኢራን ኣትሒዙ ዝተፈጥረ ጽግዕተኝነት ነዳዲ ከም “መጻወድያ” ዝገልጾ ኮይኑ፣ እታ ሃገር ነጻነታ ክትረኽበሉ ከምዘለዋ ድማ ይነግር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0106",
+  "edit_type": "number",
+  "changed_from": "1979",
+  "changed_to": "1989",
+  "flipped": "ላዕለዋይ መራሒ ናይ'ታ ሃገር፣ ኣያቶላህ ዓሊ ካመኒ፣ ቕድሚ 1989 ዝነበረ እስላማዊ መፈናቅለ ኢራን ኣትሒዙ ዝተፈጥረ ጽግዕተኝነት ነዳዲ ከም “መጻወድያ” ዝገልጾ ኮይኑ፣ እታ ሃገር ነጻነታ ክትረኽበሉ ከምዘለዋ ድማ ይነግር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0107",
+  "edit_type": "negation",
+  "changed_from": "ይግበር",
+  "changed_to": "ኣይግበርን",
+  "flipped": "ንጉሆ ኣብ ሰዓት 5 (ብኣቆጻጽራ ምብራቕ)፣ እታ መንኮራኹር ናብ ከባቢ ኣየር መሬት ክትኣትው እንከላ ኣብ ሰሜን ካሊፎርኒያ፣ ኦሪጎን፣ ኔቫዳን ኡታህም ንዝነብሩ ወገናት ቅልል ዝበለ ምርኢት ከምዝግበር ትፅቢት ኣይግበርን፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0107",
+  "edit_type": "antonym",
+  "changed_from": "ንጉሆ",
+  "changed_to": "ምሸት",
+  "flipped": "ምሸት ኣብ ሰዓት 5 (ብኣቆጻጽራ ምብራቕ)፣ እታ መንኮራኹር ናብ ከባቢ ኣየር መሬት ክትኣትው እንከላ ኣብ ሰሜን ካሊፎርኒያ፣ ኦሪጎን፣ ኔቫዳን ኡታህም ንዝነብሩ ወገናት ቅልል ዝበለ ምርኢት ከምዝግበር ትፅቢት ይግበር፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0107",
+  "edit_type": "number",
+  "changed_from": "5",
+  "changed_to": "8",
+  "flipped": "ንጉሆ ኣብ ሰዓት 8 (ብኣቆጻጽራ ምብራቕ)፣ እታ መንኮራኹር ናብ ከባቢ ኣየር መሬት ክትኣትው እንከላ ኣብ ሰሜን ካሊፎርኒያ፣ ኦሪጎን፣ ኔቫዳን ኡታህም ንዝነብሩ ወገናት ቅልል ዝበለ ምርኢት ከምዝግበር ትፅቢት ይግበር፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0108",
+  "edit_type": "negation",
+  "changed_from": "እያ",
+  "changed_to": "ኣይኮነትን",
+  "flipped": "እታ መንኮራኹር በቲ ሰማይ ክትሓልፍ እንከላ ተተኳሲ ኮኾብ ኣይኮነትን ትመስል፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0108",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single word has a natural antonym that remains grammatical and sensible without editing other words (e.g., changing ትመስል 'resembles' to ትፍለ 'differs' requires adding ካብ 'from', and changing ሰማይ 'sky' to መሬት 'ground' is nonsensical)."
+ },
+ {
+  "id": "dev-0109",
+  "edit_type": "negation",
+  "changed_from": "ትጉዓዝ",
+  "changed_to": "ኣይትጉዓዝን",
+  "flipped": "እታ መንኮራኹር ኣብ ሓደ ደቒቕ ውሽጢ ካብ ሳንፍራንሲስኮ ናብ ሎስ ኣንጅለስ ንምኻድ ብቕልጣፈ ብ 12.8 ኪ.ሜ ወይ ከኣ ብደቒቕ ብ 8 ማይል ዝኣክል ኣይትጉዓዝን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0109",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym works naturally: replacing ብቕልጣፈ (at speed/fast) with slowness contradicts the stated high speed and one-minute travel time, and changing ንምኻድ (to go) to ንምምጻእ (to come) only shifts perspective."
+ },
+ {
+  "id": "dev-0109",
+  "edit_type": "number",
+  "changed_from": "ደቒቕ",
+  "changed_to": "ሰዓት",
+  "flipped": "እታ መንኮራኹር ኣብ ሓደ ሰዓት ውሽጢ ካብ ሳንፍራንሲስኮ ናብ ሎስ ኣንጅለስ ንምኻድ ብቕልጣፈ ብ 12.8 ኪ.ሜ ወይ ከኣ ብደቒቕ ብ 8 ማይል ዝኣክል ትጉዓዝ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0110",
+  "edit_type": "negation",
+  "changed_from": "ክትሕዝ",
+  "changed_to": "ኣይክትሕዝን",
+  "flipped": "ስታርደስት ቅድሚ ሕጂ ኣብ ግንቦት 1969 ብኣፖሎ ኤክስ ናብ መሬት ክትምለስ እንከላ ተታሒዙ ዝነበረ ክብረ ወሰን፣ ናይ ኩሉ ጊዜ ፈጣን መንኮራኹር ብምኹዋን ሓዱሽ ክብረ ወሰን ኣይክትሕዝን እያ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0110",
+  "edit_type": "antonym",
+  "changed_from": "ፈጣን",
+  "changed_to": "ዝሕቱል",
+  "flipped": "ስታርደስት ቅድሚ ሕጂ ኣብ ግንቦት 1969 ብኣፖሎ ኤክስ ናብ መሬት ክትምለስ እንከላ ተታሒዙ ዝነበረ ክብረ ወሰን፣ ናይ ኩሉ ጊዜ ዝሕቱል መንኮራኹር ብምኹዋን ሓዱሽ ክብረ ወሰን ክትሕዝ እያ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0110",
+  "edit_type": "number",
+  "changed_from": "1969",
+  "changed_to": "1972",
+  "flipped": "ስታርደስት ቅድሚ ሕጂ ኣብ ግንቦት 1972 ብኣፖሎ ኤክስ ናብ መሬት ክትምለስ እንከላ ተታሒዙ ዝነበረ ክብረ ወሰን፣ ናይ ኩሉ ጊዜ ፈጣን መንኮራኹር ብምኹዋን ሓዱሽ ክብረ ወሰን ክትሕዝ እያ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0111",
+  "edit_type": "negation",
+  "changed_from": "ኢሉ",
+  "changed_to": "ኣይበለን",
+  "flipped": "ቶምዳክስበሪ ናይ ስታርደስት ፕሮጀክት ሓላፊ “ናብ ምዕራባዊ ገምገም ናይ ሰሜናዊ ካሊፎርንያ ብምኻድ ካብ ካሊፎርንያ ብማኣኸላይ ኦሬጎንን ብ ኔቫዳን ኢዳሆን ኡታህንዳክስበሪ ኣቢሉ እቲ ሰማይ ክብርህ እዩ” ኣይበለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0111",
+  "edit_type": "antonym",
+  "changed_from": "ክብርህ",
+  "changed_to": "ክጽልምት",
+  "flipped": "ቶምዳክስበሪ ናይ ስታርደስት ፕሮጀክት ሓላፊ “ናብ ምዕራባዊ ገምገም ናይ ሰሜናዊ ካሊፎርንያ ብምኻድ ካብ ካሊፎርንያ ብማኣኸላይ ኦሬጎንን ብ ኔቫዳን ኢዳሆን ኡታህንዳክስበሪ ኣቢሉ እቲ ሰማይ ክጽልምት እዩ” ኢሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0112",
+  "edit_type": "negation",
+  "changed_from": "ይፈልያ",
+  "changed_to": "ኣይፈልያን",
+  "flipped": "ናይ ኣቶ ሩድ ንክዮቶ ክሊማዊ ስምምዕ ናይ ምፍራም ውሳነ፣ ንኣሜሪካ ከም ሕጂ ነቲ ስምምዕ ዘየጽደቀት እንኮ ዝማዕበለት ሃገር ኮይኑ ኣይፈልያን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0112",
+  "edit_type": "antonym",
+  "changed_from": "ዝማዕበለት",
+  "changed_to": "ድሕርቲ",
+  "flipped": "ናይ ኣቶ ሩድ ንክዮቶ ክሊማዊ ስምምዕ ናይ ምፍራም ውሳነ፣ ንኣሜሪካ ከም ሕጂ ነቲ ስምምዕ ዘየጽደቀት እንኮ ድሕርቲ ሃገር ኮይኑ ይፈልያ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0113",
+  "edit_type": "negation",
+  "changed_from": "ኣይተኻተታን",
+  "changed_to": "ተኻቲተን",
+  "flipped": "ናይ ፈሓም ኢኮኖሚ ስለዝጎድእ ናይ ኣውስትራሊያ ወግዒ-መጥበቒመንግስቲ ነዚ ክዮቶ ስምምዕ ከይፀድቕ ነፂግዎ ይኹን እምበር በዓል ህንድን ቻይናን ሃገራት ኣብቲ ናይ ምምራትን ምልኣኽን ተኻቲተን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0113",
+  "edit_type": "antonym",
+  "changed_from": "ስለዝጎድእ",
+  "changed_to": "ስለዝጠቅም",
+  "flipped": "ናይ ፈሓም ኢኮኖሚ ስለዝጠቅም ናይ ኣውስትራሊያ ወግዒ-መጥበቒመንግስቲ ነዚ ክዮቶ ስምምዕ ከይፀድቕ ነፂግዎ ይኹን እምበር በዓል ህንድን ቻይናን ሃገራት ኣብቲ ናይ ምምራትን ምልኣኽን ኣይተኻተታን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0114",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ብታሪኽ እቲ ዝዓበየ ናይ ኢ-ቤይ ዕደጋ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0114",
+  "edit_type": "antonym",
+  "changed_from": "ዝዓበየ",
+  "changed_to": "ዝነኣሰ",
+  "flipped": "ብታሪኽ እቲ ዝነኣሰ ናይ ኢ-ቤይ ዕደጋ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0115",
+  "edit_type": "negation",
+  "changed_from": "ዝቆጻጸሮም",
+  "changed_to": "ዘይቆጻጸሮም",
+  "flipped": "እቲ ካምፓኒ ናይ ትርፍታቱ ፍልፍል ብዓይነቶም ብምብዛሕ ስካይፒ ኣብ ዘይቆጻጸሮም ከባብታት ከምኒ ቻይና፣ ምብራቓዊ ኣውሮፓን ብራዚልን ተፈላጥነት ንምርካብ እዩ ትስፋ ዝገብር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0115",
+  "edit_type": "antonym",
+  "changed_from": "ብምብዛሕ",
+  "changed_to": "ብምንካይ",
+  "flipped": "እቲ ካምፓኒ ናይ ትርፍታቱ ፍልፍል ብዓይነቶም ብምንካይ ስካይፒ ኣብ ዝቆጻጸሮም ከባብታት ከምኒ ቻይና፣ ምብራቓዊ ኣውሮፓን ብራዚልን ተፈላጥነት ንምርካብ እዩ ትስፋ ዝገብር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0116",
+  "edit_type": "negation",
+  "changed_from": "ይኣምኑ",
+  "changed_to": "ኣይኣምኑን",
+  "flipped": "ተመራመርቲ ኢንክላደስ ጂኦሎጂካ ንጡፍን ንናይ ሳተርን በረድ ቀለበት ድማሓደ ምንጪ እዩ ኢሎም ኣይኣምኑን፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0116",
+  "edit_type": "antonym",
+  "changed_from": "ንጡፍን",
+  "changed_to": "ዝሕቱልን",
+  "flipped": "ተመራመርቲ ኢንክላደስ ጂኦሎጂካ ዝሕቱልን ንናይ ሳተርን በረድ ቀለበት ድማሓደ ምንጪ እዩ ኢሎም ይኣምኑ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0117",
+  "edit_type": "negation",
+  "changed_from": "ይምልስ",
+  "changed_to": "ኣይምልስን",
+  "flipped": "ኢንሲላዱስ ብጣዕሚ ኣንጸባራቒ ካብ ዝበሃሉ ኣብ ስርዓት ፀሓይ ካብዘለዉ ነገራት ናይ መጀመርያ ኮይኑ 90 ሚኢታዊ ኣብኡ ዝዓረፈ ብርሃን ኣንጸባሪቑ ኣይምልስን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0117",
+  "edit_type": "antonym",
+  "changed_from": "መጀመርያ",
+  "changed_to": "መወዳእታ",
+  "flipped": "ኢንሲላዱስ ብጣዕሚ ኣንጸባራቒ ካብ ዝበሃሉ ኣብ ስርዓት ፀሓይ ካብዘለዉ ነገራት ናይ መወዳእታ ኮይኑ 90 ሚኢታዊ ኣብኡ ዝዓረፈ ብርሃን ኣንጸባሪቑ ይምልስ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0117",
+  "edit_type": "number",
+  "changed_from": "90",
+  "changed_to": "40",
+  "flipped": "ኢንሲላዱስ ብጣዕሚ ኣንጸባራቒ ካብ ዝበሃሉ ኣብ ስርዓት ፀሓይ ካብዘለዉ ነገራት ናይ መጀመርያ ኮይኑ 40 ሚኢታዊ ኣብኡ ዝዓረፈ ብርሃን ኣንጸባሪቑ ይምልስ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0118",
+  "edit_type": "negation",
+  "changed_from": "ከምዘይለቅዎ",
+  "changed_to": "ከምዝለቅዎ",
+  "flipped": "ናይ ጸወታ ኣሕታሚ ኮናሚ ሎሚ ኣብ ጃፓን ጋዜጣ ከምዘፍለጦ እቲ ጸወታ ንሽድሽተ መዓልታት ኣብ ፋሉጃ ከምዝለቅዎ ገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0118",
+  "edit_type": "antonym",
+  "changed_from": "መዓልታት",
+  "changed_to": "ለይትታት",
+  "flipped": "ናይ ጸወታ ኣሕታሚ ኮናሚ ሎሚ ኣብ ጃፓን ጋዜጣ ከምዘፍለጦ እቲ ጸወታ ንሽድሽተ ለይትታት ኣብ ፋሉጃ ከምዘይለቅዎ ገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0118",
+  "edit_type": "number",
+  "changed_from": "ንሽድሽተ",
+  "changed_to": "ንሰለስተ",
+  "flipped": "ናይ ጸወታ ኣሕታሚ ኮናሚ ሎሚ ኣብ ጃፓን ጋዜጣ ከምዘፍለጦ እቲ ጸወታ ንሰለስተ መዓልታት ኣብ ፋሉጃ ከምዘይለቅዎ ገሊጹ።",
+  "note": ""
+ }
+]

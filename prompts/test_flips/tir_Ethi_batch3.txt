@@ -1,0 +1,331 @@
+You are helping to build a test set of minimal sentence pairs in Tigrinya.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Tigrinya. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Tigrinya sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ እዩ።",
+  "edit_type": "negation",
+  "flipped": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ ኣይኮነን።"
+ },
+ {
+  "original": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ይጠቅም፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።",
+  "edit_type": "negation",
+  "flipped": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ኣይጠቅምን፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።"
+ },
+ {
+  "original": "ኣብቲ ምዉቕ ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።",
+  "edit_type": "antonym",
+  "flipped": "ኣብቲ ዝሑል ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።"
+ },
+ {
+  "original": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ላዕለዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።",
+  "edit_type": "antonym",
+  "flipped": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ታሕተዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።"
+ },
+ {
+  "original": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሚሊ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።",
+  "edit_type": "number",
+  "flipped": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሴንቲ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።"
+ },
+ {
+  "original": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 2.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።",
+  "edit_type": "number",
+  "flipped": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 1.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።"
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0617",
+  "edit_type": "antonym",
+  "original": "እዚኦም ርክባት ኣብ ውጥን፣ ስራሕ፣ ከምኡ'ውን ከይዲ ናይ መንገዲ ባቡር ኣባይቲ ይሕግዙ።",
+  "english": "These relationships help in planning, design, and operations of roadway facilities."
+ },
+ {
+  "id": "devtest-0901",
+  "edit_type": "negation",
+  "original": "ስፊኒክስ ናይ ሕሉፍን ነዊሕን ታሪክ ገለፂ እዩ።",
+  "english": "The Sphinx is set as the backdrop and the narrator of a long story."
+ },
+ {
+  "id": "devtest-0601",
+  "edit_type": "number",
+  "original": "ነቲ ዲኤንኤ መሸፈኒ ባክተሪያ ብሬዲዮ አክቲቭ ፎስፎሮስ ወይ ድማ ነቲ ፕሮቲን እቲ ባክቴርያ ብሬዲዮ አክቲቭ ሳልፈር ምልክት እናገበሩ ክልተ ፈተነታት ኣካይዶም እዮም።",
+  "english": "They did two experiments marking either the DNA in the phage with a radioactive phosphorus or the protein of the phage with radioactive sulfur."
+ },
+ {
+  "id": "devtest-0294",
+  "edit_type": "negation",
+  "original": "ኣብቲ ፈተነ ቅትለት ባልዕ ዝነበሩ ቐተልቲ እቲ ፈተነ ብዝግባእ ክትትል ዝተገበረሉን ስለዝተመርመረን በቲ ሬንጀርስ ቁፅፅር ይግበረሎም እዩ ኔሩ።",
+  "english": "Shooters in the supplementary pest control trial were to be closely supervised by rangers, as the trial was monitored and its effectiveness evaluated."
+ },
+ {
+  "id": "devtest-0455",
+  "edit_type": "negation",
+  "original": "እቲ ሰውራ እተገብረ ዕዮ ንዅሎም እቶም ህርፋን ስልጣንን ዕዉትን ዝዀኑ ደቂ ተባዕትዮ ኣመልከትቲ ክፉት ኰነ ።",
+  "english": "Also after the Revolution occupations were open to all male applicants allowing the most ambitious and successful to succeed."
+ },
+ {
+  "id": "devtest-0992",
+  "edit_type": "negation",
+  "original": "ዉሑዳት ኣውቶብሳት ናብ ሰሜን ሄብሮን ዝኸዳ ኣለዋ ፣ እቲ ናይ ሃይማኖት ኣቦታት ባህላዊ መቓብር እኒ ኣብራሃም ፣ ኢሳቅ ፣ ያእቆብ ምስ ሰበይታቶም።",
+  "english": "There are also a few buses going north to Hebron, the traditional burial place of the Biblical patriarchs Abraham, Isaac, Jacob, and their wives."
+ },
+ {
+  "id": "devtest-0610",
+  "edit_type": "antonym",
+  "original": "ኩሉ ሰብ ብሕብረተሰብ ውሽጢ ይሳተፍ ከምኡውን ናይ መጎዓዝያ ኣገባባ ይጥቀም። ኩሉ ሰብ ማለት ይከኣል ስለ ምጉዓዝ ኣገባባ ጥርዓን ይቕርብ።",
+  "english": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems."
+ },
+ {
+  "id": "devtest-0817",
+  "edit_type": "number",
+  "original": "ዝጠልቀዩ ኽዳውንቲ ምስትራር ንክነቕፁ ክረድእ ይኽእል። ብዙሓት ሆቴላት፣ ኣብ ክፍልኹም እኳ እንተዘይረኸብኩም ዝካረ መስታረሪ ካውያን መስታረሪ ጠረጴዛ ኣለዎም።",
+  "english": "Ironing damp clothes can help them dry. Many hotels have an iron and ironing board available for loan, even if one is not present in the room."
+ },
+ {
+  "id": "devtest-1010",
+  "edit_type": "antonym",
+  "original": "ኣብ ክንዲ ናይ ውልወሰባት ዓወት ናይ ጉድለ ጻዕሪ ምድናቕ ንስኒት ናይ ስራሕ ቦታ ኣዝዩ ኣገዳሲ እዩ።",
+  "english": "Workplace harmony is crucial, emphasizing group effort rather than praising individual accomplishments."
+ },
+ {
+  "id": "devtest-0324",
+  "edit_type": "number",
+  "original": "ካብቲ ድምጺ መውሃቢ ጣብያ፣ 34 ካብ ሚኢቲ ዝኸውን እዚ ኣመለኻኽታ ነዚ ዝድግፉ ክኾኑ ከለዉ፣ ንግስቲ ኤልሳቤጥ ናይ ኣወስትራልያ ናይ መጨረሻ ንጉስ ንኽትከውን ይደልዩ።",
+  "english": "34 per cent of those in the poll share this view, wanting Queen Elizabeth II to be Australia's last monarch."
+ },
+ {
+  "id": "devtest-0589",
+  "edit_type": "antonym",
+  "original": "እዞም ጽምድታት እዚኦም ህጻን ናይ መዕበዪ ትልሚ ንምዝግጃው ክመርጹ ይኽእሉ።",
+  "english": "These couples may choose to make an adoption plan for their baby."
+ },
+ {
+  "id": "devtest-0247",
+  "edit_type": "number",
+  "original": "ድሕሪ ሓሙሽተ ደቒቓ ምርኢት እቲ ንፋስ ምንፋስ ጀሚሩ፣ድሕሪ ሓደ ደቒቓ እቲ ንፋስ ብ70ኪ.ሜ ምንፋስ ጀሚሩ… ብድሕሪኡ ዝናብ መጺዩ ፣ ግን ብጣዕሚ ከቢድን ዓብዪን ስለዝኾነ ከም መርፍእ ቆርበትካ ይነክኦ ፣ ካብኡ በረድ ካብ ሰማይ ወሪዱ፣ሰባት ባዕሎም ንባዕሎም እናተደናገጹን እናእወዩን እናጎየዩን እዮም።",
+  "english": "Five minutes into the display a wind starts rolling in, about a minute later, the wind is reaching 70km/h... then the rain comes, but so hard and so large that it slaps your skin like a needle, then hail fell from the sky, people panicking and screaming and running over each other."
+ },
+ {
+  "id": "devtest-0297",
+  "edit_type": "number",
+  "original": "ማርተልይ ትማሊ ናይ ትሽዓተ ኣባላት ዘለዎ ሓድሽ ግዜያዊ ምርጫዊ ምኽሪ ቤት (CEP) ቃለ ማሓላ ኣካይዳ።",
+  "english": "Martelly swore in a new Provisional Electoral Council (CEP) of nine members yesterday."
+ },
+ {
+  "id": "devtest-0188",
+  "edit_type": "negation",
+  "original": "ኣግኖስቲክ ዝኾነ ቼምበርስ፣ እቲ ክሲ 'ዘይረብሕን' 'ዝኾነ ሰብ ዝኾነ ይኹን ክኸስስ ይኽእል' ክብል ይከራኸር።",
+  "english": "Chambers, an agnostic, argues that his lawsuit is \"frivolous\" and \"anybody can sue anybody.\""
+ },
+ {
+  "id": "devtest-0193",
+  "edit_type": "number",
+  "original": "ፔሪ “ነቲ ውጽኢት ናይ'ቲ ዕጽው ፖለቲካዊ ዛዕባ ንምግምጋም፣ ከምኡ'ውን ኣብ'ዚ ውድድር ድማ ንቅድሚት ዘሰጉመኒ መንገዲ እንተሎ ንምፍላጥ ናብ ቴክሰስ ክምለስ እየ” ድሕሪ ምባሉ፣ ጸኒሑ ግን ካብ'ቲ ውድድር ከምዘይወጽእን ኣብ'ቲ ናይ ጥሪ ናይ ደቡብ ካሮላይን ፋልማይ ውድድር ከምዝወዳደርን ሓቢሩ።",
+  "english": "Perry stated that he would \"return to Texas to assess the results of tonight's caucus, determine whether there is a path forward for myself in this race\", but later said that he would remain in the race and compete in the January 21 South Carolina primary."
+ },
+ {
+  "id": "devtest-0841",
+  "edit_type": "negation",
+  "original": "ፉል፣ ጉዕ፣ ሽኮርን(ብፍላይ ድማ ናይ ጃቫን ሽኮር ኮኮናት) ካልኦት ምቁር ነገራትን ዘለዎ ቕልል ዝበለ ምድላው ምግቢ ጃቫናውያን ኣብ'ዚ ሐዚ ሰዓት ኣብ'ተን ደሴታት ብብዝሒ ይርከብ።",
+  "english": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices."
+ },
+ {
+  "id": "devtest-0191",
+  "edit_type": "negation",
+  "original": "ወኪል ናይ'ቲ ጉባኤ ዝነበረ ኒውት ጊንግሪች፣ ናይ ቴክሳስ ኣመሓዳሪ ሪክ ፔሪ፣ ከምኡ'ውን ኣባል ጉባኤ ምሼል ባህማን ብተኸታታሊ ኣብ ራብዓይ፣ ሓምሻይን ሻድሻይን ደረጃ ተዓዊቶም።",
+  "english": "Former House Speaker Newt Gingrich, Texas governor Rick Perry, and Congresswoman Michele Bachmann finished in fourth, fifth, and sixth place, respectively."
+ },
+ {
+  "id": "devtest-0033",
+  "edit_type": "number",
+  "original": "ትማሊ ንጉሆ አብ ቱርኪ ጋዚያንቴፕ አብ ዝርከብ ዋና ቤት ፅሕፈት ፖሊስ መኪና ዝፈንደአ ፈንጂ ክልተ ፖላዊስ ቐተሉ ልዕሊ ዒስራ ዝኾኑ ድማ ከቢድ መጉዳእቲ ኣብፂሑሎም እዩ።",
+  "english": "A car bomb detonated at police headquarters in Gaziantep, Turkey yesterday morning killed two police officers and injured more than twenty other people."
+ },
+ {
+  "id": "devtest-0627",
+  "edit_type": "number",
+  "original": "ካብ ናይ ዓለምና ሩባታት ናብ ውቅያኖሳት ዝኣቱ እቲ 20% ዝኸውን ማይ ካብ አማዞን እዩ ዝመፅእ።",
+  "english": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon."
+ },
+ {
+  "id": "devtest-0672",
+  "edit_type": "number",
+  "original": "ኣንጅል (2006) ፣ ተከታታሊ ኣካይዳ ውድባት ናብ ዝለዓለ ሞያዊ ኣፈጻጽማ ክበጽሑ ንምሕጋዝ ዝጠቀመ ኣገባብ ምካኑ ኣብሪሁ።",
+  "english": "Angel (2006), explains the Continuum approach as a method being used to help organizations reach a higher level of performance."
+ },
+ {
+  "id": "devtest-0950",
+  "edit_type": "negation",
+  "original": "ከምኡ'ውን ብሰሜን ዘሎ ማርያም ተራእያትሉ ትፈልጥ፣ ዓለምለኻዊ ውሩይነት ዘለዎ ክቡር ሳንክቹዌሪ ኦፍ ኣወር ሌዲ ኦፍ ፋጢማ(ቅዱስ ቦታ) ብጻሕ።",
+  "english": "Also to the north visit the great Sanctuary of Our Lady of Fatima (Shrine), a place of worldwide famous Marian apparitions."
+ },
+ {
+  "id": "devtest-0487",
+  "edit_type": "negation",
+  "original": "ኣብ ከባቢ ምስ ኣንጻር ጾታ ምትሕውውዋስ ጂኦግራፍያዊ ኣቀማምጣ ውልቀ-ሰባት ይቐርጽ ነበረ ድሕሪ ግዜ ኸኣ ምስዚ ጂኦግራፍያዊ ኣቀማምጣ እዚ እተተሓሓዘ ልምድታትን ባህልን ተላዕለ እዚ ድማ ምስ ቦታ ሕብረተሰብ ብምስምማዕ ካብቲ ብሃውሪ እተኣታተወ ሕግታት ዝሓሸ ነበረ።",
+  "english": "In the context of Romanticism, the geography molded individuals, and over time customs and culture related to that geography arose, and these, being in harmony with the place of the society, were better than arbitrarily imposed laws."
+ },
+ {
+  "id": "devtest-0070",
+  "edit_type": "negation",
+  "original": "ኣብ'ቲ ፍርቂ-ግዜ ምርጫ ናይ ሓደ ሰሙን ስዕረት ድሕሪ ምርካቡ፣ ቡሽ ነቶም ተዓዘብቲ ብዛዕባ ዝርግሐ ናይ ንግጺ ናብ ኤሽያ ነጊርዎም።",
+  "english": "After a week of losses in the midterm election, Bush told an audience about the expansion of trade in Asia."
+ },
+ {
+  "id": "devtest-0091",
+  "edit_type": "antonym",
+  "original": "እቶም ተመራመርቲ ሓደ ጸሊም ኣካል ልክዕ ከም ሓደ ስሩዕ ኣካል ኣብ ልዕሊ ካልእ ጸሊም ኣካል ፅልዋ ከም ዘለዎ ሓቢሮም፡፡",
+  "english": "The scientists were able to conclude that the dark matter affect other dark matter in the same way regular matter does."
+ },
+ {
+  "id": "devtest-0695",
+  "edit_type": "antonym",
+  "original": "ሰፋሕቲ ከባብታት ሰሜን ሒደት ህዝቢ እዩ ዘለዎም ገሊኣቶም ድማ ክንበረሎም ዘይከኣል በረኻታት እዮም።",
+  "english": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness."
+ },
+ {
+  "id": "devtest-0775",
+  "edit_type": "negation",
+  "original": "ዳርጋ ኹሎም ገማገም ባሕሪ ሑፃ ዘለዎምን ድሕንነቱ ዝተሓለወ መሐመሲ ዘለዎን ኮይኑ፣ መብዛሕትኦም ናይ ፖሁትካዋ ኦም ጽላል ዘለዎም እዮም።",
+  "english": "They are almost all sandy beaches with safe swimming, and most have shade provided by pohutukawa trees."
+ },
+ {
+  "id": "devtest-0133",
+  "edit_type": "negation",
+  "original": "ተላዘብቲ ነቲ ኩነታት ንምዕራይ ፈተኑ፣ እንተኾነ ግን ናይቶም እሱራት ጠለባት ንጹር ኣይነበሩን።",
+  "english": "Negotiators tried to rectify the situation, but the prisoners' demands are not clear."
+ },
+ {
+  "id": "devtest-0153",
+  "edit_type": "number",
+  "original": "ናይ'ቲ ጸወታ ብሉጻት ጋንታ ደቡብ ኣፍሪቃ ጽቡቕ ኣጀማምራ ነይርዎም፣ ማለት ነቶም ኣብ 5ይ ታርታ ዝርከቡ ዛምብያ ብ 26-00 ምስሰዓርዎም ማለት እዩ።",
+  "english": "Tournament top seeds South Africa started on the right note when they had a comfortable 26 - 00 win against 5th seeded Zambia."
+ },
+ {
+  "id": "devtest-0039",
+  "edit_type": "negation",
+  "original": "አብዚ ጉዕዞ እዚ ኢውሳኪ ኣብ ቡዝሓት አጋጣሚታት ናብ ፀገም አትዩ።",
+  "english": "During his trip, Iwasaki ran into trouble on many occasions."
+ },
+ {
+  "id": "devtest-0862",
+  "edit_type": "negation",
+  "original": "ትርጉም ከም ሰሜን አሜሪካ ዘለዉ ቦታታት ምስ ኣውሮፓ ዝተፈለየ ናይ ዕድመ ዶብ ዘለወን ክኸውን ዝክእሎ ናይ ጂኦግራፊያዊ ፍልልያት ክህሉ ስለ ዝክእል።",
+  "english": "The definition has geographic variations, where the age limit might be shorter in places such as North America than in Europe."
+ },
+ {
+  "id": "devtest-0912",
+  "edit_type": "negation",
+  "original": "ናይ ዓድካ ቴሌፎን ኣገልግሎት ኣቅራቢ፣ ብዛእባ ምስቲ ኣገልግሎት ምርካብ ዝያዳ ሓበሬታ ክህበካ ክኽእል ኣለዎ።",
+  "english": "Your local telephone service provider should be able to give more information about connecting to this service."
+ },
+ {
+  "id": "devtest-0716",
+  "edit_type": "number",
+  "original": "ናብ ጎማ ንምኻድ ቦዳ በዳ ሞተርሳክል ታክሲ ምጥቓም ይካኣል እዩ። እቲ ልሙድ ዋጋ ንሓፂር ጉዕዞ ድማ 500 ኮንኮለስ ፍራንክ እዩ።",
+  "english": "You can use boda-boda (motorcycle taxi) to get around Goma. The normal (local) price is ~500 Congolese Francs for the short ride."
+ },
+ {
+  "id": "devtest-0998",
+  "edit_type": "negation",
+  "original": "አብ አብ ዓውደ አመት ዝተለመዱ ብዙሓት ባህሊታት ብኣብ ክርስትያን ሃገራት ዝነብሩ ኣመንቲ ዘይኮኑን አብ ዓለም ብዘለው ክርስትያን ዘይኮኑ ሰባትን እውን ተቐባልነት ረኺቡ እዩ።",
+  "english": "Many of the traditions surrounding the holiday have been adopted also by non-believers in Christian countries and non-Christians around the world."
+ },
+ {
+  "id": "devtest-0898",
+  "edit_type": "number",
+  "original": "ናይ ሃረም ድምጺ ከምኡውን ክሮማዊ ሕብራዊ ምርኢት ንቖልዑ ከባቢ ብጣዕሚ ዘሕጉስ ምስ ኮኑ ነገራት ሓደ እዩ።",
+  "english": "The pyramid sound and light show is one of the most interesting things in the area for kids."
+ },
+ {
+  "id": "devtest-0699",
+  "edit_type": "negation",
+  "original": "መብዛሕቲአን ካብ'ዘን ነኣሽቱ ደሴታት ንበይነን ዝቖማ ሃገራት ወይ ድማ ምስ ኣብ ትሕቲ ግዝኣት ፈረንሳ እየን፣ ከም ስልጡናት መዘናግዒ ገማግም ባሕሪ እየን ዝፍለጣ።",
+  "english": "Most of the smaller islands are independent nations, or associated with France, and known as luxury beach resorts."
+ },
+ {
+  "id": "devtest-0400",
+  "edit_type": "negation",
+  "original": "ነፍሲ ወከፍ ሃገር 'ስካንዲናቭያ' እኳ እንተ ነበረት ኣብ መንጎ ህዝቢ ነገስታት ልምድታት ከምኡውን ታሪኽ ዴንማርክ ሽወደን ኖርወይ ኣይስላንድ ብዙሕ ፍልልያት ነይሩ ኢዩ።",
+  "english": "Though each country was 'Scandinavian', there were many differences between the people, kings, customs and history of Denmark, Sweden, Norway and Iceland."
+ },
+ {
+  "id": "devtest-0857",
+  "edit_type": "negation",
+  "original": "ኣውሮፓ ብኣንጻራዊ ኩነታት ዝነኣሰ እንተኾነ'ውን ብዙሓት ዝተነፃፀላ ሃገራት ዘለዉ ኣህጉር እዩ። ዝተለምደ ኩነታት ውሽጢ ብብዙሕ ሃገራት ውሽጢ ምጉዓዝ ማለት ናይ ቪዛ ምልክታታት ከምኡውን ናይ ፓስፖርት ቁጽጽር ብዙሕ ጊዜ ምሕላፍ ማለት እዩ።",
+  "english": "Europe is a continent that is relatively small but with many independent countries. Under normal circumstances, travelling through multiple countries would mean having to go through visa applications and passport control multiple times."
+ },
+ {
+  "id": "devtest-0978",
+  "edit_type": "antonym",
+  "original": "ቋንቋ ፔርሲያን በመጠኑ ቐሊልን መብዛሕትኦም ስሩዓት ሰዋስው ዘለዉዎ እዩ።",
+  "english": "Persian has a relatively easy and mostly regular grammar."
+ },
+ {
+  "id": "devtest-0537",
+  "edit_type": "number",
+  "original": "እቲ መጠን ውሽጣዊ ሰላም ናይ ሓደ ሰብ ምስቲ መጠን ውሽጣዊ ውጥረት ኣብ ኣካልን መንፈስን ዘሎ ብተጻራሪ ይዛመድ።",
+  "english": "The amount of inner peace a person possesses correlates oppositely to the amount of tension in one’s body and spirit."
+ },
+ {
+  "id": "devtest-0282",
+  "edit_type": "antonym",
+  "original": "ይኹን እምበር እቲ መራሕ ማኪና ኣብ ርእሱ ኸቢድ ጉድኣት ወረዶ ።",
+  "english": "However, the driver sustained serious injuries to the head."
+ },
+ {
+  "id": "devtest-0534",
+  "edit_type": "antonym",
+  "original": "እዚ ምሉእ ብምሉእ ካብ ድቃስካ ከይነቐሕኻ ናብ ሕሊናኻ ንምምላስ ብኣንጻራዊ ጸጥ ዝበለ ናይ ደወል ሰዓት ብምጥቃም ብቐሊሉ ክግበር ይኽእል እዩ።",
+  "english": "This can be easily done by using a relatively quiet alarm clock to bring you to consciousness without fully waking you."
+ },
+ {
+  "id": "devtest-0831",
+  "edit_type": "negation",
+  "original": "ዘደንቕ ኹነታት፣ ናይ ሞባይል ስልኪ ግልጋሎት ካብ ኻልኦት ብዙሓት መገድታት ንላዕሊ ኣብዚ ኣዝዩ ጥንኩር እዩ፣ ንኣብነት ናይ ፔኒሲልቬኒያ ዱር",
+  "english": "Curiously, though, mobile phone service is much stronger here than along many other stretches of the route, e.g. the Pennsylvania Wilds."
+ },
+ {
+  "id": "devtest-0241",
+  "edit_type": "antonym",
+  "original": "ማይክል ሹማቸር ኣብቲ ቕድድም ኣብ እተገብረ ሓያላት ውግኣት ጉድኣት ስለ ዘጋጠሞ ድሕሪ ኣሎንሶ ነዊሕ ከይጸንሐ ጉይኡ ዛዘመ ።",
+  "english": "Michael Schumacher ended his race not long after Alonso, because of the suspension damage in the numerous battles during the race."
+ }
+]

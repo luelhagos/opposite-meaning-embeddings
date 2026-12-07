@@ -1,4 +1,4 @@
-"""Check the hand-written flips before they are used.
+"""Validate the flipped test sentences.
 
 Usage:
     python scripts/check_flips.py
@@ -13,7 +13,8 @@ Reads data/test/flips_<lang>.csv and checks every filled-in row:
   5. Rows where more than one word differs are listed for a human to check.
 
 With --html-dir it also writes review_<lang>.html, a page that highlights each
-change so a native speaker can read through the flips quickly.
+change so a native speaker can read through the flips quickly. Add --drafts-only
+to show only the rows marked "draft" in the notes column.
 """
 
 import argparse
@@ -71,7 +72,7 @@ def write_html(lang, flips, problems, path):
         _, _, o_html, f_html = word_diff(f["original"], f["flipped"])
         note = f"<p class='small'>Note: {html.escape(f['notes'])}</p>" if f["notes"] else ""
         cards.append(f"""<section class="card">
-  <div class="top"><span>{html.escape(f['id'])}</span><span class="type">{html.escape(f['edit_type'])}</span></div>
+  <div class="top"><span>{html.escape(f['id'])} · line {f['line']}</span><span class="type">{html.escape(f['edit_type'])}</span></div>
   <p class="small">{html.escape(f['english'])}</p>
   <p class="label">Original</p><p class="text" dir="{direction}">{o_html}</p>
   <p class="label">Flipped</p><p class="text" dir="{direction}">{f_html}</p>
@@ -111,10 +112,14 @@ def main():
     parser.add_argument("--lang", nargs="+", default=LANGS, choices=LANGS)
     parser.add_argument("--flips-dir", type=Path, default=TEST_DIR)
     parser.add_argument("--html-dir", type=Path, help="write review_<lang>.html into this folder")
+    parser.add_argument(
+        "--drafts-only", action="store_true", help="show only rows marked draft on the review page"
+    )
     args = parser.parse_args()
 
     flores = {row["id"]: row for row in load_flores("devtest")}
     failed = False
+    edit_types = {}
     for lang in args.lang:
         path = args.flips_dir / f"flips_{lang}.csv"
         if not path.exists():
@@ -134,9 +139,19 @@ def main():
                 print("    -", r)
         if args.html_dir:
             out = args.html_dir / f"review_{lang}.html"
-            write_html(lang, flips, problems, out)
+            shown = [f for f in flips if f["notes"].startswith("draft")] if args.drafts_only else flips
+            write_html(lang, shown, problems, out)
             print("  Review page:", out)
         failed = failed or bool(problems)
+        edit_types[lang] = {f["id"]: f["edit_type"] for f in flips}
+    if len(edit_types) == 2:
+        first, second = edit_types.values()
+        shared = sorted(set(first) & set(second))
+        different = sum(first[i] != second[i] for i in shared)
+        print(
+            f"Both languages: {len(set(first) | set(second))} sentences have a flip in at least one language, "
+            f"{len(shared)} in both; {different} of these have a different edit type in the two languages."
+        )
     sys.exit(1 if failed else 0)
 
 

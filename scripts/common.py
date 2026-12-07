@@ -2,6 +2,7 @@
 
 import csv
 import json
+import platform
 import random
 import sys
 from datetime import datetime, timezone
@@ -17,6 +18,11 @@ RESULTS_DIR = ROOT / "results"
 ENGLISH = "eng_Latn"
 LANGS = ["tir_Ethi", "arb_Arab"]
 EDIT_TYPES = ["negation", "antonym", "number"]
+
+# The first 30 rows of each test file were written by a native speaker. All later
+# flips were drafted with a language model and checked by a native speaker.
+HAND_WRITTEN_ROWS = 30
+SOURCES = ["hand-written", "model draft"]
 
 # multilingual-e5 expects a "query: " prefix on every input.
 MODELS = {
@@ -87,6 +93,7 @@ def read_flips(path, lang, flores):
                 "flipped_raw": row.get("flipped") or "",
                 "edit_type": edit_type,
                 "notes": (row.get("notes") or "").strip(),
+                "source": SOURCES[0] if line <= HAND_WRITTEN_ROWS + 1 else SOURCES[1],
             }
         )
     return flips, problems
@@ -131,6 +138,7 @@ def run_info(script, seed, device, settings):
         "device": device,
         "settings": settings,
         "versions": {
+            "python": platform.python_version(),
             "sentence_transformers": sentence_transformers.__version__,
             "transformers": transformers.__version__,
             "torch": torch.__version__,

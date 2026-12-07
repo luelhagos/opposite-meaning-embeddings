@@ -1,0 +1,362 @@
+[
+ {
+  "id": "dev-0187",
+  "edit_type": "negation",
+  "changed_from": "በለት",
+  "changed_to": "ኣይበለትን",
+  "flipped": "ሰዓት 1፡15 ቅ.ሰ ናይ ዓይኒ መሰኻኽር ከም ዝገለጽዎ ቀዳም እታ ኣውቶቡስ በቲ ቆጻል መብራህቲ ትሓልፍ ስለ ዝነበረት እታ ማኪና ኣብ ቅድሚኣ ግልጽ ኣይበለትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0187",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚኣ",
+  "changed_to": "ድሕሪኣ",
+  "flipped": "ሰዓት 1፡15 ቅ.ሰ ናይ ዓይኒ መሰኻኽር ከም ዝገለጽዎ ቀዳም እታ ኣውቶቡስ በቲ ቆጻል መብራህቲ ትሓልፍ ስለ ዝነበረት እታ ማኪና ኣብ ድሕሪኣ ግልጽ በለት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0187",
+  "edit_type": "number",
+  "changed_from": "1፡15",
+  "changed_to": "3፡15",
+  "flipped": "ሰዓት 3፡15 ቅ.ሰ ናይ ዓይኒ መሰኻኽር ከም ዝገለጽዎ ቀዳም እታ ኣውቶቡስ በቲ ቆጻል መብራህቲ ትሓልፍ ስለ ዝነበረት እታ ማኪና ኣብ ቅድሚኣ ግልጽ በለት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0188",
+  "edit_type": "negation",
+  "changed_from": "ትርከብ",
+  "changed_to": "ኣይትርከብን",
+  "flipped": "ክሳብ ነሓሰ 9 ምሸት ኣዒንቲ ሞራኮት ካብ ኣውራጃ ፉጂን ቻይና ኣስታት 70 ኪሎ ሜተር ርሒቓ ኣይትርከብን ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0188",
+  "edit_type": "antonym",
+  "changed_from": "ምሸት",
+  "changed_to": "ንግሆ",
+  "flipped": "ክሳብ ነሓሰ 9 ንግሆ ኣዒንቲ ሞራኮት ካብ ኣውራጃ ፉጂን ቻይና ኣስታት 70 ኪሎ ሜተር ርሒቓ ትርከብ ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0188",
+  "edit_type": "number",
+  "changed_from": "70",
+  "changed_to": "150",
+  "flipped": "ክሳብ ነሓሰ 9 ምሸት ኣዒንቲ ሞራኮት ካብ ኣውራጃ ፉጂን ቻይና ኣስታት 150 ኪሎ ሜተር ርሒቓ ትርከብ ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0189",
+  "edit_type": "negation",
+  "changed_from": "ይግመት",
+  "changed_to": "ኣይግመትን",
+  "flipped": "ህቦብላ እቲ ንፋስ ናብ ቻይና ኣብ ሰዓት ዓሰርተ ሓደ ኪ.ሜ ከምዝሕምብብ ዘሎ ኣይግመትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0189",
+  "edit_type": "antonym",
+  "changed_from": "ናብ",
+  "changed_to": "ካብ",
+  "flipped": "ህቦብላ እቲ ንፋስ ካብ ቻይና ኣብ ሰዓት ዓሰርተ ሓደ ኪ.ሜ ከምዝሕምብብ ዘሎ ይግመት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0189",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ህቦብላ እቲ ንፋስ ናብ ቻይና ኣብ ሰዓት ዓሰርተ ሓሙሽተ ኪ.ሜ ከምዝሕምብብ ዘሎ ይግመት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0190",
+  "edit_type": "negation",
+  "changed_from": "ይዋሃቦም",
+  "changed_to": "ኣይዋሃቦምን",
+  "flipped": "ተጓዓዝቲ ኣብ 90 ዲግሪ ፋራናሃይት ክጽበዩ ኸለዉ ማይ ኣይዋሃቦምን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0190",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Tigrinya sentence omits the word 'heat' and has no word with a natural single-word antonym that preserves grammatical agreement."
+ },
+ {
+  "id": "dev-0190",
+  "edit_type": "number",
+  "changed_from": "90",
+  "changed_to": "110",
+  "flipped": "ተጓዓዝቲ ኣብ 110 ዲግሪ ፋራናሃይት ክጽበዩ ኸለዉ ማይ ይዋሃቦም እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0191",
+  "edit_type": "negation",
+  "changed_from": "ዝነበሮ",
+  "changed_to": "ዘይነበሮ",
+  "flipped": "ናይ ሓዊ ሓለቓ ስኮት ካውንስ ከምዝበሎ “ኣብ ሳንታ ክላራ ብ 90ታት ዝልካዕ ሙቐት ዘይነበሮ መዓልቲ እዩ ኔሩ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0191",
+  "edit_type": "antonym",
+  "changed_from": "መዓልቲ",
+  "changed_to": "ለይቲ",
+  "flipped": "ናይ ሓዊ ሓለቓ ስኮት ካውንስ ከምዝበሎ “ኣብ ሳንታ ክላራ ብ 90ታት ዝልካዕ ሙቐት ዝነበሮ ለይቲ እዩ ኔሩ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0191",
+  "edit_type": "number",
+  "changed_from": "90ታት",
+  "changed_to": "70ታት",
+  "flipped": "ናይ ሓዊ ሓለቓ ስኮት ካውንስ ከምዝበሎ “ኣብ ሳንታ ክላራ ብ 70ታት ዝልካዕ ሙቐት ዝነበሮ መዓልቲ እዩ ኔሩ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0192",
+  "edit_type": "negation",
+  "changed_from": "ኣይኾነን",
+  "changed_to": "እዩ",
+  "flipped": "“ኣብ ሮለረ ኮስተር ንዝኾነ ይኹን ንውሓት ግዘ ተኣጺኻ ምጽናሕ ምችው እዩ፤ ብንኡሱ ንምዝራብ፣ ሓደ ሰብ ንምውራድ እንተወሓደ ሓደ ስዓት ይወስድ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0192",
+  "edit_type": "antonym",
+  "changed_from": "እንተወሓደ",
+  "changed_to": "እንተበዝሐ",
+  "flipped": "“ኣብ ሮለረ ኮስተር ንዝኾነ ይኹን ንውሓት ግዘ ተኣጺኻ ምጽናሕ ምችው ኣይኾነን፤ ብንኡሱ ንምዝራብ፣ ሓደ ሰብ ንምውራድ እንተበዝሐ ሓደ ስዓት ይወስድ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0192",
+  "edit_type": "number",
+  "changed_from": "ስዓት",
+  "changed_to": "ደቒቕ",
+  "flipped": "“ኣብ ሮለረ ኮስተር ንዝኾነ ይኹን ንውሓት ግዘ ተኣጺኻ ምጽናሕ ምችው ኣይኾነን፤ ብንኡሱ ንምዝራብ፣ ሓደ ሰብ ንምውራድ እንተወሓደ ሓደ ደቒቕ ይወስድ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0193",
+  "edit_type": "negation",
+  "changed_from": "ነበረ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "ኣብ 2006 ነቲ ፎርሙላ 1 ውድድር ን7 ግዜ ድሕሪ ምዕዋቱ ጥሮታ ዝወጸ ሹማከር ነቲ ዝተጎድአ ፈሊፔ ማሳ ክትክኦ ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0193",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪ",
+  "changed_to": "ቅድሚ",
+  "flipped": "ኣብ 2006 ነቲ ፎርሙላ 1 ውድድር ን7 ግዜ ቅድሚ ምዕዋቱ ጥሮታ ዝወጸ ሹማከር ነቲ ዝተጎድአ ፈሊፔ ማሳ ክትክኦ ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0193",
+  "edit_type": "number",
+  "changed_from": "ን7",
+  "changed_to": "ን3",
+  "flipped": "ኣብ 2006 ነቲ ፎርሙላ 1 ውድድር ን3 ግዜ ድሕሪ ምዕዋቱ ጥሮታ ዝወጸ ሹማከር ነቲ ዝተጎድአ ፈሊፔ ማሳ ክትክኦ ነበረ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0194",
+  "edit_type": "negation",
+  "changed_from": "ኣጋጢምዎ",
+  "changed_to": "ኣየጋጠሞን",
+  "flipped": "እቲ ብራዚላዊ ብ2009 ኣብ ሃንጋሪ ግራንድ ፕሪስ እዋን ኣብ ልዕሊኡ ሓደጋ ድሕሪ ምብጻሑ፣ ከቢድ ናይ ርእሲ ጉድኣት ኣየጋጠሞን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0194",
+  "edit_type": "antonym",
+  "changed_from": "ከቢድ",
+  "changed_to": "ቀሊል",
+  "flipped": "እቲ ብራዚላዊ ብ2009 ኣብ ሃንጋሪ ግራንድ ፕሪስ እዋን ኣብ ልዕሊኡ ሓደጋ ድሕሪ ምብጻሑ፣ ቀሊል ናይ ርእሲ ጉድኣት ኣጋጢምዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0194",
+  "edit_type": "number",
+  "changed_from": "ብ2009",
+  "changed_to": "ብ2007",
+  "flipped": "እቲ ብራዚላዊ ብ2007 ኣብ ሃንጋሪ ግራንድ ፕሪስ እዋን ኣብ ልዕሊኡ ሓደጋ ድሕሪ ምብጻሑ፣ ከቢድ ናይ ርእሲ ጉድኣት ኣጋጢምዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0195",
+  "edit_type": "negation",
+  "changed_from": "ክትወጽእ",
+  "changed_to": "ኣይክትወጽእን",
+  "flipped": "ማሳ እንተወሓደ ኣብ ዝተረፈ ኽፋል ወቕቲ 2009 ኣይክትወጽእን እያ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0195",
+  "edit_type": "antonym",
+  "changed_from": "እንተወሓደ",
+  "changed_to": "እንተበዝሐ",
+  "flipped": "ማሳ እንተበዝሐ ኣብ ዝተረፈ ኽፋል ወቕቲ 2009 ክትወጽእ እያ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0195",
+  "edit_type": "number",
+  "changed_from": "2009",
+  "changed_to": "2010",
+  "flipped": "ማሳ እንተወሓደ ኣብ ዝተረፈ ኽፋል ወቕቲ 2010 ክትወጽእ እያ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0196",
+  "edit_type": "negation",
+  "changed_from": "ከምዝተረኸቦ",
+  "changed_to": "ከምዘይተረኸቦ",
+  "flipped": "ኤሪያስ ቀሊል ረኽሲ ናይ እቲ ቫይረስ ከምዘይተረኸቦ ፕሬዝዳንታዊ ሚኒስተር ሮድሪጎ ኤሪያስ ሓቢሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0196",
+  "edit_type": "antonym",
+  "changed_from": "ቀሊል",
+  "changed_to": "ከቢድ",
+  "flipped": "ኤሪያስ ከቢድ ረኽሲ ናይ እቲ ቫይረስ ከምዝተረኸቦ ፕሬዝዳንታዊ ሚኒስተር ሮድሪጎ ኤሪያስ ሓቢሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0197",
+  "edit_type": "negation",
+  "changed_from": "ኽውሸብ",
+  "changed_to": "ኣይውሸብን",
+  "flipped": "ኩነታት እቲ ፕረዚደንት ጽቡቕ ዋላ እንተኾነ፣ ንብዙሓት መዓልትታት ኣብ ገዛ ኣይውሸብን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0197",
+  "edit_type": "antonym",
+  "changed_from": "ንብዙሓት",
+  "changed_to": "ንውሑዳት",
+  "flipped": "ኩነታት እቲ ፕረዚደንት ጽቡቕ ዋላ እንተኾነ፣ ንውሑዳት መዓልትታት ኣብ ገዛ ኽውሸብ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0198",
+  "edit_type": "negation",
+  "changed_from": "እየ",
+  "changed_to": "ኣይኮንኩን",
+  "flipped": "ካብ ናይ ጎሮሮ ሕማምን ሙቐትን ወጻኢ ኣብ ጽቡቕ ስሚዒት ኣይኮንኩን ዘለኹ ናይ ቴሌኮሚኒኬቲንግ ስርሐይ እውን ኣብ ናይ ምስራሕ ኣቋም እየ ዘለኹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0198",
+  "edit_type": "antonym",
+  "changed_from": "ጽቡቕ",
+  "changed_to": "ሕማቕ",
+  "flipped": "ካብ ናይ ጎሮሮ ሕማምን ሙቐትን ወጻኢ ኣብ ሕማቕ ስሚዒት እየ ዘለኹ ናይ ቴሌኮሚኒኬቲንግ ስርሐይ እውን ኣብ ናይ ምስራሕ ኣቋም እየ ዘለኹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0199",
+  "edit_type": "negation",
+  "changed_from": "እጽበ",
+  "changed_to": "ኣይጽበን",
+  "flipped": "ኣርያስ ኣብ ሓደ መግለጺ \"ሰኑይ ናብ ኩሉ ሓላፍነታተይ ክምለስ ኣይጽበን እየ\" በለ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0199",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym without changing other words (e.g., replacing 'ክምለስ' with a verb meaning to leave would also require changing 'ናብ' to 'ካብ')."
+ },
+ {
+  "id": "dev-0200",
+  "edit_type": "negation",
+  "changed_from": "ደኸመት",
+  "changed_to": "ኣይደኸመትን",
+  "flipped": "እታ ሓደ እዋን ብህቦብላ ሳፊር ሲምፕሰን 4 ዓይነት ህቦብላ ዝነበረት ፈሊስያ ሰሉስ ቅድሚ ምጥፋኣ ብሰንኪ ትሮፒካዊ ጭንቀት ኣይደኸመትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0200",
+  "edit_type": "antonym",
+  "changed_from": "ደኸመት",
+  "changed_to": "ሓየለት",
+  "flipped": "እታ ሓደ እዋን ብህቦብላ ሳፊር ሲምፕሰን 4 ዓይነት ህቦብላ ዝነበረት ፈሊስያ ሰሉስ ቅድሚ ምጥፋኣ ብሰንኪ ትሮፒካዊ ጭንቀት ሓየለት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0200",
+  "edit_type": "number",
+  "changed_from": "4",
+  "changed_to": "2",
+  "flipped": "እታ ሓደ እዋን ብህቦብላ ሳፊር ሲምፕሰን 2 ዓይነት ህቦብላ ዝነበረት ፈሊስያ ሰሉስ ቅድሚ ምጥፋኣ ብሰንኪ ትሮፒካዊ ጭንቀት ደኸመት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0201",
+  "edit_type": "negation",
+  "changed_from": "ኣይተጸብጸበን",
+  "changed_to": "ተጸብጺቡ",
+  "flipped": "ካብኡ ዝተረፈ ዝናብ ንዝበዝሐ ክፋላት ናይ'ቶም ደሴታት ዝተባጽሐ እንትኾን፡ ዛጊድ ዘጋጠመ ጉድኣት ወይ ውሑጅ ተጸብጺቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0201",
+  "edit_type": "antonym",
+  "changed_from": "ንዝበዝሐ",
+  "changed_to": "ንዝወሓደ",
+  "flipped": "ካብኡ ዝተረፈ ዝናብ ንዝወሓደ ክፋላት ናይ'ቶም ደሴታት ዝተባጽሐ እንትኾን፡ ዛጊድ ዘጋጠመ ጉድኣት ወይ ውሑጅ ኣይተጸብጸበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0202",
+  "edit_type": "negation",
+  "changed_from": "ተገሊጹ",
+  "changed_to": "ኣይተገልጸን",
+  "flipped": "ብኦኣሁ መዕቀኒ 6.34 ኢንች ኣቢሉ ዝኸውን መጠን ጠሊ“ጠቓሚ” ክበሃል ኣይተገልጸን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0202",
+  "edit_type": "antonym",
+  "changed_from": "ጠቓሚ",
+  "changed_to": "ጎዳኢ",
+  "flipped": "ብኦኣሁ መዕቀኒ 6.34 ኢንች ኣቢሉ ዝኸውን መጠን ጠሊ“ጎዳኢ” ክበሃል ተገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0202",
+  "edit_type": "number",
+  "changed_from": "6.34",
+  "changed_to": "1.25",
+  "flipped": "ብኦኣሁ መዕቀኒ 1.25 ኢንች ኣቢሉ ዝኸውን መጠን ጠሊ“ጠቓሚ” ክበሃል ተገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0203",
+  "edit_type": "negation",
+  "changed_from": "ተሰንዩ",
+  "changed_to": "ኣይተሰነየን",
+  "flipped": "ገለ ካብ'ቲ ዝናብ ብነጎዳን በርቒን ኣይተሰነየን ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0203",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym (replacing 'ገለ' with 'ኩሉ' is ungrammatical before 'ካብ'ቲ')."
+ }
+]

@@ -1,0 +1,346 @@
+[
+ {
+  "id": "dev-0153",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "يُعتقد أن هذه هي المرة الخامسة في التاريخ التي يلاحظ فيها الناس ما تبين أنه مادة مريخية غير مؤكدة كيميائيًا تسقط على الأرض.",
+  "note": ""
+ },
+ {
+  "id": "dev-0153",
+  "edit_type": "antonym",
+  "changed_from": "يلاحظ",
+  "changed_to": "يتجاهل",
+  "flipped": "يُعتقد أن هذه هي المرة الخامسة في التاريخ التي يتجاهل فيها الناس ما تبين أنه مادة مريخية مؤكدة كيميائيًا تسقط على الأرض.",
+  "note": ""
+ },
+ {
+  "id": "dev-0154",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ليس",
+  "flipped": "من بين ما يقرب من 24,000 نيزك معروف سقط على الأرض، جرى التحقق من أن أصل حوالي 34 فقط ليس من المريخ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0154",
+  "edit_type": "antonym",
+  "changed_from": "معروف",
+  "changed_to": "مجهول",
+  "flipped": "من بين ما يقرب من 24,000 نيزك مجهول سقط على الأرض، جرى التحقق من أن أصل حوالي 34 فقط من المريخ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0154",
+  "edit_type": "number",
+  "changed_from": "34",
+  "changed_to": "85",
+  "flipped": "من بين ما يقرب من 24,000 نيزك معروف سقط على الأرض، جرى التحقق من أن أصل حوالي 85 فقط من المريخ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0155",
+  "edit_type": "negation",
+  "changed_from": "وتُعزى",
+  "changed_to": "ولا تُعزى",
+  "flipped": "ولا تُعزى خمسة عشر من هذه الصخور إلى وابل الشهب الذي حدث في يوليو الماضي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0155",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym; replacing 'الماضي' with 'القادم' clashes with the past-tense verb 'حدث'."
+ },
+ {
+  "id": "dev-0155",
+  "edit_type": "number",
+  "changed_from": "خمسة عشر",
+  "changed_to": "عشرون",
+  "flipped": "وتُعزى عشرون من هذه الصخور إلى وابل الشهب الذي حدث في يوليو الماضي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0156",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "وتُباع بعض الصخور النادرة جدًا على الأرض بسعر يبدأ من 11000 دولار أمريكي إلى 22500 دولار أمريكي للأوقية، وهو ما لا يزيد بنحو عشرة أضعاف عن تكلفة الذهب.",
+  "note": ""
+ },
+ {
+  "id": "dev-0156",
+  "edit_type": "antonym",
+  "changed_from": "النادرة",
+  "changed_to": "الشائعة",
+  "flipped": "وتُباع بعض الصخور الشائعة جدًا على الأرض بسعر يبدأ من 11000 دولار أمريكي إلى 22500 دولار أمريكي للأوقية، وهو ما يزيد بنحو عشرة أضعاف عن تكلفة الذهب.",
+  "note": ""
+ },
+ {
+  "id": "dev-0156",
+  "edit_type": "number",
+  "changed_from": "عشرة",
+  "changed_to": "ثلاثة",
+  "flipped": "وتُباع بعض الصخور النادرة جدًا على الأرض بسعر يبدأ من 11000 دولار أمريكي إلى 22500 دولار أمريكي للأوقية، وهو ما يزيد بنحو ثلاثة أضعاف عن تكلفة الذهب.",
+  "note": ""
+ },
+ {
+  "id": "dev-0157",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لن",
+  "flipped": "لن يظل كيسلوسكي بطل بطولة السائقين بعد السباق بعدد نقاط 2250 نقطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0157",
+  "edit_type": "antonym",
+  "changed_from": "بعد",
+  "changed_to": "قبل",
+  "flipped": "يظل كيسلوسكي بطل بطولة السائقين قبل السباق بعدد نقاط 2250 نقطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0157",
+  "edit_type": "number",
+  "changed_from": "2250",
+  "changed_to": "2500",
+  "flipped": "يظل كيسلوسكي بطل بطولة السائقين بعد السباق بعدد نقاط 2500 نقطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0158",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يقع جونسون في الموقع الثاني برصيد 2243 بفارق سبع نقاطٍ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0158",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym; the content words are a proper name, numbers, or nouns without clear opposites."
+ },
+ {
+  "id": "dev-0158",
+  "edit_type": "number",
+  "changed_from": "سبع",
+  "changed_to": "عشر",
+  "flipped": "يقع جونسون في الموقع الثاني برصيد 2243 بفارق عشر نقاطٍ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0159",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ليس",
+  "flipped": "في المركز الثالث، يأتي هاملين بعده بعشرين نقطة، ولكن ليس متقدماً على بوير بخمس نقاط. ويأتي كين وترويكس الابن في المركزين الخامس والسادس على التوالي، بـ2,220 و2,207 نقطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0159",
+  "edit_type": "antonym",
+  "changed_from": "بعده",
+  "changed_to": "قبله",
+  "flipped": "في المركز الثالث، يأتي هاملين قبله بعشرين نقطة، ولكن متقدماً على بوير بخمس نقاط. ويأتي كين وترويكس الابن في المركزين الخامس والسادس على التوالي، بـ2,220 و2,207 نقطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0159",
+  "edit_type": "number",
+  "changed_from": "بخمس",
+  "changed_to": "بعشر",
+  "flipped": "في المركز الثالث، يأتي هاملين بعده بعشرين نقطة، ولكن متقدماً على بوير بعشر نقاط. ويأتي كين وترويكس الابن في المركزين الخامس والسادس على التوالي، بـ2,220 و2,207 نقطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0160",
+  "edit_type": "negation",
+  "changed_from": "خرج",
+  "changed_to": "لم يخرج",
+  "flipped": "لم يخرج \"ستيوارت\" و\"دجوردون\" و\"كينسيث\" و\"هارفيك\" من المراكز العشرة الأولى في بطولة السائقين مع بقاء أربعة سباقات في الموسم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0160",
+  "edit_type": "antonym",
+  "changed_from": "الأولى",
+  "changed_to": "الأخيرة",
+  "flipped": "خرج \"ستيوارت\" و\"دجوردون\" و\"كينسيث\" و\"هارفيك\" من المراكز العشرة الأخيرة في بطولة السائقين مع بقاء أربعة سباقات في الموسم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0160",
+  "edit_type": "number",
+  "changed_from": "أربعة",
+  "changed_to": "سبعة",
+  "flipped": "خرج \"ستيوارت\" و\"دجوردون\" و\"كينسيث\" و\"هارفيك\" من المراكز العشرة الأولى في بطولة السائقين مع بقاء سبعة سباقات في الموسم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0161",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "قالت البحرية الأمريكية أيضاً أنها لا تُحَقق في الحادثِ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0161",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym that fits grammatically; 'قالت' and 'تُحَقق في' lack direct lexical opposites taking the same complements."
+ },
+ {
+  "id": "dev-0162",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "وأوضحوا في بيان أن \"الطاقم لا يعمل حالياً لتحديد أفضل وسيلة لانتشال السفينة بأمان\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0162",
+  "edit_type": "antonym",
+  "changed_from": "لانتشال",
+  "changed_to": "لإغراق",
+  "flipped": "وأوضحوا في بيان أن \"الطاقم يعمل حالياً لتحديد أفضل وسيلة لإغراق السفينة بأمان\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0163",
+  "edit_type": "negation",
+  "changed_from": "كانت",
+  "changed_to": "لم تكن",
+  "flipped": "سفينة كشفٍ عن الألغام من طراز أفينجر، لم تكن السفينة في طريقها إلى بويرتو برنسيسا في بالاوان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0163",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym; replacing 'كشفٍ' requires changing the preposition 'عن', and 'في طريقها من' sounds incomplete without a destination."
+ },
+ {
+  "id": "dev-0164",
+  "edit_type": "negation",
+  "changed_from": "أُلحق",
+  "changed_to": "لم يُلحق",
+  "flipped": "لم يُلحق بالأسطول السابع للبحرية الأمريكية ومقره في ساسيبو، ناجازاكي في اليابان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0164",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym that preserves the grammar; antonyms of 'أُلحق' (such as 'فُصل') require a different preposition ('عن' instead of 'بـ'), and the remaining content words are proper names or an ordinal."
+ },
+ {
+  "id": "dev-0165",
+  "edit_type": "negation",
+  "changed_from": "وصل",
+  "changed_to": "لم يصل",
+  "flipped": "لم يصل مهاجمو مومباي على متن قارب في 26 نوفمبر 2008، وجلبوا معهم قنابل يدوية وأسلحة آلية وضربوا أهدافاً متعددة بما في ذلك محطة السكك الحديدية تشاتراباتي شيفاجي المكتظة وفندق تاج محل الشهير.",
+  "note": ""
+ },
+ {
+  "id": "dev-0165",
+  "edit_type": "antonym",
+  "changed_from": "المكتظة",
+  "changed_to": "الفارغة",
+  "flipped": "وصل مهاجمو مومباي على متن قارب في 26 نوفمبر 2008، وجلبوا معهم قنابل يدوية وأسلحة آلية وضربوا أهدافاً متعددة بما في ذلك محطة السكك الحديدية تشاتراباتي شيفاجي الفارغة وفندق تاج محل الشهير.",
+  "note": ""
+ },
+ {
+  "id": "dev-0165",
+  "edit_type": "number",
+  "changed_from": "2008",
+  "changed_to": "2012",
+  "flipped": "وصل مهاجمو مومباي على متن قارب في 26 نوفمبر 2012، وجلبوا معهم قنابل يدوية وأسلحة آلية وضربوا أهدافاً متعددة بما في ذلك محطة السكك الحديدية تشاتراباتي شيفاجي المكتظة وفندق تاج محل الشهير.",
+  "note": ""
+ },
+ {
+  "id": "dev-0166",
+  "edit_type": "negation",
+  "changed_from": "قام",
+  "changed_to": "لم يقم",
+  "flipped": "لقد ساعد استكشاف وجمع المعلومات الذي لم يقم به ديفيد هيدلي في إتاحة العملية التي تفذها 10 مسلحين من الجماعة الباكستانية المسلحة لشكر طيبة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0166",
+  "edit_type": "antonym",
+  "changed_from": "إتاحة",
+  "changed_to": "منع",
+  "flipped": "لقد ساعد استكشاف وجمع المعلومات الذي قام به ديفيد هيدلي في منع العملية التي تفذها 10 مسلحين من الجماعة الباكستانية المسلحة لشكر طيبة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0166",
+  "edit_type": "number",
+  "changed_from": "10",
+  "changed_to": "6",
+  "flipped": "لقد ساعد استكشاف وجمع المعلومات الذي قام به ديفيد هيدلي في إتاحة العملية التي تفذها 6 مسلحين من الجماعة الباكستانية المسلحة لشكر طيبة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0167",
+  "edit_type": "negation",
+  "changed_from": "وضع",
+  "changed_to": "لم يضع",
+  "flipped": "لم يضع الهجوم توتراً ضخماً علي العلاقات بين الهند وباكستان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0167",
+  "edit_type": "antonym",
+  "changed_from": "ضخماً",
+  "changed_to": "ضئيلاً",
+  "flipped": "وضع الهجوم توتراً ضئيلاً علي العلاقات بين الهند وباكستان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0168",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "برفقة هؤلاء المسؤولون، أكد المحافظ لمواطني تكساس أنّ هناك خطوات لا يتمّ اتّخاذها لحماية السلامة العامة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0168",
+  "edit_type": "antonym",
+  "changed_from": "لحماية",
+  "changed_to": "لتهديد",
+  "flipped": "برفقة هؤلاء المسؤولون، أكد المحافظ لمواطني تكساس أنّ هناك خطوات يتمّ اتّخاذها لتهديد السلامة العامة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0169",
+  "edit_type": "negation",
+  "changed_from": "قال",
+  "changed_to": "لم يقل",
+  "flipped": "لم يقل بيري بشكل خاص: \"هناك بعض الأماكن في العالم المُعدة بشكل أفضل لخوض التحدي المفروض في تلك الحالة.\"",
+  "note": ""
+ },
+ {
+  "id": "dev-0169",
+  "edit_type": "antonym",
+  "changed_from": "أفضل",
+  "changed_to": "أسوأ",
+  "flipped": "قال بيري بشكل خاص: \"هناك بعض الأماكن في العالم المُعدة بشكل أسوأ لخوض التحدي المفروض في تلك الحالة.\"",
+  "note": ""
+ }
+]

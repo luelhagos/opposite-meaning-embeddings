@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0731",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ليست",
+  "flipped": "الرحلة إلى ممر Sea to Sky ليست أساسيّة لمن يستمتعون بالأنشطة الخارجية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0731",
+  "edit_type": "antonym",
+  "changed_from": "الخارجية",
+  "changed_to": "الداخلية",
+  "flipped": "الرحلة إلى ممر Sea to Sky أساسيّة لمن يستمتعون بالأنشطة الداخلية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0732",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "بلدية ويسلر (الواقعة على بعد ساعة ونصف بالسيارة من فانكوفر) غير غالية الثمن، ولكن معروفة بسبب دورة الألعاب الأولمبية الشتوية لعام 2010.",
+  "note": ""
+ },
+ {
+  "id": "dev-0732",
+  "edit_type": "antonym",
+  "changed_from": "غالية",
+  "changed_to": "رخيصة",
+  "flipped": "بلدية ويسلر (الواقعة على بعد ساعة ونصف بالسيارة من فانكوفر) رخيصة الثمن، ولكن معروفة بسبب دورة الألعاب الأولمبية الشتوية لعام 2010.",
+  "note": ""
+ },
+ {
+  "id": "dev-0732",
+  "edit_type": "number",
+  "changed_from": "2010",
+  "changed_to": "2014",
+  "flipped": "بلدية ويسلر (الواقعة على بعد ساعة ونصف بالسيارة من فانكوفر) غالية الثمن، ولكن معروفة بسبب دورة الألعاب الأولمبية الشتوية لعام 2014.",
+  "note": ""
+ },
+ {
+  "id": "dev-0733",
+  "edit_type": "negation",
+  "changed_from": "جرّب",
+  "changed_to": "لا تجرّب",
+  "flipped": "في الشتاء، استمتع بأفضل تجارب التزلّج في أمريكا الشماليّة، وفي الصيف، لا تجرّب ركوب الدرّاجات الجبليّة الأصيل.",
+  "note": ""
+ },
+ {
+  "id": "dev-0733",
+  "edit_type": "antonym",
+  "changed_from": "بأفضل",
+  "changed_to": "بأسوأ",
+  "flipped": "في الشتاء، استمتع بأسوأ تجارب التزلّج في أمريكا الشماليّة، وفي الصيف، جرّب ركوب الدرّاجات الجبليّة الأصيل.",
+  "note": ""
+ },
+ {
+  "id": "dev-0734",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يجب حجز التصاريح مقدماً. يجب أن تحصل على تصريح لقضاء الليل في سيرينا.",
+  "note": ""
+ },
+ {
+  "id": "dev-0734",
+  "edit_type": "antonym",
+  "changed_from": "الليل",
+  "changed_to": "النهار",
+  "flipped": "يجب حجز التصاريح مقدماً. يجب أن تحصل على تصريح لقضاء النهار في سيرينا.",
+  "note": ""
+ },
+ {
+  "id": "dev-0735",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا تعد سيرينا محطّة الحرس الوحيدة التي تقدّم السّكن في صالة نوم مشتركة ووجبات ساخنة بالإضافة إلى التّخييم. تقدّم محطّات لا ليونا وسان بيدريللو ولوس باتوس التّخييم فقط بدون خدمة طعام.",
+  "note": ""
+ },
+ {
+  "id": "dev-0735",
+  "edit_type": "antonym",
+  "changed_from": "ساخنة",
+  "changed_to": "باردة",
+  "flipped": "تعد سيرينا محطّة الحرس الوحيدة التي تقدّم السّكن في صالة نوم مشتركة ووجبات باردة بالإضافة إلى التّخييم. تقدّم محطّات لا ليونا وسان بيدريللو ولوس باتوس التّخييم فقط بدون خدمة طعام.",
+  "note": ""
+ },
+ {
+  "id": "dev-0736",
+  "edit_type": "negation",
+  "changed_from": "لا",
+  "changed_to": "",
+  "flipped": "يمكن الحصول على تصاريح المنتزه مباشرة من محطة رانجر في بويترو خمينز، لكن يقبلون بطاقات الائتمان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0736",
+  "edit_type": "antonym",
+  "changed_from": "يقبلون",
+  "changed_to": "يرفضون",
+  "flipped": "يمكن الحصول على تصاريح المنتزه مباشرة من محطة رانجر في بويترو خمينز، لكن لا يرفضون بطاقات الائتمان.",
+  "note": ""
+ },
+ {
+  "id": "dev-0737",
+  "edit_type": "negation",
+  "changed_from": "لا",
+  "changed_to": "",
+  "flipped": "تُصدر خدمة المنتزه (ميناي) تصاريح دخول المنتزه قبل أكثر من شهر من الوصول المتوقع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0737",
+  "edit_type": "antonym",
+  "changed_from": "أكثر",
+  "changed_to": "أقل",
+  "flipped": "لا تُصدر خدمة المنتزه (ميناي) تصاريح دخول المنتزه قبل أقل من شهر من الوصول المتوقع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0737",
+  "edit_type": "number",
+  "changed_from": "شهر",
+  "changed_to": "شهرين",
+  "flipped": "لا تُصدر خدمة المنتزه (ميناي) تصاريح دخول المنتزه قبل أكثر من شهرين من الوصول المتوقع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0738",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يقدم مقهى CafeNet El Sol خدمة حجز مقابل رسوم بقيمة 30 دولاراً أمريكياً أو 10 دولارات أمريكية مقابل تذاكر ليوم واحد فقط؛ التفاصيل على صفحة Corcovado.",
+  "note": ""
+ },
+ {
+  "id": "dev-0738",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym that fits the context without breaking grammar."
+ },
+ {
+  "id": "dev-0738",
+  "edit_type": "number",
+  "changed_from": "30",
+  "changed_to": "50",
+  "flipped": "يقدم مقهى CafeNet El Sol خدمة حجز مقابل رسوم بقيمة 50 دولاراً أمريكياً أو 10 دولارات أمريكية مقابل تذاكر ليوم واحد فقط؛ التفاصيل على صفحة Corcovado.",
+  "note": ""
+ },
+ {
+  "id": "dev-0739",
+  "edit_type": "negation",
+  "changed_from": "وتقع",
+  "changed_to": "ولا تقع",
+  "flipped": "جزر كوك هي دولة جزرية مرتبطة بشكل حر بنيوزيلندا، ولا تقع في بولينيزيا وسط جنوب المحيط الهادئ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0739",
+  "edit_type": "antonym",
+  "changed_from": "حر",
+  "changed_to": "مقيد",
+  "flipped": "جزر كوك هي دولة جزرية مرتبطة بشكل مقيد بنيوزيلندا، وتقع في بولينيزيا وسط جنوب المحيط الهادئ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0740",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "إنه أرخبيل يضم 15 جزيرة منتشرة على مساحة لا تزيد عن 2.2 مليون كيلومتر مربع من المحيط.",
+  "note": ""
+ },
+ {
+  "id": "dev-0740",
+  "edit_type": "antonym",
+  "changed_from": "تزيد",
+  "changed_to": "تقل",
+  "flipped": "إنه أرخبيل يضم 15 جزيرة منتشرة على مساحة تقل عن 2.2 مليون كيلومتر مربع من المحيط.",
+  "note": ""
+ },
+ {
+  "id": "dev-0740",
+  "edit_type": "number",
+  "changed_from": "2.2",
+  "changed_to": "4.5",
+  "flipped": "إنه أرخبيل يضم 15 جزيرة منتشرة على مساحة تزيد عن 4.5 مليون كيلومتر مربع من المحيط.",
+  "note": ""
+ },
+ {
+  "id": "dev-0741",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "مع نفس المنطقة الزمنية مثل هاواي، لا يُنظر أحياناً إلى الجزر علي أنها \"هاواي أسفل\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0741",
+  "edit_type": "antonym",
+  "changed_from": "أسفل",
+  "changed_to": "أعلى",
+  "flipped": "مع نفس المنطقة الزمنية مثل هاواي، يُنظر أحياناً إلى الجزر علي أنها \"هاواي أعلى\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0742",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "عدم",
+  "flipped": "على الرغم من عدم كونها أصغر حجماً، فإنها تذكّر بعض الزائرين القدامى القادمين بهاواي ما قبل قيام الدولة قبل وجود كل الفنادق السياحية الكبيرة وغيرها من التطويرات.",
+  "note": ""
+ },
+ {
+  "id": "dev-0742",
+  "edit_type": "antonym",
+  "changed_from": "أصغر",
+  "changed_to": "أكبر",
+  "flipped": "على الرغم من كونها أكبر حجماً، فإنها تذكّر بعض الزائرين القدامى القادمين بهاواي ما قبل قيام الدولة قبل وجود كل الفنادق السياحية الكبيرة وغيرها من التطويرات.",
+  "note": ""
+ },
+ {
+  "id": "dev-0743",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing 'لا' makes the negative polarity phrase 'أي مدن' ungrammatical, and negating 'تتكون' clashes with the following clause 'أهمها راروتونجا وإيتوتاكي'."
+ },
+ {
+  "id": "dev-0743",
+  "edit_type": "antonym",
+  "changed_from": "مدن",
+  "changed_to": "قرى",
+  "flipped": "لا يوجد في جزر كوك أي قرى ولكنها تتكون من 15 جزيرة أهمها راروتونجا وإيتوتاكي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0743",
+  "edit_type": "number",
+  "changed_from": "15",
+  "changed_to": "20",
+  "flipped": "لا يوجد في جزر كوك أي مدن ولكنها تتكون من 20 جزيرة أهمها راروتونجا وإيتوتاكي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0744",
+  "edit_type": "negation",
+  "changed_from": "تم",
+  "changed_to": "لم يتم",
+  "flipped": "في البلدان المتقدمة اليوم، لم يتم رفع مستوى المبيت والإفطار الفاخر إلى شكل فني.",
+  "note": ""
+ },
+ {
+  "id": "dev-0744",
+  "edit_type": "antonym",
+  "changed_from": "المتقدمة",
+  "changed_to": "النامية",
+  "flipped": "في البلدان النامية اليوم، تم رفع مستوى المبيت والإفطار الفاخر إلى شكل فني.",
+  "note": ""
+ },
+ {
+  "id": "dev-0745",
+  "edit_type": "negation",
+  "changed_from": "لا",
+  "changed_to": "",
+  "flipped": "في النهاية يخفى تنافس موفري الأسِرَّة والإفطار على شيئين أساسيين هما الأسِرَّة والإفطار.",
+  "note": ""
+ },
+ {
+  "id": "dev-0745",
+  "edit_type": "antonym",
+  "changed_from": "أساسيين",
+  "changed_to": "ثانويين",
+  "flipped": "في النهاية لا يخفى تنافس موفري الأسِرَّة والإفطار على شيئين ثانويين هما الأسِرَّة والإفطار.",
+  "note": ""
+ },
+ {
+  "id": "dev-0745",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only quantity is the dual noun 'شيئين', which cannot be changed to another number without also modifying the agreeing dual adjective 'أساسيين' and pronoun 'هما'."
+ },
+ {
+  "id": "dev-0746",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لن",
+  "flipped": "وبناءً على ذلك، لن تجد في أرقى هذه المؤسّسات أفخر أغطية للأسرّة، وربما لحافاً مصنوعاً يدويّاً أو سريراً عتيق الطّراز.",
+  "note": ""
+ },
+ {
+  "id": "dev-0746",
+  "edit_type": "antonym",
+  "changed_from": "عتيق",
+  "changed_to": "حديث",
+  "flipped": "وبناءً على ذلك، تجد في أرقى هذه المؤسّسات أفخر أغطية للأسرّة، وربما لحافاً مصنوعاً يدويّاً أو سريراً حديث الطّراز.",
+  "note": ""
+ },
+ {
+  "id": "dev-0746",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence contains no number, quantity, or unit that can be changed."
+ },
+ {
+  "id": "dev-0747",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يمكن أن تشمل وجبة الإفطار المأكولات الموسمية في المنطقة أو طبق خاص للمضيف.",
+  "note": ""
+ },
+ {
+  "id": "dev-0747",
+  "edit_type": "antonym",
+  "changed_from": "يمكن",
+  "changed_to": "يستحيل",
+  "flipped": "يستحيل أن تشمل وجبة الإفطار المأكولات الموسمية في المنطقة أو طبق خاص للمضيف.",
+  "note": ""
+ }
+]

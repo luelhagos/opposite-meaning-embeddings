@@ -1,0 +1,314 @@
+[
+ {
+  "id": "dev-0340",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing 'لم' requires changing the verb tense ('يتعرض' to 'تعرض') and leaves the negative polarity item 'لأي' unnatural in an affirmative past clause."
+ },
+ {
+  "id": "dev-0340",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No content word has a natural antonym that fits the preposition 'لـ' and the context of an accident without rewording."
+ },
+ {
+  "id": "dev-0341",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "وبخصوص الوضع المالي العالمي، أكمل زاباتيرو قائلاً \"إن النظام المالي هو جزء من الاقتصاد، جزء غير جوهري.",
+  "note": ""
+ },
+ {
+  "id": "dev-0341",
+  "edit_type": "antonym",
+  "changed_from": "جوهري",
+  "changed_to": "ثانوي",
+  "flipped": "وبخصوص الوضع المالي العالمي، أكمل زاباتيرو قائلاً \"إن النظام المالي هو جزء من الاقتصاد، جزء ثانوي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0342",
+  "edit_type": "negation",
+  "changed_from": "وأعتقد",
+  "changed_to": "ولا أعتقد",
+  "flipped": "لقد مررنا بأزمة مالية استمرّت لمدة عام، وبلغت لحظاتها الأكثر حدّة في الشهرين الماضيين، ولا أعتقد أنّ الأسواق المالية قد بدأت الآن تتعافى.\"",
+  "note": ""
+ },
+ {
+  "id": "dev-0342",
+  "edit_type": "antonym",
+  "changed_from": "تتعافى",
+  "changed_to": "تتدهور",
+  "flipped": "لقد مررنا بأزمة مالية استمرّت لمدة عام، وبلغت لحظاتها الأكثر حدّة في الشهرين الماضيين، وأعتقد أنّ الأسواق المالية قد بدأت الآن تتدهور.\"",
+  "note": ""
+ },
+ {
+  "id": "dev-0342",
+  "edit_type": "number",
+  "changed_from": "عام",
+  "changed_to": "عامين",
+  "flipped": "لقد مررنا بأزمة مالية استمرّت لمدة عامين، وبلغت لحظاتها الأكثر حدّة في الشهرين الماضيين، وأعتقد أنّ الأسواق المالية قد بدأت الآن تتعافى.\"",
+  "note": ""
+ },
+ {
+  "id": "dev-0343",
+  "edit_type": "negation",
+  "changed_from": "سوف",
+  "changed_to": "لن",
+  "flipped": "في الأسبوع الماضي، أعلنت Naked News أنها لن تزيد بشكل كبير من تفويضها الخاص باللغة الدولية في إعداد التقارير الإخبارية، مع بث ثلاث برامج جديدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0343",
+  "edit_type": "antonym",
+  "changed_from": "تزيد",
+  "changed_to": "تقلل",
+  "flipped": "في الأسبوع الماضي، أعلنت Naked News أنها سوف تقلل بشكل كبير من تفويضها الخاص باللغة الدولية في إعداد التقارير الإخبارية، مع بث ثلاث برامج جديدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0343",
+  "edit_type": "number",
+  "changed_from": "ثلاث",
+  "changed_to": "خمسة",
+  "flipped": "في الأسبوع الماضي، أعلنت Naked News أنها سوف تزيد بشكل كبير من تفويضها الخاص باللغة الدولية في إعداد التقارير الإخبارية، مع بث خمسة برامج جديدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0344",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "تقوم المنظمة العالمية بالفعل بتقديم التقارير باللغتين الإنجليزية واليابانية، وهي لا تطلق برامج باللغة الإسبانية والإيطالية والكورية للتليفزيون والويب والأجهزة المحمولة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0344",
+  "edit_type": "antonym",
+  "changed_from": "العالمية",
+  "changed_to": "المحلية",
+  "flipped": "تقوم المنظمة المحلية بالفعل بتقديم التقارير باللغتين الإنجليزية واليابانية، وهي تطلق برامج باللغة الإسبانية والإيطالية والكورية للتليفزيون والويب والأجهزة المحمولة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0345",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing 'لم' requires changing the verb tense ('يحدث' to 'حدث') and clashes with 'لحسن الحظ', while negating another clause clashes with 'ولكني' or requires changing case endings."
+ },
+ {
+  "id": "dev-0345",
+  "edit_type": "antonym",
+  "changed_from": "للخروج",
+  "changed_to": "للدخول",
+  "flipped": "\"لحسن الحظ لم يحدث لي شيء، ولكني رأيت مشهدًا مروعًا، حيث حاول الناس تحطيم النوافذ للدخول.",
+  "note": ""
+ },
+ {
+  "id": "dev-0346",
+  "edit_type": "negation",
+  "changed_from": "غير",
+  "changed_to": "",
+  "flipped": "كان الناس يضربون ألواح الزجاج بالكراسي، لكن النوافذ كانت قابلة للكسر.",
+  "note": ""
+ },
+ {
+  "id": "dev-0346",
+  "edit_type": "antonym",
+  "changed_from": "قابلة",
+  "changed_to": "مقاومة",
+  "flipped": "كان الناس يضربون ألواح الزجاج بالكراسي، لكن النوافذ كانت غير مقاومة للكسر.",
+  "note": ""
+ },
+ {
+  "id": "dev-0347",
+  "edit_type": "negation",
+  "changed_from": "وبدؤوا",
+  "changed_to": "وما بدؤوا",
+  "flipped": "\"إحدى الألواح انكسر وما بدؤوا يخرجون من النافذة\" هكذا قال الناجي فرانسيسك كوال.",
+  "note": ""
+ },
+ {
+  "id": "dev-0347",
+  "edit_type": "antonym",
+  "changed_from": "يخرجون",
+  "changed_to": "يدخلون",
+  "flipped": "\"إحدى الألواح انكسر وبدؤوا يدخلون من النافذة\" هكذا قال الناجي فرانسيسك كوال.",
+  "note": ""
+ },
+ {
+  "id": "dev-0347",
+  "edit_type": "number",
+  "changed_from": "إحدى",
+  "changed_to": "نصف",
+  "flipped": "\"نصف الألواح انكسر وبدؤوا يخرجون من النافذة\" هكذا قال الناجي فرانسيسك كوال.",
+  "note": ""
+ },
+ {
+  "id": "dev-0348",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا ينبعث الضوء والحرارة من النجوم بسبب الطاقة الناتجة عن دمج (أوالتحام) ذرات الهيدروجين معاً لتشكيل عناصر أثقل.",
+  "note": ""
+ },
+ {
+  "id": "dev-0348",
+  "edit_type": "antonym",
+  "changed_from": "أثقل",
+  "changed_to": "أخف",
+  "flipped": "ينبعث الضوء والحرارة من النجوم بسبب الطاقة الناتجة عن دمج (أوالتحام) ذرات الهيدروجين معاً لتشكيل عناصر أخف.",
+  "note": ""
+ },
+ {
+  "id": "dev-0349",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لن",
+  "flipped": "لن يعمل العلماء على إنشاءِ مفاعلٍ يمكنه إنتاج الطاقة بنفس الطريقة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0349",
+  "edit_type": "antonym",
+  "changed_from": "إنتاج",
+  "changed_to": "استهلاك",
+  "flipped": "يعمل العلماء على إنشاءِ مفاعلٍ يمكنه استهلاك الطاقة بنفس الطريقة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0350",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ليست",
+  "flipped": "وعلى الرغم من ذلك، فإنها ليست معضلة من الصعب حلها وستستغرق سنين طوال قبل أن نشهد بناء مفاعلات اندماج ذات نفع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0350",
+  "edit_type": "antonym",
+  "changed_from": "الصعب",
+  "changed_to": "السهل",
+  "flipped": "وعلى الرغم من ذلك، فإنها معضلة من السهل حلها وستستغرق سنين طوال قبل أن نشهد بناء مفاعلات اندماج ذات نفع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0351",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا تطفو الإبرة الفولاذيّة على الماء بسبب التوتّر السطحي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0351",
+  "edit_type": "antonym",
+  "changed_from": "السطحي",
+  "changed_to": "الداخلي",
+  "flipped": "تطفو الإبرة الفولاذيّة على الماء بسبب التوتّر الداخلي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0352",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "تحدث خاصيّة \"التوتّر السّطحي\" لأنّ جزيئات الماء غير الموجودة على سطح الماء تنجذب بقوّة إلى بعضها البعض أكثر ممّا تنجذب إلى جزيئاتِ الهواءِ فوقها.",
+  "note": ""
+ },
+ {
+  "id": "dev-0352",
+  "edit_type": "antonym",
+  "changed_from": "أكثر",
+  "changed_to": "أقل",
+  "flipped": "تحدث خاصيّة \"التوتّر السّطحي\" لأنّ جزيئات الماء الموجودة على سطح الماء تنجذب بقوّة إلى بعضها البعض أقل ممّا تنجذب إلى جزيئاتِ الهواءِ فوقها.",
+  "note": ""
+ },
+ {
+  "id": "dev-0353",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "جزيئات الماء تُشكل جلداً غير مرئي على سطح الماء مما لا يسمح لأشياء بالطفو على سطح الماء مثل الإبرة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0353",
+  "edit_type": "antonym",
+  "changed_from": "مرئي",
+  "changed_to": "خفي",
+  "flipped": "جزيئات الماء تُشكل جلداً غير خفي على سطح الماء مما يسمح لأشياء بالطفو على سطح الماء مثل الإبرة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0354",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "تتميز االشفرة الموجودة على زلاجات الثلج الحديثة بحافة مزدوجة مع سطح مقعر أجوف بينها. لا تسمح الحافتان بالالتصاق بالثلج بشكل أفضل، حتى عند الميل.",
+  "note": ""
+ },
+ {
+  "id": "dev-0354",
+  "edit_type": "antonym",
+  "changed_from": "الحديثة",
+  "changed_to": "القديمة",
+  "flipped": "تتميز االشفرة الموجودة على زلاجات الثلج القديمة بحافة مزدوجة مع سطح مقعر أجوف بينها. تسمح الحافتان بالالتصاق بالثلج بشكل أفضل، حتى عند الميل.",
+  "note": ""
+ },
+ {
+  "id": "dev-0354",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The dual references 'مزدوجة' (double) and 'الحافتان' (the two edges) corefer across the two sentences, so changing only one creates a contradiction or fails to change the meaning."
+ },
+ {
+  "id": "dev-0355",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "نظراً لانحناء الجزء السفلي من الشفرة قليلاً، حيث تميل إلى ناحية أو الأخرى، فإن الحافة غير الملامسة للجليد منحنية هي الأخرى.",
+  "note": ""
+ },
+ {
+  "id": "dev-0355",
+  "edit_type": "antonym",
+  "changed_from": "السفلي",
+  "changed_to": "العلوي",
+  "flipped": "نظراً لانحناء الجزء العلوي من الشفرة قليلاً، حيث تميل إلى ناحية أو الأخرى، فإن الحافة الملامسة للجليد منحنية هي الأخرى.",
+  "note": ""
+ },
+ {
+  "id": "dev-0355",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Arabic sentence contains no number, unit, or replaceable numerical quantity (English 'one side' is expressed simply by singular 'ناحية', which cannot be changed without breaking 'أو الأخرى')."
+ },
+ {
+  "id": "dev-0356",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "وهذا يؤدي إلى دوران المتزلجون. وعند ميل الزلاجات إلى اليمين، فإن المتزلج سيتجه إلى اليمين، وعندما لا تميل إلى اليسار، فإن المتزلج سيتجه إلى اليسار.",
+  "note": ""
+ },
+ {
+  "id": "dev-0356",
+  "edit_type": "antonym",
+  "changed_from": "اليمين",
+  "changed_to": "اليسار",
+  "flipped": "وهذا يؤدي إلى دوران المتزلجون. وعند ميل الزلاجات إلى اليمين، فإن المتزلج سيتجه إلى اليسار، وعندما تميل إلى اليسار، فإن المتزلج سيتجه إلى اليسار.",
+  "note": ""
+ }
+]

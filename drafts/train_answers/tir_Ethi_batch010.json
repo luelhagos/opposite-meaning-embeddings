@@ -1,0 +1,346 @@
+[
+ {
+  "id": "dev-0153",
+  "edit_type": "negation",
+  "changed_from": "ምዃኑ",
+  "changed_to": "ዘይምዃኑ",
+  "flipped": "እዚ ድማ ደቂ ሰባት ንመሬት ዝወደቁ፣ ብኬሚካላዊ ትሕዝቶኦም ዝተረጋገጹ ፍንጫላት ማርስ ብዓይኖም ዝተዓዘብሉ መበል ሓምሻይ ግዜ ኣብ ታሪኽ ዘይምዃኑ ይእመን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0153",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural non-negated antonym that fits the context."
+ },
+ {
+  "id": "dev-0154",
+  "edit_type": "negation",
+  "changed_from": "ዝተረጋገጸ",
+  "changed_to": "ዘይተረጋገጸ",
+  "flipped": "ካብ'ቶም ዝፍለጡ ኣስታት 24,000 ዝኾኑ ናብ መሬት ዝወደቑ ሜቴኦራት፣ ኣስታት 34 ዝኾኑ ጥራሕ እዮም መበቆሎም ካብ ማርስ ምዃኑ ዘይተረጋገጸ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0154",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural non-negated antonym that clearly changes the meaning."
+ },
+ {
+  "id": "dev-0154",
+  "edit_type": "number",
+  "changed_from": "34",
+  "changed_to": "64",
+  "flipped": "ካብ'ቶም ዝፍለጡ ኣስታት 24,000 ዝኾኑ ናብ መሬት ዝወደቑ ሜቴኦራት፣ ኣስታት 64 ዝኾኑ ጥራሕ እዮም መበቆሎም ካብ ማርስ ምዃኑ ዝተረጋገጸ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0155",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ዓሰርተው ሓሙሽተ ካብዘን ኣካውሕ ክፋል ናይቲ ዝሓለፈ ወርሒ ነሓሰ ናይ መትዮራይት ካፋ ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0155",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No natural antonym fits the context; replacing ዝሓለፈ (last) with ዝመጽእ (next) would be illogical for existing rocks."
+ },
+ {
+  "id": "dev-0155",
+  "edit_type": "number",
+  "changed_from": "ሓሙሽተ",
+  "changed_to": "ሰለስተ",
+  "flipped": "ዓሰርተው ሰለስተ ካብዘን ኣካውሕ ክፋል ናይቲ ዝሓለፈ ወርሒ ነሓሰ ናይ መትዮራይት ካፋ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0156",
+  "edit_type": "negation",
+  "changed_from": "ዝኮኑ",
+  "changed_to": "ዘይኮኑ",
+  "flipped": "ኣብ ምድሪ ብጣዕሚ ውሑድ ዘይኮኑ ከውሒ ብአሜሪካ ዶላር ካብ 11,000 ዶላር ክሳብ 22,500 ዶላር እንዳ ተሸጡ ኮይኑ ምስ ወርቂ ዋጋ ብዓሰርተ ዕጽፊ ዋጋ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0156",
+  "edit_type": "antonym",
+  "changed_from": "ውሑድ",
+  "changed_to": "ብዙሕ",
+  "flipped": "ኣብ ምድሪ ብጣዕሚ ብዙሕ ዝኮኑ ከውሒ ብአሜሪካ ዶላር ካብ 11,000 ዶላር ክሳብ 22,500 ዶላር እንዳ ተሸጡ ኮይኑ ምስ ወርቂ ዋጋ ብዓሰርተ ዕጽፊ ዋጋ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0156",
+  "edit_type": "number",
+  "changed_from": "22,500",
+  "changed_to": "30,000",
+  "flipped": "ኣብ ምድሪ ብጣዕሚ ውሑድ ዝኮኑ ከውሒ ብአሜሪካ ዶላር ካብ 11,000 ዶላር ክሳብ 30,000 ዶላር እንዳ ተሸጡ ኮይኑ ምስ ወርቂ ዋጋ ብዓሰርተ ዕጽፊ ዋጋ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0157",
+  "edit_type": "negation",
+  "changed_from": "ቀጺሉ",
+  "changed_to": "ኣይቀጸለን",
+  "flipped": "ነቲ ውድድር ሲዒቡ ኬስሎቭስኪ ብ 2,250 ነጥቢ ናይ ዘወርቲ ሻምፕዮን መራሒ ኮይኑ ኣይቀጸለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0157",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym fits naturally without rewording the sentence."
+ },
+ {
+  "id": "dev-0157",
+  "edit_type": "number",
+  "changed_from": "2,250",
+  "changed_to": "1,850",
+  "flipped": "ነቲ ውድድር ሲዒቡ ኬስሎቭስኪ ብ 1,850 ነጥቢ ናይ ዘወርቲ ሻምፕዮን መራሒ ኮይኑ ቀጺሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0158",
+  "edit_type": "negation",
+  "changed_from": "ተዓዊቱ",
+  "changed_to": "ኣይተዓወተን",
+  "flipped": "ናይ ሸውዓተ ነጥብታት ፍልልይ ኮይኑ፣ ምስ 2,243 ነጥብታት ጆንሰን ብካልኣይ ደረጃ ኣይተዓወተን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0158",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No natural antonym fits the sentence; replacing ተዓዊቱ (won) with ተሳዒሩ (lost) is unnatural with ብካልኣይ ደረጃ (in second place)."
+ },
+ {
+  "id": "dev-0158",
+  "edit_type": "number",
+  "changed_from": "ብካልኣይ",
+  "changed_to": "ብሳልሳይ",
+  "flipped": "ናይ ሸውዓተ ነጥብታት ፍልልይ ኮይኑ፣ ምስ 2,243 ነጥብታት ጆንሰን ብሳልሳይ ደረጃ ተዓዊቱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0159",
+  "edit_type": "negation",
+  "changed_from": "ይርከቡ",
+  "changed_to": "ኣይርከቡን",
+  "flipped": "ኣብ መበል ሳልሳይ ሃምሊን ዒስራ ነጥቢ ድሕሪ እኳእንተነበረ፣ አብቲ ሰዓት ካብ ቦውየርን ብሓሙሽተ ነጥቢ ይበልፅ ኔሩ እዩ፡፡ ካህኔን ትሪዮክስ ጁኔርን ግን ብቅደም ሰዓብ 2,220ን 2,207 ነጥቢታት ሒዞም ሓሙሻይን ሻዱሻይን ተቐሚጦም ኣይርከቡን፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0159",
+  "edit_type": "antonym",
+  "changed_from": "ይበልፅ",
+  "changed_to": "ይትሕት",
+  "flipped": "ኣብ መበል ሳልሳይ ሃምሊን ዒስራ ነጥቢ ድሕሪ እኳእንተነበረ፣ አብቲ ሰዓት ካብ ቦውየርን ብሓሙሽተ ነጥቢ ይትሕት ኔሩ እዩ፡፡ ካህኔን ትሪዮክስ ጁኔርን ግን ብቅደም ሰዓብ 2,220ን 2,207 ነጥቢታት ሒዞም ሓሙሻይን ሻዱሻይን ተቐሚጦም ይርከቡ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0159",
+  "edit_type": "number",
+  "changed_from": "ዒስራ",
+  "changed_to": "ዓሰርተ",
+  "flipped": "ኣብ መበል ሳልሳይ ሃምሊን ዓሰርተ ነጥቢ ድሕሪ እኳእንተነበረ፣ አብቲ ሰዓት ካብ ቦውየርን ብሓሙሽተ ነጥቢ ይበልፅ ኔሩ እዩ፡፡ ካህኔን ትሪዮክስ ጁኔርን ግን ብቅደም ሰዓብ 2,220ን 2,207 ነጥቢታት ሒዞም ሓሙሻይን ሻዱሻይን ተቐሚጦም ይርከቡ፡፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0160",
+  "edit_type": "negation",
+  "changed_from": "ኮይኖም ኣለዉ",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ስቴዋርት፡ ጎርደን፡ ኬንሴትን ሃርቪክን፡ ዛጊድ ኣብቲ ዘበን ውድድር ኣርባዕተ ውድድራት እናቐረየ፡ ካብቲ ናይ ሹፌራት ሻምፒዮናት ካብቶም ምሩጻት ዓሰርተ ኣይኮኑን።",
+  "note": "Replaced compound verb ኮይኖም ኣለዉ with its grammatical negative ኣይኮኑን."
+ },
+ {
+  "id": "dev-0160",
+  "edit_type": "antonym",
+  "changed_from": "ምሩጻት",
+  "changed_to": "ድኹማት",
+  "flipped": "ስቴዋርት፡ ጎርደን፡ ኬንሴትን ሃርቪክን፡ ዛጊድ ኣብቲ ዘበን ውድድር ኣርባዕተ ውድድራት እናቐረየ፡ ካብቲ ናይ ሹፌራት ሻምፒዮናት ካብቶም ድኹማት ዓሰርተ ኮይኖም ኣለዉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0160",
+  "edit_type": "number",
+  "changed_from": "ኣርባዕተ",
+  "changed_to": "ክልተ",
+  "flipped": "ስቴዋርት፡ ጎርደን፡ ኬንሴትን ሃርቪክን፡ ዛጊድ ኣብቲ ዘበን ውድድር ክልተ ውድድራት እናቐረየ፡ ካብቲ ናይ ሹፌራት ሻምፒዮናት ካብቶም ምሩጻት ዓሰርተ ኮይኖም ኣለዉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0161",
+  "edit_type": "negation",
+  "changed_from": "ገልጹ",
+  "changed_to": "ኣይገለጸን",
+  "flipped": "ሓይሊ ባሕሪ ኣሜሪካ ብወገኑ እቲ ጉዳይ እናመርሞሮ ምኻኑ ኣይገለጸን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0161",
+  "edit_type": "antonym",
+  "changed_from": "ገልጹ",
+  "changed_to": "ሓቢኡ",
+  "flipped": "ሓይሊ ባሕሪ ኣሜሪካ ብወገኑ እቲ ጉዳይ እናመርሞሮ ምኻኑ ሓቢኡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0162",
+  "edit_type": "negation",
+  "changed_from": "ይደሊ",
+  "changed_to": "ኣይደልን",
+  "flipped": "ብተወሳኺ ከምዚ ዝስዕብ ኢሎም፥ “እቲ ጉጅለ ነታ መርከብ ብድሕንነት ንምውጻእ ዝሓሸ መገዲ ኣይደልን ኣሎ”።",
+  "note": ""
+ },
+ {
+  "id": "dev-0162",
+  "edit_type": "antonym",
+  "changed_from": "ንምውጻእ",
+  "changed_to": "ንምእታው",
+  "flipped": "ብተወሳኺ ከምዚ ዝስዕብ ኢሎም፥ “እቲ ጉጅለ ነታ መርከብ ብድሕንነት ንምእታው ዝሓሸ መገዲ ይደሊ ኣሎ”።",
+  "note": ""
+ },
+ {
+  "id": "dev-0163",
+  "edit_type": "negation",
+  "changed_from": "ትጐዓዝ",
+  "changed_to": "ኣይትጐዓዝን",
+  "flipped": "እታ መርከብ ነታጒ ትጻረራ ስለ ዝነበረት ናብታ ኣብ ፓላዋን እትርከብ ፖርቶ ፕሪንስሳ ኣይትጐዓዝን ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0163",
+  "edit_type": "antonym",
+  "changed_from": "ናብታ",
+  "changed_to": "ካብታ",
+  "flipped": "እታ መርከብ ነታጒ ትጻረራ ስለ ዝነበረት ካብታ ኣብ ፓላዋን እትርከብ ፖርቶ ፕሪንስሳ ትጐዓዝ ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0164",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናብ ሻውዓይ ጉጅለ ናይ ሓይሊ ባሕሪ ኣመሪካ ዝተመደበ ኮይኑ መደበሩ ኣብ ሳሴቦ፣ ናጋሳኪ ኣብ ጃፓን ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0164",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence consists mainly of proper names and fixed locative/assignment expressions with no natural single-word antonym."
+ },
+ {
+  "id": "dev-0165",
+  "edit_type": "negation",
+  "changed_from": "ፈነዉ",
+  "changed_to": "ኣይፈነዉን",
+  "flipped": "እቶም ኣብ ሙምባይ ዝነበሩ መጥቃዕቲ ዘውርዱ ዝነበሩ ሰባት ቦምባታትን ኣውቶማቲክ ኣጽዋርን ሒዞም ብ ሕዳር 26/2008 ብጀልባ መፅዮም፣ እቲ ብህዝቢ ተጨናኒቑ ዝነበረ ቺቻትራፒቲ ሺቫጂ ተርሚናስ ባቡር መንገዲ ጣቢያን እቲ ፍሉጥ ታጂማሃል ሆቴልን ዝበሉ ሓዊስካ ድማ ብዙሕ ዕላማ መጥቃዕቲ ኣይፈነዉን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0165",
+  "edit_type": "antonym",
+  "changed_from": "ሓዊስካ",
+  "changed_to": "ገዲፍካ",
+  "flipped": "እቶም ኣብ ሙምባይ ዝነበሩ መጥቃዕቲ ዘውርዱ ዝነበሩ ሰባት ቦምባታትን ኣውቶማቲክ ኣጽዋርን ሒዞም ብ ሕዳር 26/2008 ብጀልባ መፅዮም፣ እቲ ብህዝቢ ተጨናኒቑ ዝነበረ ቺቻትራፒቲ ሺቫጂ ተርሚናስ ባቡር መንገዲ ጣቢያን እቲ ፍሉጥ ታጂማሃል ሆቴልን ዝበሉ ገዲፍካ ድማ ብዙሕ ዕላማ መጥቃዕቲ ፈነዉ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0165",
+  "edit_type": "number",
+  "changed_from": "26/2008",
+  "changed_to": "12/2008",
+  "flipped": "እቶም ኣብ ሙምባይ ዝነበሩ መጥቃዕቲ ዘውርዱ ዝነበሩ ሰባት ቦምባታትን ኣውቶማቲክ ኣጽዋርን ሒዞም ብ ሕዳር 12/2008 ብጀልባ መፅዮም፣ እቲ ብህዝቢ ተጨናኒቑ ዝነበረ ቺቻትራፒቲ ሺቫጂ ተርሚናስ ባቡር መንገዲ ጣቢያን እቲ ፍሉጥ ታጂማሃል ሆቴልን ዝበሉ ሓዊስካ ድማ ብዙሕ ዕላማ መጥቃዕቲ ፈነዉ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0166",
+  "edit_type": "negation",
+  "changed_from": "ጌሩ እዩ",
+  "changed_to": "ኣይገበረን",
+  "flipped": "መልመልቲን ኣከብቲ ሓበሬታን ደቪድ ሃድለይ ብ10 ዑጡቓት ፓኪስታናዊያን ላስክሃር-አ-ታሊባ ነቲ ኦፕሬሽን ንምክያድ ሓገዝ ኣይገበረን።",
+  "note": "Replaced compound verb ጌሩ እዩ with its grammatical negative ኣይገበረን."
+ },
+ {
+  "id": "dev-0166",
+  "edit_type": "antonym",
+  "changed_from": "ንምክያድ",
+  "changed_to": "ንምፍሻል",
+  "flipped": "መልመልቲን ኣከብቲ ሓበሬታን ደቪድ ሃድለይ ብ10 ዑጡቓት ፓኪስታናዊያን ላስክሃር-አ-ታሊባ ነቲ ኦፕሬሽን ንምፍሻል ሓገዝ ጌሩ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0166",
+  "edit_type": "number",
+  "changed_from": "ብ10",
+  "changed_to": "ብ15",
+  "flipped": "መልመልቲን ኣከብቲ ሓበሬታን ደቪድ ሃድለይ ብ15 ዑጡቓት ፓኪስታናዊያን ላስክሃር-አ-ታሊባ ነቲ ኦፕሬሽን ንምክያድ ሓገዝ ጌሩ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0167",
+  "edit_type": "negation",
+  "changed_from": "ፈጢሩሉ እዩ",
+  "changed_to": "ኣይፈጠረሉን",
+  "flipped": "እቲ መጥቃዕቲ ኣብ መንጎ ህንድን ፓኪስታንን ዘሎ ርክብ ዓብዪ ብድሆ ኣይፈጠረሉን።",
+  "note": "Replaced compound verb ፈጢሩሉ እዩ with its grammatical negative ኣይፈጠረሉን."
+ },
+ {
+  "id": "dev-0167",
+  "edit_type": "antonym",
+  "changed_from": "ዓብዪ",
+  "changed_to": "ንእሽቶ",
+  "flipped": "እቲ መጥቃዕቲ ኣብ መንጎ ህንድን ፓኪስታንን ዘሎ ርክብ ንእሽቶ ብድሆ ፈጢሩሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0168",
+  "edit_type": "negation",
+  "changed_from": "ከምዝተወሰዱ",
+  "changed_to": "ከምዘይተወሰዱ",
+  "flipped": "በቶም ሰራሕተኛታት ተዓጂቡ ነቶም ነበርቲ ቴክሳስ ህዝባዊ ድሕንነት ንምሕላው ስጉምትታት ከምዘይተወሰዱ አረጋጊፁ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0168",
+  "edit_type": "antonym",
+  "changed_from": "ህዝባዊ",
+  "changed_to": "ውልቃዊ",
+  "flipped": "በቶም ሰራሕተኛታት ተዓጂቡ ነቶም ነበርቲ ቴክሳስ ውልቃዊ ድሕንነት ንምሕላው ስጉምትታት ከምዝተወሰዱ አረጋጊፁ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0169",
+  "edit_type": "negation",
+  "changed_from": "ዝተዓጠቑ",
+  "changed_to": "ዘይተዓጠቑ",
+  "flipped": "ፔሪ ብፍላይ በዚ ጉዳይ “እዚ ዝተለጠፈ ሽግር ንምውጻእ ብዝተመሓየሸ ኩነታት ዘይተዓጠቑ ኣብ ዓለም ውሑዳት ቦታታት ኣለዉ ይብል።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0169",
+  "edit_type": "antonym",
+  "changed_from": "ውሑዳት",
+  "changed_to": "ብዙሓት",
+  "flipped": "ፔሪ ብፍላይ በዚ ጉዳይ “እዚ ዝተለጠፈ ሽግር ንምውጻእ ብዝተመሓየሸ ኩነታት ዝተዓጠቑ ኣብ ዓለም ብዙሓት ቦታታት ኣለዉ ይብል።”",
+  "note": ""
+ }
+]

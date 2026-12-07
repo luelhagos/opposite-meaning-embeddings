@@ -1,0 +1,314 @@
+[
+ {
+  "id": "dev-0340",
+  "edit_type": "negation",
+  "changed_from": "ኣይበጽሓን",
+  "changed_to": "በጽሓ",
+  "flipped": "ዝያት በቲ ሓደጋ ዝኾነ ዓይነት ጉድኣት በጽሓ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0340",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym that fits the context of an accident."
+ },
+ {
+  "id": "dev-0341",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ብዛዕባ ናይ ዓለም ኩነታት ገንዘብ እንዛረብ ዛፓትሮ “እቲ ናይ ፋይናንስ ስርዓት ዋና ኣካል ናይቲ ኢኮኖሚ ኣይኮነን ክብል ይቅፅል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0341",
+  "edit_type": "antonym",
+  "changed_from": "ዋና",
+  "changed_to": "ንኡስ",
+  "flipped": "ብዛዕባ ናይ ዓለም ኩነታት ገንዘብ እንዛረብ ዛፓትሮ “እቲ ናይ ፋይናንስ ስርዓት ንኡስ ኣካል ናይቲ ኢኮኖሚ እዩ ክብል ይቅፅል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0342",
+  "edit_type": "negation",
+  "changed_from": "ይመስለኒ",
+  "changed_to": "ኣይመስለንን",
+  "flipped": "ኣብትን ዝሓለፋ ክልተ ኣዋርሕ ኣዝዩ ከፊኡ ዝተርኣየ ንሓደ ዓመት ዝጸንሐ ቁጠባዊ ቅልውላው ዘለና ኮይኑ ሐዚ ግን እተን ናይ ቁጠባ ዕዳጋታት ክሓውያ ዝጀመራ ኣይመስለንን።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0342",
+  "edit_type": "antonym",
+  "changed_from": "ክሓውያ",
+  "changed_to": "ክኸፍኣ",
+  "flipped": "ኣብትን ዝሓለፋ ክልተ ኣዋርሕ ኣዝዩ ከፊኡ ዝተርኣየ ንሓደ ዓመት ዝጸንሐ ቁጠባዊ ቅልውላው ዘለና ኮይኑ ሐዚ ግን እተን ናይ ቁጠባ ዕዳጋታት ክኸፍኣ ዝጀመራ ይመስለኒ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0342",
+  "edit_type": "number",
+  "changed_from": "ክልተ",
+  "changed_to": "ሰለስተ",
+  "flipped": "ኣብትን ዝሓለፋ ሰለስተ ኣዋርሕ ኣዝዩ ከፊኡ ዝተርኣየ ንሓደ ዓመት ዝጸንሐ ቁጠባዊ ቅልውላው ዘለና ኮይኑ ሐዚ ግን እተን ናይ ቁጠባ ዕዳጋታት ክሓውያ ዝጀመራ ይመስለኒ።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0343",
+  "edit_type": "negation",
+  "changed_from": "ገሊጹ",
+  "changed_to": "ኣይገለጸን",
+  "flipped": "ኔክድ ዜና ኣብቲ ዝሓለፈ ሰሙን፡ ሰለስተ ሓደሽቲ ፈነወታት ብምውሳኽ፡ ኣብ ናይ ዜናታት ጸብጻብ ዘለዎ ዓለምለኻዊ ናይ ቋንቋ ሸፋን ከምዝውስኽ ኣይገለጸን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0343",
+  "edit_type": "antonym",
+  "changed_from": "ዓለምለኻዊ",
+  "changed_to": "ከባብያዊ",
+  "flipped": "ኔክድ ዜና ኣብቲ ዝሓለፈ ሰሙን፡ ሰለስተ ሓደሽቲ ፈነወታት ብምውሳኽ፡ ኣብ ናይ ዜናታት ጸብጻብ ዘለዎ ከባብያዊ ናይ ቋንቋ ሸፋን ከምዝውስኽ ገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0343",
+  "edit_type": "number",
+  "changed_from": "ሰለስተ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ኔክድ ዜና ኣብቲ ዝሓለፈ ሰሙን፡ ሓሙሽተ ሓደሽቲ ፈነወታት ብምውሳኽ፡ ኣብ ናይ ዜናታት ጸብጻብ ዘለዎ ዓለምለኻዊ ናይ ቋንቋ ሸፋን ከምዝውስኽ ገሊጹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0344",
+  "edit_type": "negation",
+  "changed_from": "ዝህብ",
+  "changed_to": "ዘይህብ",
+  "flipped": "ዓለምለኻዊ ውድብ ብእንግሊዝኛን ብጃፓንኛን ጸብጻብ ስለ ዘይህብ ንተሌቪዥን፣ ንመርበብን ንሞባይልን ዝኸውን መደባት ስጳንኛ፣ ጣልያንኛን ኮርያኛን የዳሉ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0344",
+  "edit_type": "antonym",
+  "changed_from": "ዝህብ",
+  "changed_to": "ዝቕበል",
+  "flipped": "ዓለምለኻዊ ውድብ ብእንግሊዝኛን ብጃፓንኛን ጸብጻብ ስለ ዝቕበል ንተሌቪዥን፣ ንመርበብን ንሞባይልን ዝኸውን መደባት ስጳንኛ፣ ጣልያንኛን ኮርያኛን የዳሉ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0345",
+  "edit_type": "negation",
+  "changed_from": "ረኣኹ",
+  "changed_to": "ኣይረኣኹን",
+  "flipped": "ዕድለይ ኮይኑ ንዓይ ምንም ዝበፀሓኒ ነገር የለን፤ ኮይኑ ግና ሰባት ምእንቲ ኽወጹ ኢሎም መስኮታት ኽሰብሩ ክፍትኑ ኸለዉ ዘስካሕኽሕ ትርኢት ኣይረኣኹን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0345",
+  "edit_type": "antonym",
+  "changed_from": "ኽወጹ",
+  "changed_to": "ኽኣትዉ",
+  "flipped": "ዕድለይ ኮይኑ ንዓይ ምንም ዝበፀሓኒ ነገር የለን፤ ኮይኑ ግና ሰባት ምእንቲ ኽኣትዉ ኢሎም መስኮታት ኽሰብሩ ክፍትኑ ኸለዉ ዘስካሕኽሕ ትርኢት ረኣኹ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0346",
+  "edit_type": "negation",
+  "changed_from": "ኣይስበሩን",
+  "changed_to": "ይስበሩ",
+  "flipped": "ሰባት ነቶም መቐመጥታት ብወንበር ይወቕዑዎም እኳ እንተነበሩ እቶም መስኮታት ግን ይስበሩ ነይሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0346",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym that produces a coherent sentence."
+ },
+ {
+  "id": "dev-0347",
+  "edit_type": "negation",
+  "changed_from": "ጀሚሮም",
+  "changed_to": "ኣይጀመሩን",
+  "flipped": "“ኣብ መወዳእታ ካብቶም መሳዂቲ ሓደ ተሰይሩ፣ ንሶም ድማ ብመስኮት ምውጽእ ኣይጀመሩን፣” ክብል ብህይወት ዝተረፈ ፍራንሲዜክ ኮዋል ሓቢሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0347",
+  "edit_type": "antonym",
+  "changed_from": "መወዳእታ",
+  "changed_to": "መጀመርታ",
+  "flipped": "“ኣብ መጀመርታ ካብቶም መሳዂቲ ሓደ ተሰይሩ፣ ንሶም ድማ ብመስኮት ምውጽእ ጀሚሮም፣” ክብል ብህይወት ዝተረፈ ፍራንሲዜክ ኮዋል ሓቢሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0347",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Changing 'ሓደ' (one) to a plural number requires changing the singular verb 'ተሰይሩ' to plural for grammatical agreement."
+ },
+ {
+  "id": "dev-0348",
+  "edit_type": "negation",
+  "changed_from": "ይህቡ",
+  "changed_to": "ኣይህቡን",
+  "flipped": "ከዋኽብቲ ናይ ሃይድሮጅን ኣተማት ዝኸበደ ባእታ ንምፍጣር ነኒ ባዕሎም ኣብ ዝወሃዱሉ ግዜ ብዝፍጠር ጸዓት ብርሃንን ሙቐት ኣይህቡን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0348",
+  "edit_type": "antonym",
+  "changed_from": "ዝኸበደ",
+  "changed_to": "ዝቐለለ",
+  "flipped": "ከዋኽብቲ ናይ ሃይድሮጅን ኣተማት ዝቐለለ ባእታ ንምፍጣር ነኒ ባዕሎም ኣብ ዝወሃዱሉ ግዜ ብዝፍጠር ጸዓት ብርሃንን ሙቐት ይህቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0349",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ሳይንስትታት ብተመሳሳሊ መንገዲ ሓይሊ ከመንጭዉ ዝኽእል መልሰ ገባሪ ንምፍጣር እናሰርሑ ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0349",
+  "edit_type": "antonym",
+  "changed_from": "ብተመሳሳሊ",
+  "changed_to": "ብዝተፈልየ",
+  "flipped": "ሳይንስትታት ብዝተፈልየ መንገዲ ሓይሊ ከመንጭዉ ዝኽእል መልሰ ገባሪ ንምፍጣር እናሰርሑ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0350",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ይኹን እምበር እዚ ንምፍታሕ ኣዝዩ ኸቢድ ጸገም ኣይኮነን፣ ጠቐምቲ ናይ ሓወስቲ መብላዕልዒ መሳርሒታት ክህነጹ ቅድሚ ምርኣይና ኽዓ ብዙሕ ዓመታት እዩ ዝወስድ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0350",
+  "edit_type": "antonym",
+  "changed_from": "ኸቢድ",
+  "changed_to": "ቀሊል",
+  "flipped": "ይኹን እምበር እዚ ንምፍታሕ ኣዝዩ ቀሊል ጸገም እዩ፣ ጠቐምቲ ናይ ሓወስቲ መብላዕልዒ መሳርሒታት ክህነጹ ቅድሚ ምርኣይና ኽዓ ብዙሕ ዓመታት እዩ ዝወስድ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0351",
+  "edit_type": "negation",
+  "changed_from": "ይንሳፈፍ",
+  "changed_to": "ኣይንሳፈፍን",
+  "flipped": "እቲ ኻብ ኣቻዮ እተሰርሐ መርፍእ ብምኽንያት ጽፍሒ ውጥረት ኣብ ልዕሊ እቲ ማይ ኣይንሳፈፍን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0351",
+  "edit_type": "antonym",
+  "changed_from": "ልዕሊ",
+  "changed_to": "ትሕቲ",
+  "flipped": "እቲ ኻብ ኣቻዮ እተሰርሐ መርፍእ ብምኽንያት ጽፍሒ ውጥረት ኣብ ትሕቲ እቲ ማይ ይንሳፈፍ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0352",
+  "edit_type": "negation",
+  "changed_from": "ይፍጠር",
+  "changed_to": "ኣይፍጠርን",
+  "flipped": "እቲ ኣብ ጽፍሒ ማይ ዚርከብ ሞለክዩላት ማይ ካብቲ ኣብ ልዕሊኡ ዘሎ ሞለክዩላት ኣየር ንላዕሊ ንሓድሕዱ ስለ ዚሰሓብ ኣብ ጽፍሒ ውጥረት ኣይፍጠርን እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0352",
+  "edit_type": "antonym",
+  "changed_from": "ንላዕሊ",
+  "changed_to": "ንታሕቲ",
+  "flipped": "እቲ ኣብ ጽፍሒ ማይ ዚርከብ ሞለክዩላት ማይ ካብቲ ኣብ ልዕሊኡ ዘሎ ሞለክዩላት ኣየር ንታሕቲ ንሓድሕዱ ስለ ዚሰሓብ ኣብ ጽፍሒ ውጥረት ይፍጠር እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0353",
+  "edit_type": "negation",
+  "changed_from": "ዘይርአ",
+  "changed_to": "ዚርአ",
+  "flipped": "ሞለክዩላት ማይ ከም መርፍእ ዝኣመሰለ ነገራት ኣብ ልዕሊ እቲ ማይ ንኺንሳፈፍ ዜኽእሎ ዚርአ ቘርበት ኣብ ዝባን እቲ ማይ ይገብሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0353",
+  "edit_type": "antonym",
+  "changed_from": "ልዕሊ",
+  "changed_to": "ትሕቲ",
+  "flipped": "ሞለክዩላት ማይ ከም መርፍእ ዝኣመሰለ ነገራት ኣብ ትሕቲ እቲ ማይ ንኺንሳፈፍ ዜኽእሎ ዘይርአ ቘርበት ኣብ ዝባን እቲ ማይ ይገብሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0354",
+  "edit_type": "negation",
+  "changed_from": "ዘለዎ",
+  "changed_to": "ዘይብሉ",
+  "flipped": "እቲ ኣብዚ ግዜና ኣብ በረድ ሸታሕታሕ እናበለ ዚጐዓዝ ብልሒ ኣብ መንጎኡ ሃጓፍ ዘይብሉ ኽልተ ጫፍ ኣለዎ። እቲ ኽልተ ጫፍ ዋላ እውን ቀኒኑ እንተ ዀነ ነቲ በረድ ብዝሓሸ መገዲ ንኽንርድኦ የኽእለና ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0354",
+  "edit_type": "antonym",
+  "changed_from": "ቀኒኑ",
+  "changed_to": "ቀኒዑ",
+  "flipped": "እቲ ኣብዚ ግዜና ኣብ በረድ ሸታሕታሕ እናበለ ዚጐዓዝ ብልሒ ኣብ መንጎኡ ሃጓፍ ዘለዎ ኽልተ ጫፍ ኣለዎ። እቲ ኽልተ ጫፍ ዋላ እውን ቀኒዑ እንተ ዀነ ነቲ በረድ ብዝሓሸ መገዲ ንኽንርድኦ የኽእለና ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0354",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The number 'ኽልተ' (two) appears twice referring to the same edges; changing only one creates a contradiction between the two sentences."
+ },
+ {
+  "id": "dev-0355",
+  "edit_type": "negation",
+  "changed_from": "ይጥወ",
+  "changed_to": "ኣይጥወን",
+  "flipped": "ታሕተዋይ ክፋል እቲ ብልሒ ቝሩብ ስለ እተጠዋወየ እቲ ብልሒ ናብ ሓደ ሸነኽ ወይ ናብቲ ኻልእ ሸነኽ ኪዘውር ከሎ እቲ ምስ በረድ ዚራኸብ ጫፍ እውን ኣይጥወን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0355",
+  "edit_type": "antonym",
+  "changed_from": "ታሕተዋይ",
+  "changed_to": "ላዕለዋይ",
+  "flipped": "ላዕለዋይ ክፋል እቲ ብልሒ ቝሩብ ስለ እተጠዋወየ እቲ ብልሒ ናብ ሓደ ሸነኽ ወይ ናብቲ ኻልእ ሸነኽ ኪዘውር ከሎ እቲ ምስ በረድ ዚራኸብ ጫፍ እውን ይጥወ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0355",
+  "edit_type": "number",
+  "changed_from": "ቝሩብ",
+  "changed_to": "ብዙሕ",
+  "flipped": "ታሕተዋይ ክፋል እቲ ብልሒ ብዙሕ ስለ እተጠዋወየ እቲ ብልሒ ናብ ሓደ ሸነኽ ወይ ናብቲ ኻልእ ሸነኽ ኪዘውር ከሎ እቲ ምስ በረድ ዚራኸብ ጫፍ እውን ይጥወ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0356",
+  "edit_type": "negation",
+  "changed_from": "ይዘውር",
+  "changed_to": "ኣይዘውርን",
+  "flipped": "እዚ ኸኣ ነቲ ቐስ እናበለ ኸም ዚዘውር ይገብሮ። እቲ ቐስ እናበለ ናብ የማን እንተ ቐኒኑ እቲ ቐስ እናበለ ዚጐዪ ሰብ ናብ የማን ኣይዘውርን ፣ እቲ ሸታሕታሕታሕ እናበለ ናብ ጸጋም ይዘውር ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0356",
+  "edit_type": "antonym",
+  "changed_from": "የማን",
+  "changed_to": "ጸጋም",
+  "flipped": "እዚ ኸኣ ነቲ ቐስ እናበለ ኸም ዚዘውር ይገብሮ። እቲ ቐስ እናበለ ናብ የማን እንተ ቐኒኑ እቲ ቐስ እናበለ ዚጐዪ ሰብ ናብ ጸጋም ይዘውር ፣ እቲ ሸታሕታሕታሕ እናበለ ናብ ጸጋም ይዘውር ።",
+  "note": ""
+ }
+]

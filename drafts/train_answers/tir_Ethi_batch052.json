@@ -1,0 +1,298 @@
+[
+ {
+  "id": "dev-0867",
+  "edit_type": "negation",
+  "changed_from": "ይክእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "ብዙሕ ምርግጋእ ዘለዎም ፣ ተኽእሎ ዘለዎም ተጉዓዝቲ ኣብ ምዕባይ ኣብ ዘሎ ናይ ዓለም ጉዕዞ ሓዲሽነት ተበለጹ ፣ ብዙሕ ንኣሽቱ ባህላዊ መስተካከሊ ብቕልጡፍ ክውሰኩ ኣይክእሉን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0867",
+  "edit_type": "antonym",
+  "changed_from": "ንኣሽቱ",
+  "changed_to": "ዓበይቲ",
+  "flipped": "ብዙሕ ምርግጋእ ዘለዎም ፣ ተኽእሎ ዘለዎም ተጉዓዝቲ ኣብ ምዕባይ ኣብ ዘሎ ናይ ዓለም ጉዕዞ ሓዲሽነት ተበለጹ ፣ ብዙሕ ዓበይቲ ባህላዊ መስተካከሊ ብቕልጡፍ ክውሰኩ ይክእሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0868",
+  "edit_type": "negation",
+  "changed_from": "ዝሓለወ",
+  "changed_to": "ዘይሓለወ",
+  "flipped": "ብፍላይ ኣብ መጀመርያ መዓልትኩም ምዝንጋዕ ብምዕራብ ስታይል ከምኡውን ደረጅኡ ዘይሓለወ ሆቴላት ፣ ፅቡቅ መግቢ ብምክያድ ገንዘብ ብ ደንቢ ብምውፃእ ናይ ምዕራባውያን መንገዲ ምዝንናይ ይሓስቡ ንምልማድ እቲ ከባቢ ይህግዝ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0868",
+  "edit_type": "antonym",
+  "changed_from": "መጀመርያ",
+  "changed_to": "መወዳእታ",
+  "flipped": "ብፍላይ ኣብ መወዳእታ መዓልትኩም ምዝንጋዕ ብምዕራብ ስታይል ከምኡውን ደረጅኡ ዝሓለወ ሆቴላት ፣ ፅቡቅ መግቢ ብምክያድ ገንዘብ ብ ደንቢ ብምውፃእ ናይ ምዕራባውያን መንገዲ ምዝንናይ ይሓስቡ ንምልማድ እቲ ከባቢ ይህግዝ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0869",
+  "edit_type": "negation",
+  "changed_from": "ከይትድቅስ",
+  "changed_to": "ደቅስ",
+  "flipped": "ናይ ኣከባቢ እንስሳ ኣብ ዘይትፈልጦ ከባቢታት ኣብ መሬት ኣብ ፍርናሽ ወይ ከኣ መንጸፍ ደቅስ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0869",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural non-negated antonym that fits the context."
+ },
+ {
+  "id": "dev-0870",
+  "edit_type": "negation",
+  "changed_from": "ኣምጽእ",
+  "changed_to": "ኣይተምጽእ",
+  "flipped": "እንተደኣ ኣብ ካምፕ ክትጸንሕ ደሊኻ ፡ ካብ ተመን፡ ዕንቅርቢትን ካልኦትን ክከላኸለልካ ዝኽእል ናይ ካምፕ ጃኬት ወይ ኣብ ኣእዋም ዝእሰር መደቀሲ ዓራት ኣይተምጽእ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0870",
+  "edit_type": "antonym",
+  "changed_from": "ደሊኻ",
+  "changed_to": "ኣቢኻ",
+  "flipped": "እንተደኣ ኣብ ካምፕ ክትጸንሕ ኣቢኻ ፡ ካብ ተመን፡ ዕንቅርቢትን ካልኦትን ክከላኸለልካ ዝኽእል ናይ ካምፕ ጃኬት ወይ ኣብ ኣእዋም ዝእሰር መደቀሲ ዓራት ኣምጽእ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0871",
+  "edit_type": "negation",
+  "changed_from": "ይምልኡዎ",
+  "changed_to": "ኣይምልኡዎ",
+  "flipped": "አብ እዋን ንጉሆ ገዛኹም ብጽቡቕ ቡናን አብ እዋን ምሸት ድማ ብዝተወሰኑ መዘናግዒ ኮሞሜል ሻሂ ኣይምልኡዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0871",
+  "edit_type": "antonym",
+  "changed_from": "ብጽቡቕ",
+  "changed_to": "ብሕማቕ",
+  "flipped": "አብ እዋን ንጉሆ ገዛኹም ብሕማቕ ቡናን አብ እዋን ምሸት ድማ ብዝተወሰኑ መዘናግዒ ኮሞሜል ሻሂ ይምልኡዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0872",
+  "edit_type": "negation",
+  "changed_from": "ይሕግዝ",
+  "changed_to": "ኣይሕግዝን",
+  "flipped": "ኣብ ገዛ እንትትዘናጋዕ ወይ በዓል ከተክብር ከለካ ዓርስኻ ንምንክብኻብ ግዘ ይህልወካን ከምኡ እዉን ዝተወሰነ ደቃይቅ ወሲድካ ሓድሽ ነገር ክትሰርሕ ኣይሕግዝን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0872",
+  "edit_type": "antonym",
+  "changed_from": "ገዛ",
+  "changed_to": "ደገ",
+  "flipped": "ኣብ ደገ እንትትዘናጋዕ ወይ በዓል ከተክብር ከለካ ዓርስኻ ንምንክብኻብ ግዘ ይህልወካን ከምኡ እዉን ዝተወሰነ ደቃይቅ ወሲድካ ሓድሽ ነገር ክትሰርሕ ይሕግዝ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0873",
+  "edit_type": "negation",
+  "changed_from": "እንተለካ",
+  "changed_to": "እንተዘይብልካ",
+  "flipped": "ሓድሽ ነገር ናይ ምስትምቓር ዝያዳ ድሌት እንተዘይብልካ፣ ገለ ስሙዚስ ጥሒንካ ወይ ሓዋዊስካ ንምስራሕ ነቲ ዕድል ተጠቀመሉ፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0873",
+  "edit_type": "antonym",
+  "changed_from": "ዝያዳ",
+  "changed_to": "ዝወሓደ",
+  "flipped": "ሓድሽ ነገር ናይ ምስትምቓር ዝወሓደ ድሌት እንተለካ፣ ገለ ስሙዚስ ጥሒንካ ወይ ሓዋዊስካ ንምስራሕ ነቲ ዕድል ተጠቀመሉ፡",
+  "note": ""
+ },
+ {
+  "id": "dev-0874",
+  "edit_type": "negation",
+  "changed_from": "ክረኽቡ",
+  "changed_to": "ከይረኽቡ",
+  "flipped": "ምናልባት ናብ ናይ ዕለታዊ ስርሖም እንትምለሱ ቁርስ ክሰርሕሉ ዝኽእሉ ቀሊል መስተ ኣሰራርሓ ከይረኽቡ ይኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0874",
+  "edit_type": "antonym",
+  "changed_from": "ቀሊል",
+  "changed_to": "ከቢድ",
+  "flipped": "ምናልባት ናብ ናይ ዕለታዊ ስርሖም እንትምለሱ ቁርስ ክሰርሕሉ ዝኽእሉ ከቢድ መስተ ኣሰራርሓ ክረኽቡ ይኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0875",
+  "edit_type": "negation",
+  "changed_from": "ዘይተዘውትሮም",
+  "changed_to": "እተዘውትሮም",
+  "flipped": "እንድሕር ደኣ መስተ ኣብ ዝበዝሐላ ከተማ ትነብር ኮይንካ፣ ብዙሕ ግዜ ናብ እተዘውትሮም እንዳ መስተታት ኪድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0875",
+  "edit_type": "antonym",
+  "changed_from": "ዝበዝሐላ",
+  "changed_to": "ዝወሓደላ",
+  "flipped": "እንድሕር ደኣ መስተ ኣብ ዝወሓደላ ከተማ ትነብር ኮይንካ፣ ብዙሕ ግዜ ናብ ዘይተዘውትሮም እንዳ መስተታት ኪድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0876",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎም",
+  "changed_to": "የብሎምን",
+  "flipped": "ናይ ሕክምና ቃላት ንዘይፈልጡ ሰባት ጎዳእቲን ተመሓላለፍቲንቃላት ዝተፈላለዩ ትርጉም የብሎምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0876",
+  "edit_type": "antonym",
+  "changed_from": "ዝተፈላለዩ",
+  "changed_to": "ተመሳሳሊ",
+  "flipped": "ናይ ሕክምና ቃላት ንዘይፈልጡ ሰባት ጎዳእቲን ተመሓላለፍቲንቃላት ተመሳሳሊ ትርጉም ኣለዎም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0877",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ተሓላላፊ ለበዳ ሕማም ከም ቫይረስ፣ ባክቴርያ፣ ፋንጋይ ወይ ድማ ካልኦት ፓራሳይት ዝማሓላለፍ ታሃዋሲያን ዝላዓል ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0877",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural non-negated lexical antonym that fits the sentence grammatically and meaningfully."
+ },
+ {
+  "id": "dev-0877",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Tigrinya sentence contains no number, quantity, or unit."
+ },
+ {
+  "id": "dev-0878",
+  "edit_type": "negation",
+  "changed_from": "ዝተሓላለፍ",
+  "changed_to": "ዘይተሓላለፍ",
+  "flipped": "ተመሓላላፊ ሕማም ብሕማም ብተታሕዘ ሰብ ኣከባቢ ብምንባሩ ብቐሊል ዘይተሓላለፍ ሕማም እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0878",
+  "edit_type": "antonym",
+  "changed_from": "ብቐሊል",
+  "changed_to": "ብሽግር",
+  "flipped": "ተመሓላላፊ ሕማም ብሕማም ብተታሕዘ ሰብ ኣከባቢ ብምንባሩ ብሽግር ዝተሓላለፍ ሕማም እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0879",
+  "edit_type": "negation",
+  "changed_from": "ንኽግበረሎም",
+  "changed_to": "ንኸይግበረሎም",
+  "flipped": "ብዙሓት መንግስቲታት ናብታ ሃገር ዝኣትው በፃሕቲን ዝወፁን ነበርቲን ናይ ብዙሓት ሕማማት ክትባት ንኸይግበረሎም እዩ ዝደሊ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0879",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሓት",
+  "changed_to": "ውሑዳት",
+  "flipped": "ውሑዳት መንግስቲታት ናብታ ሃገር ዝኣትው በፃሕቲን ዝወፁን ነበርቲን ናይ ብዙሓት ሕማማት ክትባት ንኽግበረሎም እዩ ዝደሊ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0880",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "እዞም ረቛሒታት ምስ እቲ ተጉዓዚ ዝኸደሎኦም ወይ ድማ ክኸዶም ዝሓሰቦም ሃገራት ብምምርኳስ ክፈላለዩ ኣይክእሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0880",
+  "edit_type": "antonym",
+  "changed_from": "ክፈላለዩ",
+  "changed_to": "ክመሳሰሉ",
+  "flipped": "እዞም ረቛሒታት ምስ እቲ ተጉዓዚ ዝኸደሎኦም ወይ ድማ ክኸዶም ዝሓሰቦም ሃገራት ብምምርኳስ ክመሳሰሉ ይኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0881",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ካብ ቻርሎት ሰሜን ካሮላይና ጠንካራ ንጥብታት እቲ ሓደ ንቤተሰባት ልዑል ፅባቀ ዘለዎም መማረጽታት ዝተረፍ ምዃኑ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0881",
+  "edit_type": "antonym",
+  "changed_from": "ልዑል",
+  "changed_to": "ትሑት",
+  "flipped": "ካብ ቻርሎት ሰሜን ካሮላይና ጠንካራ ንጥብታት እቲ ሓደ ንቤተሰባት ትሑት ፅባቀ ዘለዎም መማረጽታት ዝተረፍ ምዃኑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0881",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ካልኣይ",
+  "flipped": "ካብ ቻርሎት ሰሜን ካሮላይና ጠንካራ ንጥብታት እቲ ካልኣይ ንቤተሰባት ልዑል ፅባቀ ዘለዎም መማረጽታት ዝተረፍ ምዃኑ እዩ።",
+  "note": "Changed 'one' to 'second' to preserve singular agreement with the single listed point."
+ },
+ {
+  "id": "dev-0882",
+  "edit_type": "negation",
+  "changed_from": "ይረክብዋ",
+  "changed_to": "ኣይረክብዋን",
+  "flipped": "ካብ ካሊእ ቦታ ዝመፁ ነበርቲ ብዙሕ ግዜ ንምምፅኦም ምኽንያት ብዘመድ ምኽንያት እዩ፣ ባብዝሓ ጎብነይቲ ምስ ቆሊዑ ኮይኖም ንምጉብናይ ምችው ኮይና ኣይረክብዋን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0882",
+  "edit_type": "antonym",
+  "changed_from": "ምችው",
+  "changed_to": "ኣሸጋሪት",
+  "flipped": "ካብ ካሊእ ቦታ ዝመፁ ነበርቲ ብዙሕ ግዜ ንምምፅኦም ምኽንያት ብዘመድ ምኽንያት እዩ፣ ባብዝሓ ጎብነይቲ ምስ ቆሊዑ ኮይኖም ንምጉብናይ ኣሸጋሪት ኮይና ይረክብዋ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0883",
+  "edit_type": "negation",
+  "changed_from": "ኣርእዩ",
+  "changed_to": "ኣየርኣየን",
+  "flipped": "ኣብ ዝሓለፉ 20 ዓመታት፣ እቲ ብዝሒ ናይ ንህጻናት ዝሰማማዕ ኣማራጺ ኣብ ኣፕታውን ሻርለት ብዕጽፊታት ዕቤት ኣየርኣየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0883",
+  "edit_type": "antonym",
+  "changed_from": "ዕቤት",
+  "changed_to": "ቁልቁለት",
+  "flipped": "ኣብ ዝሓለፉ 20 ዓመታት፣ እቲ ብዝሒ ናይ ንህጻናት ዝሰማማዕ ኣማራጺ ኣብ ኣፕታውን ሻርለት ብዕጽፊታት ቁልቁለት ኣርእዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0883",
+  "edit_type": "number",
+  "changed_from": "20",
+  "changed_to": "5",
+  "flipped": "ኣብ ዝሓለፉ 5 ዓመታት፣ እቲ ብዝሒ ናይ ንህጻናት ዝሰማማዕ ኣማራጺ ኣብ ኣፕታውን ሻርለት ብዕጽፊታት ዕቤት ኣርእዩ።",
+  "note": ""
+ }
+]

@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0136",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا تفرز الطحالب سماً عصبياً يمكنه شل الأعصاب في البشر والأسماك.",
+  "note": ""
+ },
+ {
+  "id": "dev-0136",
+  "edit_type": "antonym",
+  "changed_from": "تفرز",
+  "changed_to": "تمتص",
+  "flipped": "تمتص الطحالب سماً عصبياً يمكنه شل الأعصاب في البشر والأسماك.",
+  "note": ""
+ },
+ {
+  "id": "dev-0137",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "كثيراً ما لا يموت السمك بسبب التركز العالي للسموم في المياه.",
+  "note": ""
+ },
+ {
+  "id": "dev-0137",
+  "edit_type": "antonym",
+  "changed_from": "العالي",
+  "changed_to": "المنخفض",
+  "flipped": "كثيراً ما يموت السمك بسبب التركز المنخفض للسموم في المياه.",
+  "note": ""
+ },
+ {
+  "id": "dev-0138",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "قد لا يتأثر الإنسان باستنشاق المياه المتأثرة التي وصلت للهواء بواسطة الرياح والأمواج.",
+  "note": ""
+ },
+ {
+  "id": "dev-0138",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural lexical antonym that fits the context without using negation."
+ },
+ {
+  "id": "dev-0139",
+  "edit_type": "negation",
+  "changed_from": "بلغ",
+  "changed_to": "لم يبلغ",
+  "flipped": "لم يبلغ الإعصار المداري جونو - الذي سمي على اسم كيس أوراق النخيل بلغة جزر المالديف - في ذروته رياحاً متواصلة بسرعة 240 كيلومتراً في الساعة (149 ميلاً في الساعة).",
+  "note": ""
+ },
+ {
+  "id": "dev-0139",
+  "edit_type": "antonym",
+  "changed_from": "متواصلة",
+  "changed_to": "متقطعة",
+  "flipped": "بلغ الإعصار المداري جونو - الذي سمي على اسم كيس أوراق النخيل بلغة جزر المالديف - في ذروته رياحاً متقطعة بسرعة 240 كيلومتراً في الساعة (149 ميلاً في الساعة).",
+  "note": ""
+ },
+ {
+  "id": "dev-0139",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The wind speed is stated in two equivalent units (240 km/h and 149 mph); changing only one number creates an internal contradiction, while changing both would require two edits."
+ },
+ {
+  "id": "dev-0140",
+  "edit_type": "negation",
+  "changed_from": "أن",
+  "changed_to": "ألا",
+  "flipped": "بحلول وقت مبكر من اليوم، كانت سرعة الرياح حوالي 83 كم/ساعة، وكان من المتوقع ألا تستمر في الضعف.",
+  "note": ""
+ },
+ {
+  "id": "dev-0140",
+  "edit_type": "antonym",
+  "changed_from": "الضعف",
+  "changed_to": "الاشتداد",
+  "flipped": "بحلول وقت مبكر من اليوم، كانت سرعة الرياح حوالي 83 كم/ساعة، وكان من المتوقع أن تستمر في الاشتداد.",
+  "note": ""
+ },
+ {
+  "id": "dev-0140",
+  "edit_type": "number",
+  "changed_from": "83",
+  "changed_to": "45",
+  "flipped": "بحلول وقت مبكر من اليوم، كانت سرعة الرياح حوالي 45 كم/ساعة، وكان من المتوقع أن تستمر في الضعف.",
+  "note": ""
+ },
+ {
+  "id": "dev-0141",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "في يوم الأربعاء قام اتحاد الولايات المتحدة الوطني لكرة السلة (إن بي إيه) بتعليق موسم كرة السلة للمحترفين الخاص به وذلك بسبب مخاوفٍ لا تتعلق بكوفيد-19.",
+  "note": ""
+ },
+ {
+  "id": "dev-0141",
+  "edit_type": "antonym",
+  "changed_from": "بتعليق",
+  "changed_to": "باستئناف",
+  "flipped": "في يوم الأربعاء قام اتحاد الولايات المتحدة الوطني لكرة السلة (إن بي إيه) باستئناف موسم كرة السلة للمحترفين الخاص به وذلك بسبب مخاوفٍ تتعلق بكوفيد-19.",
+  "note": ""
+ },
+ {
+  "id": "dev-0141",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number in the sentence is part of the disease name 'كوفيد-19' (COVID-19) and cannot be changed naturally."
+ },
+ {
+  "id": "dev-0142",
+  "edit_type": "negation",
+  "changed_from": "جاء",
+  "changed_to": "لم يأتِ",
+  "flipped": "لم يأتِ قرار رابطة الوطنية لكرة السلة في أعقاب اختبار لاعب يوتا جاز إيجابياً لفيروس كوفيد-19.",
+  "note": ""
+ },
+ {
+  "id": "dev-0142",
+  "edit_type": "antonym",
+  "changed_from": "إيجابياً",
+  "changed_to": "سلبياً",
+  "flipped": "جاء قرار رابطة الوطنية لكرة السلة في أعقاب اختبار لاعب يوتا جاز سلبياً لفيروس كوفيد-19.",
+  "note": ""
+ },
+ {
+  "id": "dev-0142",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number in the sentence is part of the virus name 'كوفيد-19' (COVID-19) and cannot be changed naturally."
+ },
+ {
+  "id": "dev-0143",
+  "edit_type": "negation",
+  "changed_from": "وقع",
+  "changed_to": "لم يقع",
+  "flipped": "\"يعني الاستناد إلى هذه الحفرية أن الانشقاق لم يقع مبكرًا للغاية عما كان متوقعًا استنادًا إلى الدليل الجزيئي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0143",
+  "edit_type": "antonym",
+  "changed_from": "مبكرًا",
+  "changed_to": "متأخرًا",
+  "flipped": "\"يعني الاستناد إلى هذه الحفرية أن الانشقاق وقع متأخرًا للغاية عما كان متوقعًا استنادًا إلى الدليل الجزيئي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0144",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "عدم",
+  "flipped": "قال الباحث في خدمة أبحاث \"ريفت فالي\" في إثيوبيا والمؤلف الشريك في الدراسة، \"برهان أسفاو\":-\"يعني ذلك أنه يجب عدم إعادة كل شيء كما كان\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0144",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural lexical antonym that fits the context without altering proper names or sounding forced."
+ },
+ {
+  "id": "dev-0145",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "كانت شركة \"إيه أو إل\"، حتّى الآن، غير قادرة على تحريك وتطوير سوق الرسائل الفورية على وتيرتها الخاصة، نظراً لاستخدامها على نطاقٍ واسعٍ داخلَ الولايات المتحدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0145",
+  "edit_type": "antonym",
+  "changed_from": "داخلَ",
+  "changed_to": "خارجَ",
+  "flipped": "كانت شركة \"إيه أو إل\"، حتّى الآن، قادرة على تحريك وتطوير سوق الرسائل الفورية على وتيرتها الخاصة، نظراً لاستخدامها على نطاقٍ واسعٍ خارجَ الولايات المتحدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0146",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "مع وجود هذا الترتيب، ربما لا تنتهي هذه الحرية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0146",
+  "edit_type": "antonym",
+  "changed_from": "تنتهي",
+  "changed_to": "تبدأ",
+  "flipped": "مع وجود هذا الترتيب، ربما تبدأ هذه الحرية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0147",
+  "edit_type": "negation",
+  "changed_from": "ستنافس",
+  "changed_to": "لن تنافس",
+  "flipped": "عدد مستخدمي موقع ياهو! و خدمات مايكروسوفت مجتمعة لن تنافس إيه أو إل في عدد العملاء.",
+  "note": ""
+ },
+ {
+  "id": "dev-0147",
+  "edit_type": "antonym",
+  "changed_from": "مجتمعة",
+  "changed_to": "منفردة",
+  "flipped": "عدد مستخدمي موقع ياهو! و خدمات مايكروسوفت منفردة ستنافس إيه أو إل في عدد العملاء.",
+  "note": ""
+ },
+ {
+  "id": "dev-0148",
+  "edit_type": "negation",
+  "changed_from": "تلقت",
+  "changed_to": "لم تتلقَ",
+  "flipped": "تم تأميم بنك روك الشمالي في عام 2008 بعد الإعلان عن أن الشركة لم تتلقَ دعماً طارئاً من حكومة المملكة المتحدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0148",
+  "edit_type": "antonym",
+  "changed_from": "بعد",
+  "changed_to": "قبل",
+  "flipped": "تم تأميم بنك روك الشمالي في عام 2008 قبل الإعلان عن أن الشركة تلقت دعماً طارئاً من حكومة المملكة المتحدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0148",
+  "edit_type": "number",
+  "changed_from": "2008",
+  "changed_to": "2006",
+  "flipped": "تم تأميم بنك روك الشمالي في عام 2006 بعد الإعلان عن أن الشركة تلقت دعماً طارئاً من حكومة المملكة المتحدة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0149",
+  "edit_type": "negation",
+  "changed_from": "وكان",
+  "changed_to": "ولم يكن",
+  "flipped": "ولم يكن بنك نورثرن روك قد طلب الدعم بسبب تعرضه لأزمة الرهن العقاري الثانوي في عام 2007.",
+  "note": ""
+ },
+ {
+  "id": "dev-0149",
+  "edit_type": "antonym",
+  "changed_from": "طلب",
+  "changed_to": "رفض",
+  "flipped": "وكان بنك نورثرن روك قد رفض الدعم بسبب تعرضه لأزمة الرهن العقاري الثانوي في عام 2007.",
+  "note": ""
+ },
+ {
+  "id": "dev-0149",
+  "edit_type": "number",
+  "changed_from": "2007",
+  "changed_to": "2004",
+  "flipped": "وكان بنك نورثرن روك قد طلب الدعم بسبب تعرضه لأزمة الرهن العقاري الثانوي في عام 2004.",
+  "note": ""
+ },
+ {
+  "id": "dev-0150",
+  "edit_type": "negation",
+  "changed_from": "تم",
+  "changed_to": "لم يتم",
+  "flipped": "وكانت مجموعة فيرجين التابعة للسير ريتشارد برانسون قد تقدمت بطلب لم يتم رفضه قبل تأميم البنك.",
+  "note": ""
+ },
+ {
+  "id": "dev-0150",
+  "edit_type": "antonym",
+  "changed_from": "رفضه",
+  "changed_to": "قبوله",
+  "flipped": "وكانت مجموعة فيرجين التابعة للسير ريتشارد برانسون قد تقدمت بطلب تم قبوله قبل تأميم البنك.",
+  "note": ""
+ },
+ {
+  "id": "dev-0151",
+  "edit_type": "negation",
+  "changed_from": "تم",
+  "changed_to": "لم يتم",
+  "flipped": "في سنة 2010 وأثناء تأميمه لم يتم فصل البنك الحالي للشارع الرئيسي نورذرن روك عن باد بنك، نورذن روك (إدارة الأصول).",
+  "note": ""
+ },
+ {
+  "id": "dev-0151",
+  "edit_type": "antonym",
+  "changed_from": "تأميمه",
+  "changed_to": "خصخصته",
+  "flipped": "في سنة 2010 وأثناء خصخصته تم فصل البنك الحالي للشارع الرئيسي نورذرن روك عن باد بنك، نورذن روك (إدارة الأصول).",
+  "note": ""
+ },
+ {
+  "id": "dev-0151",
+  "edit_type": "number",
+  "changed_from": "2010",
+  "changed_to": "2015",
+  "flipped": "في سنة 2015 وأثناء تأميمه تم فصل البنك الحالي للشارع الرئيسي نورذرن روك عن باد بنك، نورذن روك (إدارة الأصول).",
+  "note": ""
+ },
+ {
+  "id": "dev-0152",
+  "edit_type": "negation",
+  "changed_from": "وليس شركة",
+  "changed_to": "وشركة",
+  "flipped": "اشترت شركة فيرجن فقط \"البنك الجيّد\" في نورثرن روك ، وشركة إدارة الأصول.",
+  "note": "Removed the negation 'ليس' and attached the conjunction 'و' to the following word per Arabic orthography."
+ },
+ {
+  "id": "dev-0152",
+  "edit_type": "antonym",
+  "changed_from": "اشترت",
+  "changed_to": "باعت",
+  "flipped": "باعت شركة فيرجن فقط \"البنك الجيّد\" في نورثرن روك ، وليس شركة إدارة الأصول.",
+  "note": ""
+ }
+]

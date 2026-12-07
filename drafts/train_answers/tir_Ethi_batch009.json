@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0136",
+  "edit_type": "negation",
+  "changed_from": "የምንጩ",
+  "changed_to": "ኣየምንጩን",
+  "flipped": "እቲ አልጌ መትኒታት ወዲ ሰብን ዓሳን ዘምክን ኒውትሮክሲን ኣየምንጩን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0136",
+  "edit_type": "antonym",
+  "changed_from": "ዘምክን",
+  "changed_to": "ዘሕይል",
+  "flipped": "እቲ አልጌ መትኒታት ወዲ ሰብን ዓሳን ዘሕይል ኒውትሮክሲን የምንጩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0137",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "መብዛሕትኡ ግዜ ዓሳ ብሰንኪ ብዙሕ መርዛማ ነገር ኣብ ማይ ምርካቡ ኣይኮነን ዝሞት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0137",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ውሑድ",
+  "flipped": "መብዛሕትኡ ግዜ ዓሳ ብሰንኪ ውሑድ መርዛማ ነገር ኣብ ማይ ምርካቡ እዩ ዝሞት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0138",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይኽእሉን",
+  "flipped": "ዝተበከለ ማይ ናብ ኣየር ብዝተነነ ሰባት ተተንፊሰምዎ ክጉድኡ ኣይኽእሉን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0138",
+  "edit_type": "antonym",
+  "changed_from": "ክጉድኡ",
+  "changed_to": "ክጥቀሙ",
+  "flipped": "ዝተበከለ ማይ ናብ ኣየር ብዝተነነ ሰባት ተተንፊሰምዎ ክጥቀሙ ይኽእሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0139",
+  "edit_type": "negation",
+  "changed_from": "በፂሑ",
+  "changed_to": "ኣይበፅሐን",
+  "flipped": "ኣብዚ ጫፍ፣ ትሮፒካል ሳይክሎን ጎኑ፣ ነቲ ካብ ናይ ስየ ቖፅሊ ዝተሰርሐ ቦርሳ ብቋንቋ ማልዲቨስ ተሰይሙ፣ ዘየቋርፅንፋስ ን240ኪሜ ኣብ ሰዓት (149 ማይልስ ኣብ ሰዓት) ኣይበፅሐን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0139",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym that fits grammatically and meaningfully in this context."
+ },
+ {
+  "id": "dev-0139",
+  "edit_type": "number",
+  "changed_from": "240",
+  "changed_to": "180",
+  "flipped": "ኣብዚ ጫፍ፣ ትሮፒካል ሳይክሎን ጎኑ፣ ነቲ ካብ ናይ ስየ ቖፅሊ ዝተሰርሐ ቦርሳ ብቋንቋ ማልዲቨስ ተሰይሙ፣ ዘየቋርፅንፋስ ን180ኪሜ ኣብ ሰዓት (149 ማይልስ ኣብ ሰዓት) በፂሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0140",
+  "edit_type": "negation",
+  "changed_from": "ኔሩ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "ሎሚ ንግሆ፡ ንፋሳት ከባቢ 83 ኪ.ሜ/ ሰ ኔሮም፡ ብቐጻልነት ክዳኸም ድማ ትጽቢት ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0140",
+  "edit_type": "antonym",
+  "changed_from": "ክዳኸም",
+  "changed_to": "ክሕይል",
+  "flipped": "ሎሚ ንግሆ፡ ንፋሳት ከባቢ 83 ኪ.ሜ/ ሰ ኔሮም፡ ብቐጻልነት ክሕይል ድማ ትጽቢት ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0140",
+  "edit_type": "number",
+  "changed_from": "83",
+  "changed_to": "45",
+  "flipped": "ሎሚ ንግሆ፡ ንፋሳት ከባቢ 45 ኪ.ሜ/ ሰ ኔሮም፡ ብቐጻልነት ክዳኸም ድማ ትጽቢት ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0141",
+  "edit_type": "negation",
+  "changed_from": "ኣቋሪፁዎ",
+  "changed_to": "ኣየቋረፆን",
+  "flipped": "ሮብዕ ብሄራዊ ኩዕሶ ሰኬዔት ኣሜሪካ ነቲ ኩዕሶ ሰኬዔቱ ብምኽንያት ኮቪድ-19 ኣየቋረፆን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0141",
+  "edit_type": "antonym",
+  "changed_from": "ኣቋሪፁዎ",
+  "changed_to": "ቀፂሉዎ",
+  "flipped": "ሮብዕ ብሄራዊ ኩዕሶ ሰኬዔት ኣሜሪካ ነቲ ኩዕሶ ሰኬዔቱ ብምኽንያት ኮቪድ-19 ቀፂሉዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0141",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number in the sentence is '19' inside the disease name 'ኮቪድ-19' (COVID-19), which cannot be naturally changed as a number or quantity."
+ },
+ {
+  "id": "dev-0142",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናይ ኤን.ቢ.ኤ ውሳነ ዝሃቦ ዩታህ ጃዝ ኣጻዋቲ ን ኮቪድ-19 ቫይረስ ኣወንታዊ ምርመራ ምግባሩ ዝስዕብ ኣይኮነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0142",
+  "edit_type": "antonym",
+  "changed_from": "ኣወንታዊ",
+  "changed_to": "ኣሉታዊ",
+  "flipped": "ናይ ኤን.ቢ.ኤ ውሳነ ዝሃቦ ዩታህ ጃዝ ኣጻዋቲ ን ኮቪድ-19 ቫይረስ ኣሉታዊ ምርመራ ምግባሩ ዝስዕብ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0142",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number in the sentence is '19' inside the virus name 'ኮቪድ-19' (COVID-19), which cannot be naturally changed as a number or quantity."
+ },
+ {
+  "id": "dev-0143",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኣብልዕሊ ኣብዚ ወድ-ኣዳም መሰል ኣካል ምስቃለ-ቃላት ፣ እዚ ማለት መከፋፈሊ ብሞለኩላር መርትዖ ከምቲዝተገመተ ብጣዕሚ ቐደመ ኢሉ እዩ ማለት ኣይኮነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0143",
+  "edit_type": "antonym",
+  "changed_from": "ቐደመ",
+  "changed_to": "ድሓር",
+  "flipped": "ኣብልዕሊ ኣብዚ ወድ-ኣዳም መሰል ኣካል ምስቃለ-ቃላት ፣ እዚ ማለት መከፋፈሊ ብሞለኩላር መርትዖ ከምቲዝተገመተ ብጣዕሚ ድሓር ኢሉ እዩ ማለት እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0144",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "“እዚ ማለት ኩሉ ነገር ናብ ዝነበሮ ክምለስ የብሉን ማለት እዩ ክብሉ ” ሓደ ኣብ ኢትዮጵያ ዝርከብ ናይ ሪፍት ቫሊ ኣገልግሎት ምርምር ተመራማሪን ናይ እቲ ጽሑፍ ተሓጋጋዚ ጸሓፊ ብርሃነ ኣስፋው ተዛሪቦም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0144",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word antonym that fits the context without additional grammatical changes."
+ },
+ {
+  "id": "dev-0145",
+  "edit_type": "negation",
+  "changed_from": "ብምስፍሕፍሑ",
+  "changed_to": "ብዘይምስፍሕፍሑ",
+  "flipped": "እስካብ ሕዚ ኤኦኤል አብ ኣሜሪካ ብዘይምስፍሕፍሑ ምኽንያት ክንቐሳቐስን ብናይ ባዕሉ አይኤም ዕዳጋ ኣጣይሹ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0145",
+  "edit_type": "antonym",
+  "changed_from": "ኣጣይሹ",
+  "changed_to": "ኣፍሪሱ",
+  "flipped": "እስካብ ሕዚ ኤኦኤል አብ ኣሜሪካ ብምስፍሕፍሑ ምኽንያት ክንቐሳቐስን ብናይ ባዕሉ አይኤም ዕዳጋ ኣፍሪሱ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0146",
+  "edit_type": "negation",
+  "changed_from": "ክውዳእ",
+  "changed_to": "ከይውዳእ",
+  "flipped": "ምስ ድልውነት ናይዚ ውጥን፣ እዚ ናጽነት ከይውዳእ ይክእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0146",
+  "edit_type": "antonym",
+  "changed_from": "ክውዳእ",
+  "changed_to": "ክጅምር",
+  "flipped": "ምስ ድልውነት ናይዚ ውጥን፣ እዚ ናጽነት ክጅምር ይክእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0147",
+  "edit_type": "negation",
+  "changed_from": "ዝወዳደር",
+  "changed_to": "ዘይወዳደር",
+  "flipped": "ናይ ያሁ/Yahoo!ን ናይ ማይክርሶፍትን ተጠቀምቲ ቁጽሪ ተደሚሩ ንናይ AOL ዓሚላት ቁጽሪ ዘይወዳደር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0147",
+  "edit_type": "antonym",
+  "changed_from": "ተደሚሩ",
+  "changed_to": "ተፈላልዩ",
+  "flipped": "ናይ ያሁ/Yahoo!ን ናይ ማይክርሶፍትን ተጠቀምቲ ቁጽሪ ተፈላልዩ ንናይ AOL ዓሚላት ቁጽሪ ዝወዳደር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0148",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ባንኪ ኖርዞርን ሮክ እቲ ትካል ካብ መንግስቲ ዩኬ ህፁፅ ድሃግ ረኺቡ እዩ ዝብል መልእኽቲ ምስ ተወረየሉ አብ 2008 ብሄራዊ ኮይኑ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0148",
+  "edit_type": "antonym",
+  "changed_from": "ብሄራዊ",
+  "changed_to": "ውልቃዊ",
+  "flipped": "ባንኪ ኖርዞርን ሮክ እቲ ትካል ካብ መንግስቲ ዩኬ ህፁፅ ድሃግ ረኺቡ እዩ ዝብል መልእኽቲ ምስ ተወረየሉ አብ 2008 ውልቃዊ ኮይኑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0148",
+  "edit_type": "number",
+  "changed_from": "2008",
+  "changed_to": "2012",
+  "flipped": "ባንኪ ኖርዞርን ሮክ እቲ ትካል ካብ መንግስቲ ዩኬ ህፁፅ ድሃግ ረኺቡ እዩ ዝብል መልእኽቲ ምስ ተወረየሉ አብ 2012 ብሄራዊ ኮይኑ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0149",
+  "edit_type": "negation",
+  "changed_from": "የድሊ",
+  "changed_to": "ኣየድልን",
+  "flipped": "ሰሜናዊ ከውሒ አብ 2007 ብዝነበረ ናይ ነብረት ውሕስና ስለዘጋልፅ ድጋፍ ኣየድልን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0149",
+  "edit_type": "antonym",
+  "changed_from": "ስለዘጋልፅ",
+  "changed_to": "ስለዝሓብእ",
+  "flipped": "ሰሜናዊ ከውሒ አብ 2007 ብዝነበረ ናይ ነብረት ውሕስና ስለዝሓብእ ድጋፍ የድሊ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0149",
+  "edit_type": "number",
+  "changed_from": "2007",
+  "changed_to": "2004",
+  "flipped": "ሰሜናዊ ከውሒ አብ 2004 ብዝነበረ ናይ ነብረት ውሕስና ስለዘጋልፅ ድጋፍ የድሊ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0150",
+  "edit_type": "negation",
+  "changed_from": "ኣይረኸበን",
+  "changed_to": "ረኸበ",
+  "flipped": "ሲር ሪቻርድ ብራንሶን ቨርጂን ግሩፕ እቲ ባንኪ ቕደሚ ናብ ሃገራዊ ምቕያሩ ጨረታ ኣቕሪቡ ተቐባልነት ረኸበ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0150",
+  "edit_type": "antonym",
+  "changed_from": "ቕደሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "ሲር ሪቻርድ ብራንሶን ቨርጂን ግሩፕ እቲ ባንኪ ድሕሪ ናብ ሃገራዊ ምቕያሩ ጨረታ ኣቕሪቡ ተቐባልነት ኣይረኸበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0151",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ብ 2010 ኣ.ፍ ብብሔራዊ ደረጃ እንስየም፣ እቲ ናይ ሎሚ ዓብዪ ናይ መንገዲ ባንኪ ኖርዘርን ሮክ ሓ/ዝተ/ው/ማ ካብቲ ሕማቅ ባንኪ ኖርዘርን ሮክ ኣይኮነን ተኸፊሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0151",
+  "edit_type": "antonym",
+  "changed_from": "ሕማቅ",
+  "changed_to": "ጽቡቕ",
+  "flipped": "ብ 2010 ኣ.ፍ ብብሔራዊ ደረጃ እንስየም፣ እቲ ናይ ሎሚ ዓብዪ ናይ መንገዲ ባንኪ ኖርዘርን ሮክ ሓ/ዝተ/ው/ማ ካብቲ ጽቡቕ ባንኪ ኖርዘርን ሮክ እዩ ተኸፊሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0151",
+  "edit_type": "number",
+  "changed_from": "2010",
+  "changed_to": "2015",
+  "flipped": "ብ 2015 ኣ.ፍ ብብሔራዊ ደረጃ እንስየም፣ እቲ ናይ ሎሚ ዓብዪ ናይ መንገዲ ባንኪ ኖርዘርን ሮክ ሓ/ዝተ/ው/ማ ካብቲ ሕማቅ ባንኪ ኖርዘርን ሮክ እዩ ተኸፊሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0152",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing the negation from 'ኣይገዝኣቶን' would be ungrammatical because the contrastive construction 'ጥራይ እምበር' requires a negative verb; making the sentence affirmative would require changing multiple words."
+ },
+ {
+  "id": "dev-0152",
+  "edit_type": "antonym",
+  "changed_from": "ኣይገዝኣቶን",
+  "changed_to": "ኣይሸጠቶን",
+  "flipped": "ቨርጅን ናይ ሰሜን ሮክ ‹ጉድ ባንክ› ጥራይ እምበር ናይ ንብረት ምምሕድዳር ኩባንያ ኣይሸጠቶን።",
+  "note": ""
+ }
+]

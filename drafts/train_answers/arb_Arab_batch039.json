@@ -1,0 +1,282 @@
+[
+ {
+  "id": "dev-0646",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "هذه النقطة لا توضحها تجربتُنا الحالية مع جميع العروض التلفزيونية القائمة المقدمة للمعلومات والقائمة على التعلم، وعروض التعلم بالتطبيق الذاتي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0646",
+  "edit_type": "antonym",
+  "changed_from": "الحالية",
+  "changed_to": "السابقة",
+  "flipped": "هذه النقطة توضحها تجربتُنا السابقة مع جميع العروض التلفزيونية القائمة المقدمة للمعلومات والقائمة على التعلم، وعروض التعلم بالتطبيق الذاتي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0647",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "إن العديد منا لا يجدون أنفسهم في مشاهدة برنامج تلفزيوني يخبرنا بعمليةٍ أو تجربةٍ لن نشارك فيها أو نطبقها على الإطلاق.",
+  "note": ""
+ },
+ {
+  "id": "dev-0647",
+  "edit_type": "antonym",
+  "changed_from": "العديد",
+  "changed_to": "القليل",
+  "flipped": "إن القليل منا يجدون أنفسهم في مشاهدة برنامج تلفزيوني يخبرنا بعمليةٍ أو تجربةٍ لن نشارك فيها أو نطبقها على الإطلاق.",
+  "note": ""
+ },
+ {
+  "id": "dev-0648",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing the negation 'لن' leaves the negative polarity item 'أبدًا' ungrammatical in an affirmative clause without removing a second word."
+ },
+ {
+  "id": "dev-0648",
+  "edit_type": "antonym",
+  "changed_from": "نبني",
+  "changed_to": "نهدم",
+  "flipped": "لن نصلح سيارة أبدًا، أو نهدم نافورة في فنائنا الخلفي، أو نسافر إلى بيرو لدراسة الآثار القديمة، أو نعيد تشكيل منزل جارنا.",
+  "note": ""
+ },
+ {
+  "id": "dev-0649",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating the main clause conflicts with the positive causal phrase 'بفضل' and the supporting clause 'حيث 93٪ من السكان لديهم اتصال بالإنترنت', while negating the supporting clause creates a direct contradiction."
+ },
+ {
+  "id": "dev-0649",
+  "edit_type": "antonym",
+  "changed_from": "العريض",
+  "changed_to": "الضيق",
+  "flipped": "بفضل روابط كابلات الألياف الضوئية الموجودة تحت سطح البحر إلى أوروبا والأقمار الصناعية ذات النطاق الضيق، فإن غرينلاند لديها اتصال جيد بالإنترنت حيث 93٪ من السكان لديهم اتصال بالإنترنت.",
+  "note": ""
+ },
+ {
+  "id": "dev-0649",
+  "edit_type": "number",
+  "changed_from": "93",
+  "changed_to": "60",
+  "flipped": "بفضل روابط كابلات الألياف الضوئية الموجودة تحت سطح البحر إلى أوروبا والأقمار الصناعية ذات النطاق العريض، فإن غرينلاند لديها اتصال جيد بالإنترنت حيث 60٪ من السكان لديهم اتصال بالإنترنت.",
+  "note": ""
+ },
+ {
+  "id": "dev-0650",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ليس",
+  "flipped": "غالباً ما سيكون عند فندقك أو مضيفيك (إذا كنت ستنزل بدار ضيافة أو منزل خاص) شبكة wifi أو كمبيوتر متصل بالإنترنت، وجميع التجمعات ليس فيها مقهى إنترنت أو موقع مخصص به شبكة wifi عامة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0650",
+  "edit_type": "antonym",
+  "changed_from": "غالباً",
+  "changed_to": "نادراً",
+  "flipped": "نادراً ما سيكون عند فندقك أو مضيفيك (إذا كنت ستنزل بدار ضيافة أو منزل خاص) شبكة wifi أو كمبيوتر متصل بالإنترنت، وجميع التجمعات فيها مقهى إنترنت أو موقع مخصص به شبكة wifi عامة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0651",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating either clause breaks the concessive contrast of 'على الرغم من أن', and removing 'غير' yields the geographically incoherent phrase 'الأمريكيين وخاصةً في كندا'."
+ },
+ {
+  "id": "dev-0651",
+  "edit_type": "antonym",
+  "changed_from": "أعلاه",
+  "changed_to": "أدناه",
+  "flipped": "كما هو مذكور أدناه، على الرغم من أن كلمة \"إسكيمو\" ما زالت مقبولة في أمريكا، فإنها تعتبر تحقيراً من قِبل العديد من سكان القطب الشمالي غير الأمريكيين وخاصةً في كندا.",
+  "note": ""
+ },
+ {
+  "id": "dev-0652",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing 'لا' or negating 'استخدام' breaks the concessive contrast required by 'بالرغم من', making the sentence logically incoherent."
+ },
+ {
+  "id": "dev-0652",
+  "edit_type": "antonym",
+  "changed_from": "الأصليين",
+  "changed_to": "الوافدين",
+  "flipped": "بالرغم من استخدام سكان جرينلاند الوافدين كلمة إسكيمو، فلا يجب أن يستخدمها الأجانب.",
+  "note": ""
+ },
+ {
+  "id": "dev-0653",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يُطلق السكان الأصليون لغرينلاند على أنفسهم اسم الإنويت في كندا وكلاليك (مفرد كالاليت)، من سكان غرينلاند في غرينلاند.",
+  "note": ""
+ },
+ {
+  "id": "dev-0653",
+  "edit_type": "antonym",
+  "changed_from": "مفرد",
+  "changed_to": "جمع",
+  "flipped": "يُطلق السكان الأصليون لغرينلاند على أنفسهم اسم الإنويت في كندا وكلاليك (جمع كالاليت)، من سكان غرينلاند في غرينلاند.",
+  "note": ""
+ },
+ {
+  "id": "dev-0654",
+  "edit_type": "negation",
+  "changed_from": "غير",
+  "changed_to": "",
+  "flipped": "الجريمة، وسوء النية تجاه الأجانب بشكل عام معروفة في الواقع في جرينلاند. حتى في المدن لا يوجد \"مناطق خطر\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0654",
+  "edit_type": "antonym",
+  "changed_from": "الأجانب",
+  "changed_to": "المواطنين",
+  "flipped": "الجريمة، وسوء النية تجاه المواطنين بشكل عام غير معروفة في الواقع في جرينلاند. حتى في المدن لا يوجد \"مناطق خطر\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0655",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "قد لا يكون المناخ البارد هو الخطر الحقيقي الوحيد الذي سوف يواجهه الأشخاص غير المستعدين له.",
+  "note": ""
+ },
+ {
+  "id": "dev-0655",
+  "edit_type": "antonym",
+  "changed_from": "البارد",
+  "changed_to": "الحار",
+  "flipped": "قد يكون المناخ الحار هو الخطر الحقيقي الوحيد الذي سوف يواجهه الأشخاص غير المستعدين له.",
+  "note": ""
+ },
+ {
+  "id": "dev-0656",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "إذا قررت زيارة غرينلاند خلال المواسم الباردة (مع الأخذ بعين الاعتبار أنك كلما توجهت شمالاً أصبح الجو أكثر برودة)، فمن غير الضروري إحضار ملابس دافئة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0656",
+  "edit_type": "antonym",
+  "changed_from": "شمالاً",
+  "changed_to": "جنوباً",
+  "flipped": "إذا قررت زيارة غرينلاند خلال المواسم الباردة (مع الأخذ بعين الاعتبار أنك كلما توجهت جنوباً أصبح الجو أكثر برودة)، فمن الضروري إحضار ملابس دافئة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0657",
+  "edit_type": "negation",
+  "changed_from": "أن",
+  "changed_to": "ألا",
+  "flipped": "يمكن ألا تؤدي الأيام الطويلة جدًا في الصيف إلى مشاكل في الحصول على قسط كافٍ من النوم والمشكلات الصحية المرتبطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0657",
+  "edit_type": "antonym",
+  "changed_from": "الطويلة",
+  "changed_to": "القصيرة",
+  "flipped": "يمكن أن تؤدي الأيام القصيرة جدًا في الصيف إلى مشاكل في الحصول على قسط كافٍ من النوم والمشكلات الصحية المرتبطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0658",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing 'لا' leaves the negative polarity item 'أي' unnatural in an affirmative clause and breaks the concessive 'رغم ... إلا أن', while negating 'احذروا' or 'يكون' breaks the causal and concessive logic."
+ },
+ {
+  "id": "dev-0658",
+  "edit_type": "antonym",
+  "changed_from": "الصيف",
+  "changed_to": "الشتاء",
+  "flipped": "خلال فصل الشتاء، احذروا من البعوض النوردي فرغم أنه لا ينقل أي أمراض، إلا أن قد يكون مزعجًا.",
+  "note": ""
+ },
+ {
+  "id": "dev-0659",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating 'يرتبط' or 'متنوع' breaks the concessive contrast introduced by 'إلا أنه', and negating 'عالمية' with 'غير' sounds unnatural."
+ },
+ {
+  "id": "dev-0659",
+  "edit_type": "antonym",
+  "changed_from": "عالمية",
+  "changed_to": "محلية",
+  "flipped": "يرتبط اقتصاد مدينة سان فرانسسكو بأنها منطقة جذب سياحي محلية إلا أنه اقتصاد متنوع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0660",
+  "edit_type": "negation",
+  "changed_from": "هي",
+  "changed_to": "ليست",
+  "flipped": "أكبر قطاعات العمل ليست الخدمات المهنيّة، والقطاع الحكومي، والماليّة، والتجارة، والسياحة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0660",
+  "edit_type": "antonym",
+  "changed_from": "أكبر",
+  "changed_to": "أصغر",
+  "flipped": "أصغر قطاعات العمل هي الخدمات المهنيّة، والقطاع الحكومي، والماليّة، والتجارة، والسياحة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0661",
+  "edit_type": "negation",
+  "changed_from": "ساعد",
+  "changed_to": "لم يساعد",
+  "flipped": "لم يساعد ظهورها المدينة في الموسيقى والأفلام والأدب والثقافة الشعبية على جعلها علامة مميزة معروفة حول العالم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0661",
+  "edit_type": "antonym",
+  "changed_from": "الشعبية",
+  "changed_to": "النخبوية",
+  "flipped": "ساعد ظهورها المدينة في الموسيقى والأفلام والأدب والثقافة النخبوية على جعلها علامة مميزة معروفة حول العالم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0662",
+  "edit_type": "negation",
+  "changed_from": "طورت",
+  "changed_to": "لم تطور",
+  "flipped": "لم تطور سان فرانسيسكو بنيةً تحتيةً سياحيةً كبيرةً مع العديد من الفنادق والمطاعم ومرافق المؤتمرات من الطراز الأوّلِ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0662",
+  "edit_type": "antonym",
+  "changed_from": "طورت",
+  "changed_to": "أهملت",
+  "flipped": "أهملت سان فرانسيسكو بنيةً تحتيةً سياحيةً كبيرةً مع العديد من الفنادق والمطاعم ومرافق المؤتمرات من الطراز الأوّلِ.",
+  "note": ""
+ }
+]

@@ -1,0 +1,298 @@
+[
+ {
+  "id": "dev-0782",
+  "edit_type": "negation",
+  "changed_from": "አለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "እንስሳ ዘቤት ሂወት ዘርኢ ፎቶ ምልዓል ሃንደበት ዝውሰድ ፎቶ እኳ እንተኾ ከም ሓፈሻዊ ፎቶ ስእሊ ምስ ኣሻሓት ቓላት ተመሳሳሊ ዋጋ የብሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0782",
+  "edit_type": "antonym",
+  "changed_from": "ሓፈሻዊ",
+  "changed_to": "ፍሉይ",
+  "flipped": "እንስሳ ዘቤት ሂወት ዘርኢ ፎቶ ምልዓል ሃንደበት ዝውሰድ ፎቶ እኳ እንተኾ ከም ፍሉይ ፎቶ ስእሊ ምስ ኣሻሓት ቓላት ተመሳሳሊ ዋጋ አለዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0782",
+  "edit_type": "number",
+  "changed_from": "ኣሻሓት",
+  "changed_to": "ኣማኢት",
+  "flipped": "እንስሳ ዘቤት ሂወት ዘርኢ ፎቶ ምልዓል ሃንደበት ዝውሰድ ፎቶ እኳ እንተኾ ከም ሓፈሻዊ ፎቶ ስእሊ ምስ ኣማኢት ቓላት ተመሳሳሊ ዋጋ አለዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0783",
+  "edit_type": "negation",
+  "changed_from": "ይደልዩ",
+  "changed_to": "ኣይደልዩን",
+  "flipped": "ከም ኣዕዋፍ መጓሰ ወይ ከኣ ከም ንኣሽቱ ፍጥረት ከም በዓል ነገራት ካልኦት ሌንሳት ዋላኳ ኣንድተድለዩ ዘገዳማዊ እንስሳ ፎቶግራፍ ዘልዕሉ ብዙሕ ጊዜ ነዊሕ ተሌፎቶ ሌንስ ኣይደልዩን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0783",
+  "edit_type": "antonym",
+  "changed_from": "ነዊሕ",
+  "changed_to": "ሓጺር",
+  "flipped": "ከም ኣዕዋፍ መጓሰ ወይ ከኣ ከም ንኣሽቱ ፍጥረት ከም በዓል ነገራት ካልኦት ሌንሳት ዋላኳ ኣንድተድለዩ ዘገዳማዊ እንስሳ ፎቶግራፍ ዘልዕሉ ብዙሕ ጊዜ ሓጺር ተሌፎቶ ሌንስ ይደልዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0784",
+  "edit_type": "negation",
+  "changed_from": "ዘይተለምዱ",
+  "changed_to": "ዝተለምዱ",
+  "flipped": "ብዙሕ ዝተለምዱ እንስሳ ንምርካብ ኣጸጋሚ እዮም ፣ ከምኡውን ናይ እንስሳ መዕቆቢ ሓድ-ሓደ ጊዜ ፎቶግራፋት ምትሳእ ንንግዲ ዕላማታት ጥብቕ ዝበለ ሕጊ ኣለዎም።",
+  "note": "Removed the negative relative prefix."
+ },
+ {
+  "id": "dev-0784",
+  "edit_type": "antonym",
+  "changed_from": "ኣጸጋሚ",
+  "changed_to": "ቀሊል",
+  "flipped": "ብዙሕ ዘይተለምዱ እንስሳ ንምርካብ ቀሊል እዮም ፣ ከምኡውን ናይ እንስሳ መዕቆቢ ሓድ-ሓደ ጊዜ ፎቶግራፋት ምትሳእ ንንግዲ ዕላማታት ጥብቕ ዝበለ ሕጊ ኣለዎም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0785",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይኽእሉን",
+  "flipped": "እንስሳታት ዘገዳም ሓፋራት ወይ'ውን ተንኮለኛታት ክኾኑ ኣይኽእሉን እዮም። እቲ ኣከባቢ ዝሑል፣ ውዑይ ካብኡተረፈ ገርጫው ክከውን ይክእል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0785",
+  "edit_type": "antonym",
+  "changed_from": "ሓፋራት",
+  "changed_to": "ደፋራት",
+  "flipped": "እንስሳታት ዘገዳም ደፋራት ወይ'ውን ተንኮለኛታት ክኾኑ ይኽእሉ እዮም። እቲ ኣከባቢ ዝሑል፣ ውዑይ ካብኡተረፈ ገርጫው ክከውን ይክእል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0786",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence's only verb 'ኢሎማ' appears corrupted (likely a typo for 'ኣለዋ'), so a natural negation cannot be formed without correcting the original verb."
+ },
+ {
+  "id": "dev-0786",
+  "edit_type": "antonym",
+  "changed_from": "ንላዕሊ",
+  "changed_to": "ንታሕቲ",
+  "flipped": "50 ሚልዮን ወይ ከኣ ካብኡ ንታሕቲ ተዛረብቲ ምስ ዕስራ ንላዕሊ እንኮላይ ዓለም ንላዕሊ ካብ 5,000 በብዓይነቱ ቋንቋታት ኢሎማ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0786",
+  "edit_type": "number",
+  "changed_from": "5,000",
+  "changed_to": "1,000",
+  "flipped": "50 ሚልዮን ወይ ከኣ ካብኡ ንላዕሊ ተዛረብቲ ምስ ዕስራ ንላዕሊ እንኮላይ ዓለም ንላዕሊ ካብ 1,000 በብዓይነቱ ቋንቋታት ኢሎማ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0787",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ዝተፃሕፉ ቓላት ኩሉ ግዜ ካብ ዝዝረቡ ቓላት ንምርዳእ ዝቐለሉ ኣይኮኑን። በተወሳኺ እውን እዚ ብፍላይ ድማ ትኽክለኛ ኣድራሻታት ንምፅዋዕ ከቢድ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0787",
+  "edit_type": "antonym",
+  "changed_from": "ዝቐለሉ",
+  "changed_to": "ዝኸበዱ",
+  "flipped": "ዝተፃሕፉ ቓላት ኩሉ ግዜ ካብ ዝዝረቡ ቓላት ንምርዳእ ዝኸበዱ እዮም። በተወሳኺ እውን እዚ ብፍላይ ድማ ትኽክለኛ ኣድራሻታት ንምፅዋዕ ከቢድ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0788",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "መብዛሕትኡ ክፋል ናይቲ ክልል እንግሊዘኛ ተዛራባይ ኣይኮነን ዋላ ካልኦት ቡዙሓት ውሱን ፍልጠት ይሃልቦም ብፍላይ ክዓ ኣናእሽቱ ሕብረተሰብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0788",
+  "edit_type": "antonym",
+  "changed_from": "ኣናእሽቱ",
+  "changed_to": "ዓበይቲ",
+  "flipped": "መብዛሕትኡ ክፋል ናይቲ ክልል እንግሊዘኛ ተዛራባይ እዩ ዋላ ካልኦት ቡዙሓት ውሱን ፍልጠት ይሃልቦም ብፍላይ ክዓ ዓበይቲ ሕብረተሰብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0789",
+  "edit_type": "negation",
+  "changed_from": "ሕሰቦሞ",
+  "changed_to": "ኣይትሕሰቦ",
+  "flipped": "ኣይትሕሰቦ ምስ ማኑኩንያናዊ፣ቦስታናዊ፣ጀማይካውን ስይድነያውን ኣብ ሓደ ዙርያ ናይ ድራር ጠረጴዛ ኣብ ሓደ ናይ ቶሮንቶ ሬስቶራንት ድራር እንትበልዑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0789",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No content word in the sentence has a natural antonym that fits the context without altering proper nouns or creating a contradiction."
+ },
+ {
+  "id": "dev-0790",
+  "edit_type": "negation",
+  "changed_from": "ይሞጓጎሱ",
+  "changed_to": "ኣይሞጓጎሱን",
+  "flipped": "አብ ትውለዲ ከተመኦም ብዘሎ ታሪክ እናተፀሓሓፉ ነኒባዕሎም ኣይሞጓጎሱን፣ በቲ ፍሉይ ናይ ቓላት ኣወፃፅኦም ናይ ከባቢ ሕ.ሰብን እዮም ዝዛረቡ ዘለው።",
+  "note": ""
+ },
+ {
+  "id": "dev-0790",
+  "edit_type": "antonym",
+  "changed_from": "ፍሉይ",
+  "changed_to": "ልሙድ",
+  "flipped": "አብ ትውለዲ ከተመኦም ብዘሎ ታሪክ እናተፀሓሓፉ ነኒባዕሎም ይሞጓጎሱ፣ በቲ ልሙድ ናይ ቓላት ኣወፃፅኦም ናይ ከባቢ ሕ.ሰብን እዮም ዝዛረቡ ዘለው።",
+  "note": ""
+ },
+ {
+  "id": "dev-0791",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ካብ ሱፐርማርኬታት ምግቢ ምግዛእ ብበዝሒ ብሕሱር ዋጋ ንምምጋብ ሓደ ኣመራፂ እዩ። ናይ ምብሳል ዕድል ስለዘየለ፣ ተሰሪሖም ዝተዳለው ምግብታት ዘቅርብዎ ናይ ምግቢ ኣማራፂ ውሱን ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0791",
+  "edit_type": "antonym",
+  "changed_from": "ብሕሱር",
+  "changed_to": "ብኽቡር",
+  "flipped": "ካብ ሱፐርማርኬታት ምግቢ ምግዛእ ብበዝሒ ብኽቡር ዋጋ ንምምጋብ ሓደ ኣመራፂ እዩ። ናይ ምብሳል ዕድል ስለዘየለ፣ ተሰሪሖም ዝተዳለው ምግብታት ዘቅርብዎ ናይ ምግቢ ኣማራፂ ውሱን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0792",
+  "edit_type": "negation",
+  "changed_from": "ዝሓዙ",
+  "changed_to": "ዘይሓዙ",
+  "flipped": "ዝያዳ ሱፐርማርኬታት ነቶም ስሩሕ መግቢ ዘይሓዙ ዝተፈላለየ ክፋላት ብዝሖም እንዳወሰኹ ይኸዱ ኣለዉ። ገሊኦም ድማ ዋላ ማይክሮዌቭ ኦቨን ወይ ካልእ መውዓዪ መግቢ ይቕርቡ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0792",
+  "edit_type": "antonym",
+  "changed_from": "እንዳወሰኹ",
+  "changed_to": "እንዳቐነሱ",
+  "flipped": "ዝያዳ ሱፐርማርኬታት ነቶም ስሩሕ መግቢ ዝሓዙ ዝተፈላለየ ክፋላት ብዝሖም እንዳቐነሱ ይኸዱ ኣለዉ። ገሊኦም ድማ ዋላ ማይክሮዌቭ ኦቨን ወይ ካልእ መውዓዪ መግቢ ይቕርቡ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0793",
+  "edit_type": "negation",
+  "changed_from": "ዘቕርብ",
+  "changed_to": "ዘየቕርብ",
+  "flipped": "ኣብ ሓደሓደ ሃገራት ወይ ኣብ ውሽጢ መሸጢ ዱኳናት፣ ብዙሕ ግዘ ብፅቡቅ መሸጢ ዋጋን ፍልይ ብዝበለ ኣቀራርባ ምግቢ ዘየቕርብ እንተነኣሰ ሓደ ሬስቶራንት ይህሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0793",
+  "edit_type": "antonym",
+  "changed_from": "እንተነኣሰ",
+  "changed_to": "እንተበዝሐ",
+  "flipped": "ኣብ ሓደሓደ ሃገራት ወይ ኣብ ውሽጢ መሸጢ ዱኳናት፣ ብዙሕ ግዘ ብፅቡቅ መሸጢ ዋጋን ፍልይ ብዝበለ ኣቀራርባ ምግቢ ዘቕርብ እንተበዝሐ ሓደ ሬስቶራንት ይህሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0793",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ክልተ",
+  "flipped": "ኣብ ሓደሓደ ሃገራት ወይ ኣብ ውሽጢ መሸጢ ዱኳናት፣ ብዙሕ ግዘ ብፅቡቅ መሸጢ ዋጋን ፍልይ ብዝበለ ኣቀራርባ ምግቢ ዘቕርብ እንተነኣሰ ክልተ ሬስቶራንት ይህሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0794",
+  "edit_type": "negation",
+  "changed_from": "ሓዙ",
+  "changed_to": "ኣይትሓዙ",
+  "flipped": "ናይ ፖሊሲታትን ናይ መድህን ወሃብቲ መፍለጢ(ስምን ኣድራሻን) ዝርዝራት ኣዳሊኹምን ኮፒ ጌርኩምን ኣይትሓዙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0794",
+  "edit_type": "antonym",
+  "changed_from": "ወሃብቲ",
+  "changed_to": "ተቐበልቲ",
+  "flipped": "ናይ ፖሊሲታትን ናይ መድህን ተቐበልቲ መፍለጢ(ስምን ኣድራሻን) ዝርዝራት ኣዳሊኹምን ኮፒ ጌርኩምን ሓዙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0795",
+  "edit_type": "negation",
+  "changed_from": "ኣለኩም",
+  "changed_to": "የብልኩምን",
+  "flipped": "ምኽሪ/ፍቓድ ንምርካብን ናይ ይግበኣኒ ሕቶ ንምቕራብ ናይቲ ኢንሹራንስ ወሃቢ ናይ ኢ-ሜል ኣድራሻን ዓለምለኻዊ ስልኪ ቁፅርታት ክተርእዩ የብልኩምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0795",
+  "edit_type": "antonym",
+  "changed_from": "ዓለምለኻዊ",
+  "changed_to": "ከባብያዊ",
+  "flipped": "ምኽሪ/ፍቓድ ንምርካብን ናይ ይግበኣኒ ሕቶ ንምቕራብ ናይቲ ኢንሹራንስ ወሃቢ ናይ ኢ-ሜል ኣድራሻን ከባብያዊ ስልኪ ቁፅርታት ክተርእዩ ኣለኩም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0796",
+  "edit_type": "negation",
+  "changed_from": "ይሃልኹም",
+  "changed_to": "ኣይሃልወኩም",
+  "flipped": "ኣብ ሳንጣኹምን ናይ ኦንላይን ኻልእ ቕዳሕ(ኮፒ) ኣይሃልወኩም (ኣተሓሒዝኩም ናብ ናይ በዓልኩም ኢ-ሜል ኣድራሻ ይለኣኽ ወይ ብ \"ክላውድ\" ፅዓንዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0796",
+  "edit_type": "antonym",
+  "changed_from": "ኦንላይን",
+  "changed_to": "ኦፍላይን",
+  "flipped": "ኣብ ሳንጣኹምን ናይ ኦፍላይን ኻልእ ቕዳሕ(ኮፒ) ይሃልኹም (ኣተሓሒዝኩም ናብ ናይ በዓልኩም ኢ-ሜል ኣድራሻ ይለኣኽ ወይ ብ \"ክላውድ\" ፅዓንዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0797",
+  "edit_type": "negation",
+  "changed_from": "ኣቐምጥ",
+  "changed_to": "ኣይተቐምጥ",
+  "flipped": "እንተ ድኣ ምስ ላፕቶፕ ወይ ታብለት ትጓዓዝ ኣለኻ፣ ኣብቲ ናቱ ማህደር ሜሞሪ ወይ ድማ ዲስክ ቅዳሕ(ብዘይ ኢንተርነት ዝርከብ) ኣይተቐምጥ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0797",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence can be replaced by a natural antonym without breaking prepositional government ('ኣብቲ' with 'ኣቐምጥ') or pronoun coreference ('ናቱ')."
+ },
+ {
+  "id": "dev-0798",
+  "edit_type": "negation",
+  "changed_from": "ሃቡ",
+  "changed_to": "ኣይትሃቡ",
+  "flipped": "ከምኡ'ውን ፖሊሲ/ናይ መለለዪ(ስምን ኣድራሻን) ኮፒታት ንመጓዕዝኹምን ንዘመድ ኣዝማማድን ወይ ክሕግዙኹም ምድልዋት ንዝኾኑ መሓዙትኩም ኣይትሃቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0798",
+  "edit_type": "antonym",
+  "changed_from": "መሓዙትኩም",
+  "changed_to": "ጸላእትኹም",
+  "flipped": "ከምኡ'ውን ፖሊሲ/ናይ መለለዪ(ስምን ኣድራሻን) ኮፒታት ንመጓዕዝኹምን ንዘመድ ኣዝማማድን ወይ ክሕግዙኹም ምድልዋት ንዝኾኑ ጸላእትኹም ሃቡ።",
+  "note": ""
+ }
+]
