@@ -1,0 +1,32 @@
+{
+  "answers_dir": "drafts/train_answers",
+  "max_words_changed": 3,
+  "languages": {
+    "tir_Ethi": {
+      "answer_files": 59,
+      "sentences": 995,
+      "kept": 2212,
+      "kept_by_edit_type": {
+        "negation": 984,
+        "antonym": 913,
+        "number": 315
+      },
+      "dropped": {
+        "declined by the model": 131
+      }
+    },
+    "arb_Arab": {
+      "answer_files": 59,
+      "sentences": 996,
+      "kept": 2213,
+      "kept_by_edit_type": {
+        "negation": 975,
+        "antonym": 929,
+        "number": 309
+      },
+      "dropped": {
+        "declined by the model": 130
+      }
+    }
+  }
+}
