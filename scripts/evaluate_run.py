@@ -76,6 +76,7 @@ def main():
         "prefix": MODELS[args.base]["prefix"],
         "flips_dir": repo_path(args.flips_dir),
         "batch_size": args.batch_size,
+        "max_seq_length": model.max_seq_length,
         "train_results": f"results/train_{name}.json",
     }
     write_json(

@@ -181,7 +181,9 @@ def main():
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--lr", type=float, default=2e-5)
     parser.add_argument("--scale", type=float, default=20.0, help="similarity scale of the loss")
-    parser.add_argument("--max-seq-length", type=int, default=128)
+    parser.add_argument(
+        "--max-seq-length", type=int, default=None, help="token limit per sentence; default: the limit of the base model"
+    )
     parser.add_argument("--val-sentences", type=int, default=100, help="sentences held out of every run")
     parser.add_argument("--max-steps", type=int, default=-1, help="stop early; for a quick test")
     parser.add_argument("--no-save", action="store_true", help="do not save the model; for a quick test")
@@ -251,7 +253,8 @@ def main():
         print(f"  {lang} {edit_type}: {count}")
 
     model = load_model(args.base, device)
-    model.max_seq_length = args.max_seq_length
+    if args.max_seq_length:
+        model.max_seq_length = args.max_seq_length
     validation_before = validate(model, args.base, val_rows, args.batch_size)
     print_validation("before", validation_before)
 
@@ -318,7 +321,7 @@ def main():
         "warmup": "linear, 10% of the steps",
         "optimizer": "AdamW",
         "mixed_precision": use_fp16,
-        "max_seq_length": args.max_seq_length,
+        "max_seq_length": model.max_seq_length,
         "batching": "shuffled; no sentence occurs twice in a batch",
         "val_sentences": args.val_sentences,
         "train_dir": repo_path(args.train_dir),
