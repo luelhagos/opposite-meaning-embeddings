@@ -64,7 +64,7 @@ Accuracy by edit type, with an English query:
 | Proposal | Submitted |
 | Test set | Complete: 185 Tigrinya and 194 Arabic sentences |
 | Baseline evaluation of LaBSE and multilingual-E5 | Complete |
-| Training data | Generated; sample review in progress |
+| Training data | Generated; Tigrinya sample reviewed, Arabic sample review in progress |
 | Fine-tuning and transfer experiments | Scripts ready; runs not started |
 | Slides, video, process document | Not started |
 
@@ -249,6 +249,17 @@ Test set by edit type: Tigrinya 63 negation, 73 antonym and 49 number; Arabic 72
 77 antonym and 45 number. 183 sentences have a flip in both languages. One candidate
 sentence, `devtest-0458`, is left out of both languages on purpose. The training files hold
 up to three flips per sentence, one per edit type.
+
+Sample review of the training flips, 50 random flips per language read by a native speaker:
+
+| Language | Flips judged wrong |
+| --- | --- |
+| Tigrinya | 0 of 50 |
+| Arabic | review in progress |
+
+A flip may involve more than one word where the grammar requires it, most often when
+negation adds a particle (Arabic) or replaces a two-word verb form (Tigrinya). This applies
+to 0.6% of the Tigrinya and 16% of the Arabic training flips, almost all of them negations.
 
 ## References
 
