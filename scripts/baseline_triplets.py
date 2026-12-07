@@ -1,25 +1,25 @@
-"""Step 1: do the pretrained models notice the flip?
+"""Baseline: triplet accuracy of the unmodified models on the test set.
 
 Usage:
     python scripts/baseline_triplets.py
     python scripts/baseline_triplets.py --models labse
 
 Reads data/test/flips_<lang>.csv and uses every row whose `flipped` cell is
-filled in. Each test question is a triplet:
+filled in. Each test item is a triplet:
 
     query      the same sentence in another language
     positive   the original sentence
     negative   the flipped sentence (one word changed, same language as the positive)
 
-The model passes when cos(query, positive) > cos(query, negative). Triplet
-accuracy is the share of questions passed. Guessing gets 0.5.
+A triplet is answered correctly when cos(query, positive) > cos(query, negative).
+Triplet accuracy is the share of triplets answered correctly. Chance level is 0.5.
 
 Four directions are tested, named "query language -> candidate language":
 English -> Tigrinya, Arabic -> Tigrinya, English -> Arabic, Tigrinya -> Arabic.
 
 Outputs:
     results/baseline_triplets.json       accuracy per model and direction, with 95% intervals
-    results/baseline_per_question.csv    one row per question; correct = False marks a fooled model
+    results/baseline_per_question.csv    one row per triplet; `correct` is False when the flipped sentence scores higher
 
 Accuracy is also reported by edit type and by source of the flip: the first 30
 rows of each file were written by hand; the others were drafted by a language
@@ -28,7 +28,7 @@ model and checked by a native speaker.
 The JSON also has a `same_language` block with the project's first triplet
 definition (anchor = original, positive = English, negative = flipped). The
 flipped sentence is nearly identical to the original, so that score is close
-to 0 and is kept only as a side note.
+to 0. It is reported for reference only.
 """
 
 import argparse
@@ -187,14 +187,14 @@ def score_triplets(model, key, name, flips, flores, batch_size):
 
 
 def write_questions(path, questions):
-    """Save one row per question and report how many fooled the model."""
+    """Save one row per triplet and report how many were answered incorrectly."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(questions[0].keys()))
         writer.writeheader()
         writer.writerows(questions)
-    fooled = sum(not q["correct"] for q in questions)
-    print(f"Saved {path} ({fooled} fooled out of {len(questions)} questions)")
+    incorrect = sum(not q["correct"] for q in questions)
+    print(f"Saved {path} ({incorrect} of {len(questions)} triplets answered incorrectly)")
 
 
 def main():

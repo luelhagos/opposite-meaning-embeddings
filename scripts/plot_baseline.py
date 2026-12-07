@@ -1,4 +1,4 @@
-"""Bar chart of the Step 1 triplet accuracy, for the slides.
+"""Bar chart of the baseline triplet accuracy.
 
 Usage:
     python scripts/plot_baseline.py
@@ -111,12 +111,12 @@ def main():
                 zorder=3,
             )
 
-    # Recessive grid; the 50% line is the level a model reaches by guessing.
+    # Recessive grid; the 50% line marks chance level.
     for y in (0.25, 0.75, 1.0):
         ax.axhline(y, color=GRID, linewidth=0.8, zorder=0)
     ax.axhline(0.5, color=AXIS, linewidth=1, zorder=0)
     ax.text(
-        1.005, 0.5, "guessing", color=INK_SECONDARY, fontsize=9, va="center",
+        1.005, 0.5, "chance", color=INK_SECONDARY, fontsize=9, va="center",
         transform=ax.get_yaxis_transform(),
     )
 
@@ -135,15 +135,15 @@ def main():
         ax.spines[side].set_visible(False)
     ax.spines["bottom"].set_color(AXIS)
 
-    counts = {r["n"] for r in results}
-    sentences = f"{counts.pop()} test sentences" if len(counts) == 1 else "the test sentences"
+    counts = sorted({r["n"] for r in results})
+    sentences = str(counts[0]) if len(counts) == 1 else f"{counts[0]} to {counts[-1]}"
     fig.text(
-        0.09, 0.93, "Does the model pick the true sentence over the flipped one?",
+        0.09, 0.93, "Triplet accuracy of the unmodified models",
         color=INK, fontsize=13, fontweight="bold", ha="left",
     )
     fig.text(
         0.09, 0.875,
-        f"Triplet accuracy on {sentences} per direction. Thin lines show the 95% interval.",
+        f"Test set, {sentences} sentences per direction. Error bars show the 95% confidence interval.",
         color=INK_SECONDARY, fontsize=10, ha="left",
     )
     ax.legend(

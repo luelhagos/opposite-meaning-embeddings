@@ -1,16 +1,18 @@
-"""List test sentences by what fine-tuning did to them, for the error analysis.
+"""List test triplets by the effect of fine-tuning, for the error analysis.
 
 Usage:
     python scripts/error_examples.py
 
 Reads results/baseline_per_question.csv and results/eval_<run>_seed<seed>_per_question.csv
-and writes results/error_examples.md with three lists:
-    - still wrong: wrong in the baseline and in every fine-tuned model
-    - fixed: wrong in the baseline, right in every model trained with flips
-    - fixed only with flips: right in every seed of a run trained with flips and wrong in
-      every seed of its control
-Each entry gives the sentence id, the edit type, the directions concerned, the English
-sentence and the words that differ between the original and the flipped sentence.
+and writes results/error_examples.md with three groups of triplets:
+    - persistent errors: answered incorrectly by the baseline and by every fine-tuned model
+    - corrected errors: answered incorrectly by the baseline and correctly by every model
+      trained with flipped negatives
+    - differences between flipped and random negatives: answered correctly by every seed
+      of a condition trained with flipped negatives and incorrectly by every seed of its control
+Each entry gives the sentence id, the language of the candidates, the query languages
+concerned, the edit type, the words that differ between the original and the flipped
+sentence, and the English sentence.
 """
 
 import argparse
@@ -19,8 +21,19 @@ import difflib
 import sys
 from pathlib import Path
 
-from common import ENGLISH, MODELS, RESULTS_DIR, load_flores
-from summarize_runs import BASELINE, CONTROL_OF, DIRECTIONS, LANG_NAMES, find_runs, read_questions
+from common import EDIT_TYPES, ENGLISH, MODELS, RESULTS_DIR, load_flores
+from summarize_runs import (
+    BASELINE,
+    CONTROL_OF,
+    DIRECTIONS,
+    LABELS,
+    LANG_NAMES,
+    RUN_ORDER,
+    TRAINING_DATA,
+    find_runs,
+    read_questions,
+    table,
+)
 
 
 def read_texts(path, model):
@@ -39,27 +52,40 @@ def changed_words(original, flipped):
     parts = []
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
         if tag != "equal":
-            parts.append(f"{' '.join(a[i1:i2]) or '(nothing)'} → {' '.join(b[j1:j2]) or '(nothing)'}")
+            parts.append(f"{' '.join(a[i1:i2]) or '(none)'} → {' '.join(b[j1:j2]) or '(none)'}")
     return "; ".join(parts)
 
 
-def section(title, note, keys, edit_types, texts, english):
-    """One markdown table. Questions on the same sentence and candidate language share a row."""
+def by_sentence(keys):
+    """Group triplets that share a sentence and a candidate language."""
     rows = {}
     for query_lang, candidate_lang, sentence in keys:
         rows.setdefault((candidate_lang, sentence), []).append(query_lang)
-    lines = [f"## {title}", "", f"{note} {len(keys)} questions on {len(rows)} sentences.", ""]
-    if rows:
-        lines += ["| Sentence | Candidates | Query language | Edit type | Change | English |", "| --- | --- | --- | --- | --- | --- |"]
+    return rows
+
+
+def section(level, title, description, keys, edit_types, texts, english):
+    """One group of triplets as a markdown table, one row per sentence and candidate language."""
+    rows = by_sentence(keys)
+    lines = [f"{'#' * level} {title}", "", f"{description} {len(keys)} triplets from {len(rows)} sentences.", ""]
+    if not rows:
+        return lines
     order = {lang: i for i, lang in enumerate(["tir_Ethi", "arb_Arab"])}
+    body = []
     for (candidate_lang, sentence), queries in sorted(rows.items(), key=lambda r: (order[r[0][0]], r[0][1])):
         key = (queries[0], candidate_lang, sentence)
-        change = changed_words(*texts[key]).replace("|", "\\|")
-        lines.append(
-            f"| {sentence} | {LANG_NAMES[candidate_lang]} | {', '.join(LANG_NAMES[q] for q in sorted(queries))} "
-            f"| {edit_types[key]} | {change} | {english[sentence].replace('|', chr(92) + '|')} |"
+        body.append(
+            [
+                sentence,
+                LANG_NAMES[candidate_lang],
+                ", ".join(LANG_NAMES[q] for q in sorted(queries)),
+                edit_types[key],
+                changed_words(*texts[key]).replace("|", "\\|"),
+                english[sentence].replace("|", "\\|"),
+            ]
         )
-    return lines + [""]
+    header = ["Sentence", "Candidates", "Query language", "Edit type", "Original → flipped", "English sentence"]
+    return lines + [table(header, body), ""]
 
 
 def main():
@@ -74,12 +100,11 @@ def main():
         sys.exit(f"{baseline_file} not found. Run: python scripts/baseline_triplets.py")
     baseline = read_questions(baseline_file, base_name)
     texts = read_texts(baseline_file, base_name)
-    runs = {
-        name: [read_questions(path) for _, path in sorted(seeds.items())]
-        for name, seeds in find_runs(args.results_dir).items()
-    }
-    if not runs:
+    found = find_runs(args.results_dir)
+    if not found:
         sys.exit(f"No eval_<run>_seed<seed>_per_question.csv files in {args.results_dir}")
+    names = [name for name in RUN_ORDER if name in found] + sorted(set(found) - set(RUN_ORDER))
+    runs = {name: [read_questions(path) for _, path in sorted(found[name].items())] for name in names}
     english = {row["id"]: row[ENGLISH] for row in load_flores("devtest")}
 
     order = {direction: i for i, direction in enumerate(DIRECTIONS)}
@@ -87,41 +112,78 @@ def main():
     edit_types = {k: baseline[k][0] for k in keys}
     correct = {BASELINE: [{k: baseline[k][1] for k in keys}]}
     correct.update({name: [{k: seed[k][1] for k in keys} for seed in seeds] for name, seeds in runs.items()})
-    with_flips = [name for name in runs if name in CONTROL_OF]
-    models = with_flips + [name for name in runs if name not in CONTROL_OF]
+    with_flips = [name for name in names if name in CONTROL_OF]
 
-    def always(names, k, value):
-        return all(seed[k] == value for name in names for seed in correct[name])
+    def always(conditions, k, value):
+        return all(seed[k] == value for name in conditions for seed in correct[name])
 
-    still_wrong = [k for k in keys if not baseline[k][1] and always(models, k, False)]
-    fixed = [k for k in keys if not baseline[k][1] and always(with_flips, k, True)]
+    baseline_errors = [k for k in keys if not baseline[k][1]]
+    persistent = [k for k in baseline_errors if always(names, k, False)]
+    corrected = [k for k in baseline_errors if always(with_flips, k, True)]
+    only_with_flips = {
+        name: [k for k in keys if always([name], k, True) and always([CONTROL_OF[name]], k, False)]
+        for name in with_flips
+        if CONTROL_OF[name] in runs
+    }
+
+    def training_data(name):
+        text = TRAINING_DATA.get(name, name)
+        return text[0].lower() + text[1:] if text.startswith("Both") else text
+
+    def count_row(name, group):
+        counts = [sum(edit_types[k] == edit_type for k in group) for edit_type in EDIT_TYPES]
+        return [name, len(group), len(by_sentence(group))] + counts
+
+    overview = [
+        count_row("Errors of the baseline", baseline_errors),
+        count_row("Persistent errors", persistent),
+        count_row("Corrected errors", corrected),
+    ]
+    overview += [
+        count_row(f"Correct with flipped negatives, incorrect in the control: {training_data(name)}", group)
+        for name, group in only_with_flips.items()
+    ]
     lines = [
-        "# Examples for the error analysis",
+        "# Error analysis: example sentences",
         "",
-        f"Base model: `{base_name}`. {len(keys)} test questions, {sum(not baseline[k][1] for k in keys)} of them "
-        f"wrong in the baseline. Fine-tuned models: {', '.join(f'`{m}`' for m in models)}.",
+        f"Base model: `{base_name}`. The test set has {len(keys)} triplets; the baseline answers "
+        f"{len(baseline_errors)} of them incorrectly. A triplet is one query with an original sentence and its "
+        "flipped version as candidates, so a sentence can occur with several query languages. "
+        "Generated by `scripts/error_examples.py`.",
+        "",
+        "## Overview",
+        "",
+        table(["Group", "Triplets", "Sentences"] + [t.capitalize() for t in EDIT_TYPES], overview),
         "",
     ]
     lines += section(
-        "Still wrong", "Wrong in the baseline and in every fine-tuned model.", still_wrong, edit_types, texts, english
+        2, "Persistent errors",
+        "Triplets answered incorrectly by the baseline and by every fine-tuned model, including the controls.",
+        persistent, edit_types, texts, english,
     )
     lines += section(
-        "Fixed", "Wrong in the baseline, right in every model trained with flips.", fixed, edit_types, texts, english
+        2, "Corrected errors",
+        "Triplets answered incorrectly by the baseline and correctly by every model trained with flipped negatives.",
+        corrected, edit_types, texts, english,
     )
-    for name in with_flips:
-        control = CONTROL_OF[name]
-        if control not in runs:
-            continue
-        only = [k for k in keys if always([name], k, True) and always([control], k, False)]
+    if only_with_flips:
+        lines += [
+            "## Triplets answered correctly with flipped negatives and incorrectly by the control",
+            "",
+            "Triplets answered correctly by every seed of a condition trained with flipped negatives and "
+            "incorrectly by every seed of its control, whatever the answer of the baseline.",
+            "",
+        ]
+    for name, group in only_with_flips.items():
         lines += section(
-            f"Right with `{name}`, wrong with `{control}`",
-            "Right in every seed of the run trained with flips, wrong in every seed of the control.",
-            only, edit_types, texts, english,
+            3, LABELS.get(name, name),
+            f"Compared with: {LABELS.get(CONTROL_OF[name], CONTROL_OF[name])}.",
+            group, edit_types, texts, english,
         )
     out = args.results_dir / "error_examples.md"
     out.write_text("\n".join(lines), encoding="utf-8")
     print(f"Saved {out}")
-    print(f"still wrong: {len(still_wrong)} | fixed: {len(fixed)}")
+    print(f"persistent errors: {len(persistent)} | corrected errors: {len(corrected)}")
 
 
 if __name__ == "__main__":

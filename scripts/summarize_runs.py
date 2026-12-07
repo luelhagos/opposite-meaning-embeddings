@@ -1,4 +1,4 @@
-"""Summarize the fine-tuning runs: accuracy over seeds and paired comparisons.
+"""Summarize the fine-tuning runs: accuracy over seeds and paired differences.
 
 Usage:
     python scripts/summarize_runs.py
@@ -6,20 +6,21 @@ Usage:
 Reads from results/:
     baseline_per_question.csv, sanity_retrieval.json      the unmodified model
     eval_<run>_seed<seed>.json, ..._per_question.csv      one pair per fine-tuned model
-    train_<run>_seed<seed>.json                           validation scores of each run
+    train_<run>_seed<seed>.json                           settings and validation scores of each run
 
 Writes results/summary.json and results/summary.md:
+    - the conditions and the number of training examples of each
     - triplet accuracy by direction and by edit type, as the mean over seeds with the
       lowest and the highest seed
+    - paired differences: every condition against the baseline, and every condition
+      trained with flipped negatives against its control
     - translation retrieval accuracy and validation accuracy
-    - paired differences: every run against the baseline, and every run trained on
-      flips against its control
 
-A paired difference compares two models on the same questions. For each question the
-share of seeds that answer it correctly is taken per model; the difference is the mean
-of these shares over the questions. The 95% interval comes from resampling the test
-sentences 10,000 times (bootstrap). Sentences are resampled, not questions, so that the
-questions of one sentence stay together. The interval covers the choice of test
+A paired difference compares two conditions on the same test triplets. For each triplet
+the share of seeds that answer it correctly is taken per condition; the difference is the
+mean of these shares over the triplets. The 95% interval comes from resampling the test
+sentences 10,000 times (bootstrap). Sentences are resampled, not triplets, so that the
+triplets of one sentence stay together. The interval covers the choice of test
 sentences; the spread between seeds is shown separately in the accuracy tables.
 """
 
@@ -45,10 +46,35 @@ CONTROL_OF = {
     "both": "control",
     "negation": "control",
 }
+# Names of the conditions in tables and charts.
+LABELS = {
+    BASELINE: "Baseline (no fine-tuning)",
+    "tigrinya": "Flipped negatives, Tigrinya",
+    "arabic": "Flipped negatives, Arabic",
+    "both": "Flipped negatives, both languages",
+    "negation": "Flipped negatives, both languages, negation only",
+    "control_tigrinya": "Random negatives, Tigrinya (control)",
+    "control_arabic": "Random negatives, Arabic (control)",
+    "control": "Random negatives, both languages (control)",
+}
+TRAINING_DATA = {
+    "tigrinya": "Tigrinya",
+    "arabic": "Arabic",
+    "both": "Both languages",
+    "negation": "Both languages, negation only",
+}
 DIRECTIONS = [(ENGLISH, "tir_Ethi"), ("arb_Arab", "tir_Ethi"), (ENGLISH, "arb_Arab"), ("tir_Ethi", "arb_Arab")]
 LANG_NAMES = {"eng_Latn": "English", "tir_Ethi": "Tigrinya", "arb_Arab": "Arabic"}
 QUESTIONS_FILE = re.compile(r"^eval_(?P<run>.+)_seed(?P<seed>\d+)_per_question\.csv$")
 ALL = "all"
+NEGATION_NOTE = (
+    "The condition trained on negation flips only has no control of its own. It is compared with the "
+    "control trained on both languages, which uses more training examples."
+)
+
+
+def label(model):
+    return LABELS.get(model, f"`{model}`")
 
 
 def direction_name(direction):
@@ -73,7 +99,7 @@ def read_json(path):
 
 
 def find_runs(results_dir):
-    """Map run name to {seed: path of the per-question file}."""
+    """Map run name to {seed: path of the per-triplet file}."""
     runs = {}
     for path in sorted(results_dir.glob("eval_*_per_question.csv")):
         match = QUESTIONS_FILE.match(path.name)
@@ -83,7 +109,7 @@ def find_runs(results_dir):
 
 
 def seed_stats(matrix, mask):
-    """Accuracy on the masked questions: mean, lowest and highest seed."""
+    """Accuracy on the masked triplets: mean, lowest and highest seed."""
     per_seed = matrix[:, mask].mean(axis=1)
     return {
         "n": int(mask.sum()),
@@ -96,9 +122,9 @@ def seed_stats(matrix, mask):
 
 
 def paired_difference(a, b, mask, ids, rng, resamples):
-    """Accuracy of a minus accuracy of b on the masked questions, with a bootstrap 95% interval.
+    """Accuracy of a minus accuracy of b on the masked triplets, with a bootstrap 95% interval.
 
-    a and b are seed-by-question matrices of 0 and 1.
+    a and b are seed-by-triplet matrices of 0 and 1.
     """
     difference = a[:, mask].mean(axis=0) - b[:, mask].mean(axis=0)
     sentences, index = np.unique(ids[mask], return_inverse=True)
@@ -116,9 +142,9 @@ def paired_difference(a, b, mask, ids, rng, resamples):
 
 
 def rounded(obj):
-    """A copy with every float rounded to four decimals, for the result file."""
+    """A copy with every float rounded to six decimals, for the result file."""
     if isinstance(obj, float):
-        return round(obj, 4)
+        return round(obj, 6)
     if isinstance(obj, dict):
         return {key: rounded(value) for key, value in obj.items()}
     if isinstance(obj, list):
@@ -130,6 +156,12 @@ def percent(value):
     return f"{100 * value:.1f}"
 
 
+def signed(value):
+    """A signed number with one decimal and a typographic minus sign; zero carries no sign."""
+    text = f"{value:+.1f}"
+    return "0.0" if text in ("+0.0", "-0.0") else text.replace("-", "−")
+
+
 def accuracy_cell(stats):
     if stats["seeds"] == 1:
         return percent(stats["mean"])
@@ -138,7 +170,7 @@ def accuracy_cell(stats):
 
 def difference_cell(entry):
     low, high = entry["ci95"]
-    text = f"{100 * entry['difference']:+.1f} [{100 * low:+.1f}, {100 * high:+.1f}]"
+    text = f"{signed(100 * entry['difference'])} [{signed(100 * low)}, {signed(100 * high)}]"
     return f"**{text}**" if low > 0 or high < 0 else text
 
 
@@ -173,7 +205,7 @@ def main():
     ids = np.array([k[2] for k in keys])
     edit_types = np.array([baseline[k][0] for k in keys])
 
-    # One seed-by-question matrix of 0 and 1 per model.
+    # One seed-by-triplet matrix of 0 and 1 per condition.
     correct = {BASELINE: np.array([[baseline[k][1] for k in keys]], dtype=float)}
     seeds = {BASELINE: [0]}
     names = [name for name in RUN_ORDER if name in runs] + sorted(set(runs) - set(RUN_ORDER))
@@ -206,10 +238,10 @@ def main():
                 )
 
     rng = np.random.default_rng(args.seed)
-    pairs = [(name, BASELINE) for name in names]
-    pairs += [(name, CONTROL_OF[name]) for name in names if CONTROL_OF.get(name) in correct]
+    against_baseline = [(name, BASELINE) for name in names]
+    against_control = [(name, CONTROL_OF[name]) for name in names if CONTROL_OF.get(name) in correct]
     comparisons = []
-    for model, against in pairs:
+    for model, against in against_baseline + against_control:
         for scope, scope_mask in scopes:
             for edit_type in [ALL] + EDIT_TYPES:
                 mask = scope_mask if edit_type == ALL else scope_mask & (edit_types == edit_type)
@@ -223,25 +255,36 @@ def main():
                     }
                 )
 
-    # Translation retrieval and validation, from the JSON files of each run.
-    retrieval, validation = [], []
+    # Conditions, translation retrieval and validation, from the JSON files of each run.
+    conditions, retrieval, validation = [], [], []
     sanity_file = args.results_dir / "sanity_retrieval.json"
     if sanity_file.exists():
         for row in read_json(sanity_file)["results"]:
             if row["model"] == base_name and row["target"] == ENGLISH:
                 retrieval.append({"model": BASELINE, "source": row["source"], "seeds": 1, "per_seed": [row["top1_accuracy"]]})
     for name in names:
-        by_lang, before, after, seconds = {}, {}, {}, []
+        by_lang, before, after, seconds, condition = {}, {}, {}, [], None
         for seed in seeds[name]:
             for row in read_json(args.results_dir / f"eval_{name}_seed{seed}.json")["retrieval"]:
                 by_lang.setdefault(row["source"], []).append(row["top1_accuracy"])
             train_file = args.results_dir / f"train_{name}_seed{seed}.json"
             if train_file.exists():
                 train = read_json(train_file)
+                settings = train["run"]["settings"]
+                condition = {
+                    "model": name,
+                    "langs": settings["langs"],
+                    "negatives": settings["negatives"],
+                    "edit_types": settings["edit_types"],
+                    "train_examples": train["train_examples"],
+                    "seeds": seeds[name],
+                }
                 seconds.append(train["train_seconds"])
                 for lang in LANGS:
                     before.setdefault(lang, []).append(train["validation_before"][lang]["accuracy"])
                     after.setdefault(lang, []).append(train["validation_after"][lang]["accuracy"])
+        if condition:
+            conditions.append(condition)
         for lang, values in by_lang.items():
             retrieval.append({"model": name, "source": lang, "seeds": len(values), "per_seed": values})
         for lang in after:
@@ -269,7 +312,8 @@ def main():
         "base_model": base_name,
         "bootstrap_resamples": args.resamples,
         "bootstrap_seed": args.seed,
-        "questions": len(keys),
+        "triplets": len(keys),
+        "sentences": len(set(ids.tolist())),
     }
     write_json(
         args.results_dir / "summary.json",
@@ -279,7 +323,8 @@ def main():
                 "time_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                 "settings": settings,
             },
-            "models": {model: {"seeds": seeds[model]} for model in models},
+            "models": {model: {"label": label(model), "seeds": seeds[model]} for model in models},
+            "conditions": conditions,
             "accuracy": rounded(accuracy),
             "retrieval": rounded(retrieval),
             "validation": rounded(validation),
@@ -299,21 +344,69 @@ def main():
             pick(comparisons, model=model, against=against, edit_type=edit_type, **scope_fields(scope))
         )
 
-    scope_names = ["All questions"] + [direction_name(d) for d in DIRECTIONS]
+    def difference_tables(pairs, row_name, row_label):
+        return [
+            "",
+            "### By direction",
+            "",
+            table(
+                [row_name] + scope_names,
+                [[row_label(m)] + [difference_of(m, a, s) for s in scope_keys] for m, a in pairs],
+            ),
+            "",
+            "### By edit type, all directions",
+            "",
+            table(
+                [row_name] + type_names,
+                [[row_label(m)] + [difference_of(m, a, ALL, t) for t in EDIT_TYPES] for m, a in pairs],
+            ),
+        ]
+
+    scope_names = ["All directions"] + [direction_name(d) for d in DIRECTIONS]
     scope_keys = [scope for scope, _ in scopes]
-    parts = ["# Fine-tuning results", ""]
-    parts += [
-        f"Base model: `{base_name}`. Accuracy in percent, as the mean over seeds with the lowest and the "
-        "highest seed in brackets. Differences in percentage points with a 95% bootstrap interval over "
-        "test sentences; bold where the interval excludes zero. Many comparisons are shown, so a single "
-        "bold cell is weak evidence on its own.",
+    type_names = [edit_type.capitalize() for edit_type in EDIT_TYPES]
+    seed_counts = sorted({len(seeds[name]) for name in names})
+    parts = [
+        "# Fine-tuning results",
+        "",
+        f"Base model: `{base_name}`. {len(names)} fine-tuning conditions, "
+        f"{' or '.join(str(c) for c in seed_counts)} seeds each, evaluated on {len(keys)} test triplets from "
+        f"{settings['sentences']} sentences. Generated by `scripts/summarize_runs.py`.",
+        "",
+        "## Notation",
+        "",
+        "- **Triplet accuracy**: the share of test triplets in which the original sentence is more similar to "
+        "the query than the flipped sentence, in percent.",
+        "- **Mean (lowest–highest)**: the mean over the seeds, with the lowest and the highest seed in brackets.",
+        "- **Difference**: the accuracy of one condition minus that of another on the same triplets, in "
+        f"percentage points, with a 95% bootstrap interval over test sentences ({args.resamples:,} resamples). "
+        "Bold marks an interval that excludes zero. The tables contain many comparisons, so a single bold "
+        "cell is weak evidence on its own.",
+        "",
+        "## Conditions",
+        "",
+        table(
+            ["Condition", "Run", "Training languages", "Negatives", "Edit types", "Training examples", "Seeds"],
+            [[label(BASELINE)] + ["–"] * 6]
+            + [
+                [
+                    label(c["model"]),
+                    f"`{c['model']}`",
+                    ", ".join(LANG_NAMES[lang] for lang in c["langs"]),
+                    "flipped sentences" if c["negatives"] == "flipped" else "random sentences",
+                    "all" if len(c["edit_types"]) == len(EDIT_TYPES) else ", ".join(c["edit_types"]),
+                    f"{c['train_examples']:,}",
+                    len(c["seeds"]),
+                ]
+                for c in conditions
+            ],
+        ),
         "",
         "## Triplet accuracy by direction",
         "",
-        table(
-            ["Model", "Seeds"] + scope_names,
-            [[model, len(seeds[model])] + [accuracy_of(model, s) for s in scope_keys] for model in models],
-        ),
+        "Direction: language of the query → language of the two candidates.",
+        "",
+        table(["Condition"] + scope_names, [[label(m)] + [accuracy_of(m, s) for s in scope_keys] for m in models]),
         "",
         "## Triplet accuracy by edit type",
     ]
@@ -323,36 +416,36 @@ def main():
             f"### {scope_name}",
             "",
             table(
-                ["Model"] + EDIT_TYPES,
-                [[model] + [accuracy_of(model, scope, t) for t in EDIT_TYPES] for model in models],
+                ["Condition"] + type_names,
+                [[label(m)] + [accuracy_of(m, scope, t) for t in EDIT_TYPES] for m in models],
             ),
         ]
-    parts += [
-        "",
-        "## Paired differences by direction",
-        "",
-        table(
-            ["Model", "Against"] + scope_names,
-            [[model, against] + [difference_of(model, against, s) for s in scope_keys] for model, against in pairs],
-        ),
-        "",
-        "## Paired differences by edit type, all questions",
-        "",
-        table(
-            ["Model", "Against"] + EDIT_TYPES,
-            [[model, against] + [difference_of(model, against, ALL, t) for t in EDIT_TYPES] for model, against in pairs],
-        ),
-    ]
+    parts += ["", "## Differences from the baseline"]
+    parts += difference_tables(against_baseline, "Condition", label)
+    if against_control:
+        parts += [
+            "",
+            "## Differences between flipped and random negatives",
+            "",
+            "Each condition trained with flipped negatives minus its control, which is trained on the same "
+            "sentences with random negatives.",
+        ]
+        if "negation" in dict(against_control):
+            parts[-1] += " " + NEGATION_NOTE
+        parts += difference_tables(against_control, "Training data", lambda m: TRAINING_DATA.get(m, f"`{m}`"))
     if retrieval:
         sources = [lang for lang in LANGS if any(row["source"] == lang for row in retrieval)]
         parts += [
             "",
-            "## Translation retrieval, top-1 accuracy",
+            "## Translation retrieval",
+            "",
+            "Top-1 accuracy in retrieving the English translation among the 1,012 FLORES-200 devtest sentences, "
+            "in percent.",
             "",
             table(
-                ["Model"] + [f"{LANG_NAMES[lang]} → English" for lang in sources],
+                ["Condition"] + [f"{LANG_NAMES[lang]} → English" for lang in sources],
                 [
-                    [model] + [accuracy_cell(pick(retrieval, model=model, source=lang)) for lang in sources]
+                    [label(model)] + [accuracy_cell(pick(retrieval, model=model, source=lang)) for lang in sources]
                     for model in models
                     if any(row["model"] == model for row in retrieval)
                 ],
@@ -361,13 +454,25 @@ def main():
     if validation:
         parts += [
             "",
-            "## Validation accuracy, English query",
+            "## Validation accuracy",
+            "",
+            "Triplet accuracy with an English query on the flips of the 100 training sentences held out of "
+            "every run, before and after fine-tuning (mean over seeds), and the mean training time.",
             "",
             table(
-                ["Model", "Language", "Before", "After (mean)", "Training seconds (mean)"],
+                ["Condition"]
+                + [f"{LANG_NAMES[lang]}, {moment}" for lang in LANGS for moment in ("before", "after")]
+                + ["Training time (s)"],
                 [
-                    [row["model"], LANG_NAMES[row["lang"]], percent(row["before"]), percent(row["after_mean"]), f"{row['mean_train_seconds']:.0f}"]
-                    for row in validation
+                    [label(name)]
+                    + [
+                        percent(pick(validation, model=name, lang=lang)[field])
+                        for lang in LANGS
+                        for field in ("before", "after_mean")
+                    ]
+                    + [f"{pick(validation, model=name, lang=LANGS[0])['mean_train_seconds']:.0f}"]
+                    for name in names
+                    if any(row["model"] == name for row in validation)
                 ],
             ),
         ]

@@ -4,9 +4,9 @@ Usage:
     python scripts/plot_runs.py
 
 Reads results/summary.json and writes three files to results/:
-    runs_by_direction.png    accuracy per direction: runs trained on flips, their controls, the baseline
-    runs_by_edit_type.png    the same per edit type, over all questions
-    runs_differences.png     paired differences against the baseline and against the control
+    runs_by_direction.png    accuracy per direction: flipped negatives, random negatives, baseline
+    runs_by_edit_type.png    the same per edit type, over all directions
+    runs_differences.png     paired differences from the baseline and from the control
 Run scripts/summarize_runs.py first.
 """
 
@@ -34,18 +34,18 @@ ROWS = [
     ("tigrinya", "control_tigrinya", "Tigrinya"),
     ("arabic", "control_arabic", "Arabic"),
     ("both", "control", "Both languages"),
-    ("negation", "control", "Both, negation\nflips only"),
+    ("negation", "control", "Both languages,\nnegation only"),
 ]
 CONTROL_LABELS = {
     "control_tigrinya": "Tigrinya (control)",
     "control_arabic": "Arabic (control)",
     "control": "Both languages (control)",
 }
-NOTE = "The run on negation flips has no control of its own; it is compared with the control on both languages."
+NOTE = "The negation-only condition is compared with the control trained on both languages."
 # multilingual-E5 keeps its colour from the baseline chart; controls are grey and
 # square, so the two groups differ in shape as well as in colour.
-FLIPS = {"color": "#f47230", "marker": "o", "label": "trained with flipped sentences"}
-CONTROL = {"color": "#9c9c9c", "marker": "s", "label": "control: random sentences instead of flips"}
+FLIPS = {"color": "#f47230", "marker": "o", "label": "flipped sentences as negatives"}
+CONTROL = {"color": "#9c9c9c", "marker": "s", "label": "random sentences as negatives (control)"}
 INK, INK_SECONDARY, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
 LANE = 0.17  # vertical offset of the two marks of one row
 
@@ -95,7 +95,7 @@ def heading(fig, axes_left, title, subtitle, handles):
         columnspacing=1.6, borderaxespad=0,
     )
     fig.text(
-        axes_left - 0.012, 1 - (top - 0.1) / height, "Training sentences", color=INK_SECONDARY, fontsize=9,
+        axes_left - 0.012, 1 - (top - 0.1) / height, "Training data", color=INK_SECONDARY, fontsize=9,
         ha="right",
     )
     fig.text(left, 0.16 / height, NOTE, color=INK_SECONDARY, fontsize=8.5, ha="left")
@@ -136,7 +136,7 @@ def accuracy_chart(summary, panels, title, subtitle, out, columns):
         if index % columns:
             ax.tick_params(labelleft=False)
         ax.set_title(name, loc="left", color=INK, fontsize=10.5, fontweight="bold", pad=7)
-        ax.set_title(f"{baseline['n']} questions", loc="right", color=INK_SECONDARY, fontsize=9, pad=7)
+        ax.set_title(f"n = {baseline['n']}", loc="right", color=INK_SECONDARY, fontsize=9, pad=7)
     for ax in axes.flat[len(panels):]:
         ax.set_visible(False)
 
@@ -145,7 +145,7 @@ def accuracy_chart(summary, panels, title, subtitle, out, columns):
         [
             legend_handle(FLIPS),
             legend_handle(CONTROL),
-            Line2D([], [], color=INK_SECONDARY, linewidth=1, label="baseline, no fine-tuning"),
+            Line2D([], [], color=INK_SECONDARY, linewidth=1, label="baseline (no fine-tuning)"),
         ],
     )
     fig.savefig(out, facecolor="white")
@@ -164,15 +164,15 @@ def difference_chart(summary, out):
     against_baseline += [(model, "baseline", label, CONTROL) for model, label in CONTROL_LABELS.items()]
     against_control = [(run, control, label.replace("\n", " "), FLIPS) for run, control, label in ROWS]
     groups = [
-        ("Against the baseline", [row for row in against_baseline if row[:2] in comparisons]),
-        ("Trained with flips, against the control", [row for row in against_control if row[:2] in comparisons]),
+        ("Each condition minus the baseline", [row for row in against_baseline if row[:2] in comparisons]),
+        ("Flipped negatives minus random negatives", [row for row in against_control if row[:2] in comparisons]),
     ]
     groups = [group for group in groups if group[1]]
     bounds = [100 * v for _, rows in groups for row in rows for v in comparisons[row[:2]]["ci95"]]
     low, high = math.floor(min(bounds + [0]) - 0.5), math.ceil(max(bounds) + 0.5)
 
-    questions = summary["run"]["settings"]["questions"]
-    subtitle = f"Difference over all {questions} test questions, mean of the seeds. Lines show the 95% interval."
+    triplets = summary["run"]["settings"]["triplets"]
+    subtitle = f"All {triplets} test triplets, mean over the seeds. Lines show the 95% bootstrap interval."
     counts = [len(rows) for _, rows in groups]
     top = top_space(subtitle)
     height = top + 0.37 * sum(counts) + 0.75 * (len(groups) - 1) + 1.15
@@ -203,7 +203,7 @@ def difference_chart(summary, out):
     )
 
     heading(
-        fig, 0.29, "How much of the gain comes from the flipped sentences?", subtitle,
+        fig, 0.29, "Paired differences in triplet accuracy", subtitle,
         [legend_handle(FLIPS), legend_handle(CONTROL)],
     )
     fig.savefig(out, facecolor="white")
@@ -224,20 +224,20 @@ def main():
     args.out_dir.mkdir(parents=True, exist_ok=True)
 
     seeds = max(len(model["seeds"]) for model in summary["models"].values())
-    spread = f"Mean of {seeds} seeds; lines span the lowest and the highest seed."
+    spread = f"Markers show the mean of {seeds} seeds; lines span the lowest and the highest seed."
     accuracy_chart(
         summary,
         [(f"{LANG_NAMES[q]} → {LANG_NAMES[c]}", (q, c, ALL)) for q, c in DIRECTIONS],
-        "Does training with flipped sentences beat the control?",
-        f"Triplet accuracy on the test set, by language of the query → language of the two candidates.\n{spread}",
+        "Triplet accuracy after fine-tuning, by direction",
+        f"Test set, by language of the query → language of the two candidates.\n{spread}",
         args.out_dir / "runs_by_direction.png",
         columns=2,
     )
     accuracy_chart(
         summary,
         [(edit_type.capitalize(), (ALL, ALL, edit_type)) for edit_type in EDIT_TYPES],
-        "Which kinds of flip does fine-tuning help with?",
-        f"Triplet accuracy over all four directions, by edit type. {spread}",
+        "Triplet accuracy after fine-tuning, by edit type",
+        f"Test set, all four directions.\n{spread}",
         args.out_dir / "runs_by_edit_type.png",
         columns=3,
     )

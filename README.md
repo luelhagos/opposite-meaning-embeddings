@@ -5,122 +5,258 @@ small change, such as adding "not", reverses the meaning. This project measures 
 that happens in Tigrinya and Arabic, fine-tunes a model to correct it, and tests whether a
 correction learned in one language transfers to the other.
 
+## Summary of results
+
+- Without fine-tuning, multilingual-E5 prefers the original sentence to its flipped version
+  in 83.8% of 758 test triplets. Accuracy is 93.3% for English → Arabic and between 78.9%
+  and 81.6% in the three directions that involve Tigrinya. Antonym substitutions are the
+  hardest edit type (69.7%).
+- Fine-tuning with flipped sentences as negatives raises accuracy to between 87.5% and
+  88.8%, depending on the training data.
+- Controls trained with random negatives reach 85.2% to 87.1%. The gain that can be
+  attributed to the flipped negatives is +3.6 percentage points (95% interval +1.0 to +6.2)
+  for Arabic training data and +0.4 (−1.5 to +2.2) for Tigrinya training data.
+- Flipped negatives in Arabic alone improve accuracy on Tigrinya candidates by about five
+  percentage points, while the Arabic control gains at most 2.5 points. This indicates
+  transfer from Arabic to Tigrinya. In the other direction, Tigrinya flipped negatives do
+  not improve on their control.
+- Training on negation flips alone raises negation accuracy to 98.4% but improves antonym
+  accuracy no more than the control does. Antonym substitutions remain the hardest edit
+  type after fine-tuning (at most 78.0%).
+
+## Research questions
+
+- **RQ1.** How often do pretrained multilingual embedding models rate a flipped sentence
+  as closer to the query than the original sentence?
+- **RQ2.** Does fine-tuning with flipped sentences as hard negatives reduce these errors,
+  beyond what fine-tuning with random negatives achieves?
+- **RQ3.** Does an improvement learned in Arabic transfer to Tigrinya, and the reverse?
+- **RQ4.** Does the model learn the change in meaning, or only to detect negation words?
+  This is tested by training on negation flips alone and evaluating on antonym and number
+  flips.
+
 ## Method
 
-1. **Test set.** We take FLORES-200 sentences with their human Arabic and Tigrinya
-   translations. For each sentence we write a flipped version that differs by one word or
-   number and has a different meaning. Each flip is labelled as `negation`, `antonym` or
-   `number`. The first 30 flips per language were written by native speakers; the others
-   were drafted by a language model and checked by a native speaker.
-2. **Evaluation.** The model receives a query and two candidates: the original sentence and
-   its flipped version. It is correct when the original has the higher cosine similarity to
-   the query. We report triplet accuracy, the share of correct decisions. Chance level is 50%.
-3. **Models.** LaBSE and multilingual-E5 (base), evaluated without modification. Arabic is
-   among their training languages; Tigrinya is not.
-4. **Fine-tuning.** multilingual-E5 is fine-tuned with a contrastive objective that uses
-   flipped sentences as hard negatives. The training conditions are Arabic only, Tigrinya
-   only, both languages, and negation flips only. Each is compared with a control that is
-   trained on the same sentences with a random sentence in place of the flipped one.
-5. **Transfer.** We evaluate whether training on one language improves accuracy on the other.
+- **Flipped sentences.** A flipped sentence, or flip, differs from the original sentence by
+  one minimal edit, usually a single word or number, and has a different meaning. Each flip
+  is labelled by edit type: `negation`, `antonym` or `number`.
+- **Test set.** FLORES-200 devtest sentences with their human Tigrinya and Arabic
+  translations, each paired with a flip in the same language: 185 Tigrinya and 194 Arabic
+  sentences. The first 30 flips per language were written by native speakers; the others
+  were drafted by a language model and checked by a native speaker.
+- **Evaluation.** A test triplet consists of a query in one language and two candidates in
+  another: the original sentence and its flip. The triplet is answered correctly when the
+  original has the higher cosine similarity to the query. Triplet accuracy is the share of
+  triplets answered correctly; chance level is 50%. Four directions are evaluated, written
+  as query language → candidate language: English → Tigrinya, Arabic → Tigrinya,
+  English → Arabic and Tigrinya → Arabic, 758 triplets in total.
+- **Models.** LaBSE and multilingual-E5 (base). Arabic is among the languages that both
+  models list as supported; Tigrinya is not.
+- **Fine-tuning.** multilingual-E5 is fine-tuned with a contrastive (InfoNCE) objective on
+  an English sentence, its translation and a negative. In four conditions the negative is
+  the flip of the translation: Tigrinya only, Arabic only, both languages, and both
+  languages with negation flips only. In three control conditions the negative is a random
+  sentence of the same language. The training sentences come from the FLORES-200 dev
+  split, which shares no sentence with the test set. Each condition is run with three seeds.
+- **Statistics.** Baseline accuracy is reported with 95% Wilson confidence intervals.
+  Fine-tuned conditions are reported as the mean over the seeds. Two conditions are
+  compared on the same triplets, with a 95% bootstrap interval from resampling the test
+  sentences.
 
-## Baseline results
+## Results
 
-Triplet accuracy of the unmodified models on the full test set, by direction (query
-language → candidate language). The 95% confidence intervals are between ±3 and ±7
-percentage points.
+### Baseline (RQ1)
+
+Triplet accuracy of the unmodified models on the test set, in percent, with 95% Wilson
+confidence intervals. A direction is the language of the query → the language of the two
+candidates.
 
 | Direction | Sentences | LaBSE | multilingual-E5 |
 | --- | --- | --- | --- |
-| English → Tigrinya | 185 | 65% | 82% |
-| Arabic → Tigrinya | 185 | 67% | 79% |
-| English → Arabic | 194 | 96% | 93% |
-| Tigrinya → Arabic | 194 | 66% | 81% |
+| English → Tigrinya | 185 | 65.4 [58.3, 71.9] | 81.6 [75.4, 86.5] |
+| Arabic → Tigrinya | 185 | 67.0 [60.0, 73.4] | 78.9 [72.5, 84.2] |
+| English → Arabic | 194 | 95.9 [92.1, 97.9] | 93.3 [88.9, 96.0] |
+| Tigrinya → Arabic | 194 | 66.0 [59.1, 72.3] | 80.9 [74.8, 85.8] |
 
-![Triplet accuracy by direction](results/baseline_accuracy.png)
+![Triplet accuracy of the unmodified models by direction](results/baseline_accuracy.png)
 
-Accuracy by edit type, with an English query:
+Triplet accuracy by edit type, with an English query:
 
-| Candidates | Model | negation | antonym | number |
+| Candidates | Model | Negation | Antonym | Number |
 | --- | --- | --- | --- | --- |
-| Tigrinya | LaBSE | 63% | 63% | 71% |
-| Tigrinya | multilingual-E5 | 95% | 67% | 86% |
-| Arabic | LaBSE | 96% | 94% | 100% |
-| Arabic | multilingual-E5 | 100% | 86% | 96% |
+| Tigrinya | LaBSE | 63.5 | 63.0 | 71.4 |
+| Tigrinya | multilingual-E5 | 95.2 | 67.1 | 85.7 |
+| Arabic | LaBSE | 95.8 | 93.5 | 100.0 |
+| Arabic | multilingual-E5 | 100.0 | 85.7 | 95.6 |
 
 - With an English query, both models separate original and flipped sentences more reliably
   in Arabic than in Tigrinya.
-- With a Tigrinya query, accuracy on Arabic candidates falls to 66% for LaBSE and 81% for
-  multilingual-E5.
+- With a Tigrinya query, accuracy on Arabic candidates falls to 66.0% for LaBSE and 80.9%
+  for multilingual-E5.
 - multilingual-E5 detects negation in Tigrinya but often misses antonym substitutions.
   LaBSE is weak on all three edit types in Tigrinya.
-- Both models represent Tigrinya to a useful degree despite not being trained on it. In
-  translation retrieval over 1,012 FLORES sentences, top-1 accuracy for Tigrinya → English
-  is 79% for LaBSE and 89% for multilingual-E5. Both reach 100% for Arabic → English.
+- Both models represent Tigrinya to a useful degree although it is not among their listed
+  languages. In translation retrieval over 1,012 FLORES-200 sentences, top-1 accuracy for
+  Tigrinya → English is 78.6% for LaBSE and 88.7% for multilingual-E5. Both reach 100.0%
+  for Arabic → English.
 
-## Fine-tuning results
+### Fine-tuned models
 
-multilingual-E5 was fine-tuned in seven conditions with three seeds each. Triplet accuracy
-on the test set, as the mean over the seeds:
+multilingual-E5 was fine-tuned in seven conditions with three seeds each. Four conditions
+use flipped sentences as negatives; three controls use the same training sentences with
+random negatives. The table gives triplet accuracy on the test set in percent, as the mean
+over the three seeds.
 
-| Training data | All questions | English → Tigrinya | Arabic → Tigrinya | English → Arabic | Tigrinya → Arabic |
+| Condition | All directions | English → Tigrinya | Arabic → Tigrinya | English → Arabic | Tigrinya → Arabic |
 | --- | --- | --- | --- | --- | --- |
-| Baseline, no fine-tuning | 83.8% | 81.6% | 78.9% | 93.3% | 80.9% |
-| Tigrinya flips | 87.5% | 84.7% | 83.6% | 96.2% | 85.2% |
-| Arabic flips | 88.8% | 86.5% | 84.3% | 96.7% | 87.3% |
-| Flips in both languages | 88.4% | 86.5% | 85.2% | 95.7% | 85.9% |
-| Negation flips only, both languages | 88.0% | 84.1% | 84.7% | 96.2% | 86.4% |
-| Control, Tigrinya | 87.1% | 82.9% | 84.3% | 95.0% | 85.9% |
-| Control, Arabic | 85.2% | 80.9% | 81.4% | 95.0% | 83.2% |
-| Control, both languages | 86.5% | 81.1% | 82.3% | 95.2% | 86.9% |
+| Baseline (no fine-tuning) | 83.8 | 81.6 | 78.9 | 93.3 | 80.9 |
+| Flipped negatives, Tigrinya | 87.5 | 84.7 | 83.6 | 96.2 | 85.2 |
+| Flipped negatives, Arabic | 88.8 | 86.5 | 84.3 | 96.7 | 87.3 |
+| Flipped negatives, both languages | 88.4 | 86.5 | 85.2 | 95.7 | 85.9 |
+| Flipped negatives, both languages, negation only | 88.0 | 84.1 | 84.7 | 96.2 | 86.4 |
+| Random negatives, Tigrinya (control) | 87.1 | 82.9 | 84.3 | 95.0 | 85.9 |
+| Random negatives, Arabic (control) | 85.2 | 80.9 | 81.4 | 95.0 | 83.2 |
+| Random negatives, both languages (control) | 86.5 | 81.1 | 82.3 | 95.2 | 86.9 |
 
-![Triplet accuracy by direction for each run and its control](results/runs_by_direction.png)
+![Triplet accuracy after fine-tuning, by direction](results/runs_by_direction.png)
 
-Paired differences over all 758 test questions, in percentage points, with a 95% interval
-from resampling the test sentences:
+Every fine-tuned model is more accurate than the baseline over all directions. The
+conditions with flipped negatives reach 87.5% to 88.8%, the controls 85.2% to 87.1%, and
+the baseline 83.8%.
 
-| Trained with flips on | Against the baseline | Against its control |
+### Effect of the flipped negatives (RQ2)
+
+Paired differences in triplet accuracy over all 758 test triplets, in percentage points,
+with 95% bootstrap intervals over test sentences.
+
+| Training data | Flipped negatives − baseline | Random negatives − baseline | Flipped − random negatives |
+| --- | --- | --- | --- |
+| Tigrinya | +3.7 [+1.2, +6.3] | +3.3 [+1.3, +5.5] | +0.4 [−1.5, +2.2] |
+| Arabic | +5.0 [+2.5, +7.6] | +1.5 [−0.7, +3.7] | +3.6 [+1.0, +6.2] |
+| Both languages | +4.6 [+2.1, +7.2] | +2.7 [+0.7, +4.9] | +1.9 [−0.1, +4.0] |
+| Both languages, negation only | +4.2 [+1.7, +6.6] | +2.7 [+0.7, +4.9] | +1.5 [−0.2, +3.1] |
+
+The negation-only condition has no control of its own and is compared with the control
+trained on both languages.
+
+![Paired differences in triplet accuracy](results/runs_differences.png)
+
+- All four conditions with flipped negatives improve on the baseline, by +3.7 to +5.0
+  percentage points, and all four intervals exclude zero.
+- The controls improve on the baseline by +1.5 to +3.3 points; the interval of the Arabic
+  control includes zero. Part of the improvement therefore comes from fine-tuning on
+  translation pairs and not from the flipped negatives.
+- The gain attributable to the flipped negatives depends on the training language. It is
+  +3.6 [+1.0, +6.2] points for Arabic, +1.9 [−0.1, +4.0] for both languages, with an
+  interval that includes zero, and +0.4 [−1.5, +2.2] for Tigrinya.
+
+### Cross-lingual transfer (RQ3)
+
+Triplet accuracy on candidates in the language that was not used in training, in percent.
+
+| Condition (no Tigrinya in training) | English → Tigrinya | Arabic → Tigrinya |
 | --- | --- | --- |
-| Tigrinya | +3.7 [+1.2, +6.3] | +0.4 [-1.5, +2.2] |
-| Arabic | +5.0 [+2.5, +7.6] | +3.6 [+1.0, +6.2] |
-| Both languages | +4.6 [+2.1, +7.2] | +1.9 [-0.1, +4.0] |
-| Both languages, negation only | +4.2 [+1.7, +6.6] | +1.5 [-0.2, +3.1] |
+| Baseline (no fine-tuning) | 81.6 | 78.9 |
+| Flipped negatives, Arabic | 86.5 | 84.3 |
+| Random negatives, Arabic (control) | 80.9 | 81.4 |
 
-![Paired differences against the baseline and against the control](results/runs_differences.png)
+| Condition (no Arabic in training) | English → Arabic | Tigrinya → Arabic |
+| --- | --- | --- |
+| Baseline (no fine-tuning) | 93.3 | 80.9 |
+| Flipped negatives, Tigrinya | 96.2 | 85.2 |
+| Random negatives, Tigrinya (control) | 95.0 | 85.9 |
 
-- Every model trained with flips is more accurate than the baseline, by 3.7 to 5.0
-  percentage points over all questions.
-- The controls, which see the same sentences with a random sentence in place of the flip,
-  also improve, by 1.5 to 3.3 points. Part of the gain therefore comes from fine-tuning on
-  translation pairs and not from the flips.
-- The flips add a clear gain over the control for Arabic training sentences
-  (+3.6 [+1.0, +6.2]). For both languages the gain is smaller and its interval includes
-  zero (+1.9 [-0.1, +4.0]). For Tigrinya there is none (+0.4 [-1.5, +2.2]).
-- Training on Arabic flips alone raises accuracy on Tigrinya candidates from
-  81.6% to 86.5% with an English query, at least as much as training on Tigrinya flips
-  (84.7%). The Arabic control does not (80.9%).
-- Training on negation flips alone raises negation accuracy from 93.3% to 98.4%.
-  Its accuracy on antonyms (76.1%) is the same as that of the control (75.8%).
-- Antonym substitutions remain the hardest edit type: 69.7% in the baseline and at most
-  78.0% after fine-tuning.
-- Translation retrieval for Tigrinya → English rises from 88.7% to about 99% in the
-  controls and to between 92.4% and 95.5% in the runs trained with Tigrinya flips. The
-  run trained on Arabic flips alone falls slightly, to 87.1% for Tigrinya and 99.0% for
-  Arabic.
+- Flipped negatives in Arabic raise accuracy on Tigrinya candidates by +5.4 [+0.4, +10.6]
+  points with an Arabic query and by +4.9 [−0.4, +10.1] points with an English query; the
+  second interval narrowly includes zero. This condition uses no Tigrinya during
+  fine-tuning, and its accuracy on Tigrinya candidates is at least as high as that of the
+  condition trained with Tigrinya flipped negatives (84.7% and 83.6%).
+- The Arabic control does not show this gain with an English query (80.9%). The difference
+  between the two Arabic conditions on English → Tigrinya is +5.6 [+0.4, +11.0] points.
+- Flipped negatives in Tigrinya raise accuracy on Arabic candidates by +2.9 [+0.3, +5.8]
+  points with an English query and by +4.3 [0.0, +8.9] points with a Tigrinya query. The
+  Tigrinya control reaches similar values (95.0% and 85.9%), so this gain cannot be
+  attributed to the flipped negatives.
 
-All numbers, including accuracy by edit type, are in [`results/summary.md`](results/summary.md).
-Sentences that stay wrong or are fixed by fine-tuning are listed in
+### Edit types (RQ4)
+
+Triplet accuracy by edit type over all four directions, in percent.
+
+| Condition | Negation | Antonym | Number |
+| --- | --- | --- | --- |
+| Baseline (no fine-tuning) | 93.3 | 69.7 | 92.6 |
+| Flipped negatives, Tigrinya | 95.6 | 77.2 | 92.4 |
+| Flipped negatives, Arabic | 96.7 | 78.0 | 94.7 |
+| Flipped negatives, both languages | 97.7 | 76.8 | 93.6 |
+| Flipped negatives, both languages, negation only | 98.4 | 76.1 | 91.8 |
+| Random negatives, Tigrinya (control) | 96.2 | 75.8 | 92.2 |
+| Random negatives, Arabic (control) | 93.3 | 74.2 | 91.1 |
+| Random negatives, both languages (control) | 95.8 | 75.8 | 90.2 |
+
+![Triplet accuracy after fine-tuning, by edit type](results/runs_by_edit_type.png)
+
+- Antonym substitutions are the hardest edit type before and after fine-tuning: 69.7% in
+  the baseline and at most 78.0% after fine-tuning.
+- Training on negation flips alone raises negation accuracy from 93.3% to 98.4%, which is
+  +2.6 [+0.5, +5.1] points above the control. Antonym accuracy also rises, to 76.1%, but
+  the control reaches 75.8% (difference +0.3 [−2.8, +3.6]). The antonym gain therefore
+  cannot be attributed to the negation flips, and there is no evidence that training on
+  negation carries over to other edit types.
+- Accuracy on number changes stays within 2.5 points of the baseline in every condition.
+
+### Translation retrieval
+
+Top-1 accuracy in retrieving the English translation among 1,012 FLORES-200 sentences, in
+percent. This checks that fine-tuning does not weaken general cross-lingual matching.
+
+| Condition | Tigrinya → English | Arabic → English |
+| --- | --- | --- |
+| Baseline (no fine-tuning) | 88.7 | 100.0 |
+| Flipped negatives, Tigrinya | 94.7 | 100.0 |
+| Flipped negatives, Arabic | 87.1 | 99.0 |
+| Flipped negatives, both languages | 92.4 | 99.6 |
+| Flipped negatives, both languages, negation only | 95.5 | 99.7 |
+| Random negatives, Tigrinya (control) | 99.1 | 100.0 |
+| Random negatives, Arabic (control) | 97.7 | 100.0 |
+| Random negatives, both languages (control) | 99.0 | 100.0 |
+
+The controls improve Tigrinya → English retrieval the most. The conditions that include
+Tigrinya flipped negatives improve it less, and the condition trained on Arabic flipped
+negatives alone is slightly below the baseline. Arabic → English retrieval stays at 99.0%
+or above in every condition.
+
+### Error analysis
+
+The baseline answers 123 of the 758 test triplets incorrectly, 91 of them antonym
+substitutions. 29 triplets are answered incorrectly by every fine-tuned model, 22 of them
+antonym substitutions, and 22 are answered correctly by every model trained with flipped
+negatives. Fine-tuning also introduces errors: in each condition with flipped negatives,
+10 to 13 triplets that the baseline answers correctly are answered incorrectly in all
+three seeds. No such triplet is shared by all four conditions. The persistent and the
+corrected errors are listed sentence by sentence in
 [`results/error_examples.md`](results/error_examples.md).
 
-## Project status
+All tables, including accuracy by edit type for each direction and the spread between
+seeds, are in [`results/summary.md`](results/summary.md).
 
-| Stage | Status |
-| --- | --- |
-| Proposal | Submitted |
-| Test set | Complete: 185 Tigrinya and 194 Arabic sentences |
-| Baseline evaluation of LaBSE and multilingual-E5 | Complete |
-| Training data | Generated; Tigrinya sample reviewed, Arabic sample review in progress |
-| Fine-tuning and transfer experiments | Complete: seven conditions, three seeds each |
-| Slides, video, process document | Not started |
+### Limitations
+
+- The test set has 185 Tigrinya and 194 Arabic sentences. For a single direction, the
+  intervals reach ±7 percentage points for baseline accuracy and ±5 for paired differences,
+  and several differences between conditions lie within this uncertainty.
+- Each condition was run with three seeds. The bootstrap intervals reflect the choice of
+  test sentences; the variation between seeds is reported separately in
+  `results/summary.md`.
+- Only multilingual-E5 (base) was fine-tuned. LaBSE serves as a second baseline.
+- The training flips were drafted by a language model and filtered automatically. A random
+  sample was reviewed by a native speaker (see [Data](#data)).
+- The condition trained on negation flips alone has no control of the same size. It is
+  compared with the control trained on both languages.
+- The edit type of a sentence can differ between the two languages (60 of the 183 sentences
+  with a flip in both), so results by edit type do not compare identical items across
+  languages.
+- All training and test sentences come from FLORES-200. The results may not carry over to
+  other domains.
 
 ## Installation
 
@@ -134,19 +270,20 @@ The first run downloads both models from Hugging Face (about 3 GB in total).
 
 ## Usage
 
-Run all commands from the repository root.
+Run all commands from the repository root. Each result file records the model, random
+seed, settings and library versions.
+
+### Baseline
 
 ```bash
 python scripts/download_flores.py      # download FLORES-200 into data/flores/ (run once)
 python scripts/sanity_retrieval.py     # translation retrieval accuracy per model and language
 python scripts/check_flips.py          # validate the flipped sentences
 python scripts/baseline_triplets.py    # triplet accuracy for both models
-python scripts/plot_baseline.py        # plot the triplet accuracy results
+python scripts/plot_baseline.py        # chart of the baseline results
 ```
 
-Each result file records the model, random seed, settings and library versions.
-
-## Training data
+### Training data
 
 The training flips are drafted from the FLORES-200 dev split, with one flip of each
 applicable edit type per sentence:
@@ -161,7 +298,7 @@ python scripts/build_train_flips.py --sample 50
 place. It writes `data/train/flips_<lang>.jsonl` and `data/train/summary.json`, and with
 `--sample` a page with a random sample for review by a native speaker.
 
-## Fine-tuning
+### Fine-tuning
 
 Fine-tuning requires a GPU. One run trains a model and a second command scores it:
 
@@ -170,15 +307,15 @@ python scripts/train.py --run both --seed 0
 python scripts/evaluate_run.py --model-dir models/both_seed0
 ```
 
-| Run | Training data |
-| --- | --- |
-| `arabic` | Arabic flips |
-| `tigrinya` | Tigrinya flips |
-| `both` | flips in both languages |
-| `negation` | negation flips only, both languages |
-| `control` | both languages, random negatives instead of flips |
-| `control_arabic` | Arabic, random negatives |
-| `control_tigrinya` | Tigrinya, random negatives |
+| Run | Training languages | Negatives |
+| --- | --- | --- |
+| `tigrinya` | Tigrinya | flipped sentences |
+| `arabic` | Arabic | flipped sentences |
+| `both` | Tigrinya and Arabic | flipped sentences |
+| `negation` | Tigrinya and Arabic | flipped sentences, negation flips only |
+| `control_tigrinya` | Tigrinya | random sentences |
+| `control_arabic` | Arabic | random sentences |
+| `control` | Tigrinya and Arabic | random sentences |
 
 Each training example consists of an English sentence, its Tigrinya or Arabic translation,
 and a negative: the flipped sentence, or in a control run a random sentence of the same
@@ -193,7 +330,7 @@ weaken general cross-lingual matching.
 To run every condition with three seeds:
 
 ```bash
-for run in arabic tigrinya both negation control control_arabic control_tigrinya; do
+for run in tigrinya arabic both negation control_tigrinya control_arabic control; do
   for seed in 0 1 2; do
     python scripts/train.py --run $run --seed $seed
     python scripts/evaluate_run.py --model-dir models/${run}_seed${seed}
@@ -204,7 +341,9 @@ done
 Models are saved to `models/`, which is not tracked. Results are written to
 `results/train_<run>_seed<seed>.json` and `results/eval_<run>_seed<seed>.json`.
 
-To compare the runs:
+### Analysis
+
+To compare the conditions:
 
 ```bash
 python scripts/summarize_runs.py
@@ -212,13 +351,40 @@ python scripts/summarize_runs.py
 
 This writes `results/summary.md` and `results/summary.json`: triplet accuracy by direction
 and edit type as the mean over seeds, translation retrieval accuracy, and paired
-differences of every run against the baseline and of every run trained on flips against
-its control. Each difference has a 95% interval from resampling the test sentences.
+differences of every condition from the baseline and of every condition with flipped
+negatives from its control. Each difference has a 95% interval from resampling the test
+sentences.
 
 ```bash
 python scripts/plot_runs.py        # charts of the summary
-python scripts/error_examples.py   # sentences that stay wrong or are fixed by fine-tuning
+python scripts/error_examples.py   # test triplets grouped by the effect of fine-tuning
 ```
+
+## Data
+
+Both data folders contain sentences from FLORES-200, which is distributed under
+CC BY-SA 4.0.
+
+| Folder | FLORES split | Tigrinya flips | Arabic flips | Review |
+| --- | --- | --- | --- | --- |
+| `data/test/` | devtest | 185 | 194 | every flip written or checked by a native speaker |
+| `data/train/` | dev | 2,212 | 2,213 | drafted by a language model and filtered automatically; a random sample is reviewed |
+
+Test set by edit type: Tigrinya 63 negation, 73 antonym and 49 number; Arabic 72 negation,
+77 antonym and 45 number. 183 sentences have a flip in both languages. One candidate
+sentence, `devtest-0458`, is deliberately excluded from both languages. The training files
+hold up to three flips per sentence, one per edit type.
+
+Sample review of the training flips, 50 random flips per language read by a native speaker:
+
+| Language | Flips judged wrong |
+| --- | --- |
+| Tigrinya | 0 of 50 |
+| Arabic | review in progress |
+
+A flip may involve more than one word where the grammar requires it, most often when
+negation adds a particle (Arabic) or replaces a two-word verb form (Tigrinya). This applies
+to 0.6% of the Tigrinya and 16% of the Arabic training flips, almost all of them negations.
 
 ## Extending the test set
 
@@ -282,6 +448,7 @@ data/
 pending_review/             samples of drafted flips awaiting review by a native speaker
 prompts/
   test_flips/               prompts used to draft test flips
+  train_flips/              prompts used to draft training flips
 scripts/
   common.py                 shared configuration and helpers
   download_flores.py        downloads FLORES-200
@@ -295,49 +462,34 @@ scripts/
   build_train_flips.py      filters drafted training flips and writes data/train/
   train.py                  fine-tunes a model on the training flips
   evaluate_run.py           scores a fine-tuned model on the test set
-  summarize_runs.py         compares the runs: means over seeds and paired differences
+  summarize_runs.py         compares the conditions: means over seeds and paired differences
   plot_runs.py              plots the fine-tuning results
-  error_examples.py         lists sentences that stay wrong or are fixed by fine-tuning
+  error_examples.py         groups test triplets by the effect of fine-tuning
   sanity_retrieval.py       translation retrieval check
   baseline_triplets.py      baseline triplet accuracy
   plot_baseline.py          plots the baseline results
 results/
   sanity_retrieval.json
   baseline_triplets.json        accuracy per model and direction
-  baseline_per_question.csv     per-question similarities and outcomes
+  baseline_per_question.csv     similarities and outcome of every test triplet
   baseline_accuracy.png
   train_<run>_seed<seed>.json   settings and validation accuracy of one fine-tuning run
-  eval_<run>_seed<seed>.json    test accuracy of one fine-tuned model, with a per-question CSV
-  summary.md, summary.json      all runs compared
+  eval_<run>_seed<seed>.json    test accuracy of one fine-tuned model, with a CSV of every triplet
+  summary.md, summary.json      comparison of all conditions
   runs_*.png                    charts of the fine-tuning results
-  error_examples.md             sentences that stay wrong or are fixed by fine-tuning
+  error_examples.md             test triplets grouped by the effect of fine-tuning
 ```
 
-## Data
+## Project status
 
-Both data folders contain sentences from FLORES-200, which is distributed under
-CC BY-SA 4.0.
-
-| Folder | FLORES split | Tigrinya flips | Arabic flips | Review |
-| --- | --- | --- | --- | --- |
-| `data/test/` | devtest | 185 | 194 | every flip written or checked by a native speaker |
-| `data/train/` | dev | 2,212 | 2,213 | drafted by a language model and filtered automatically; a random sample is reviewed |
-
-Test set by edit type: Tigrinya 63 negation, 73 antonym and 49 number; Arabic 72 negation,
-77 antonym and 45 number. 183 sentences have a flip in both languages. One candidate
-sentence, `devtest-0458`, is left out of both languages on purpose. The training files hold
-up to three flips per sentence, one per edit type.
-
-Sample review of the training flips, 50 random flips per language read by a native speaker:
-
-| Language | Flips judged wrong |
+| Stage | Status |
 | --- | --- |
-| Tigrinya | 0 of 50 |
-| Arabic | review in progress |
-
-A flip may involve more than one word where the grammar requires it, most often when
-negation adds a particle (Arabic) or replaces a two-word verb form (Tigrinya). This applies
-to 0.6% of the Tigrinya and 16% of the Arabic training flips, almost all of them negations.
+| Proposal | Submitted |
+| Test set | Complete: 185 Tigrinya and 194 Arabic sentences |
+| Baseline evaluation of LaBSE and multilingual-E5 | Complete |
+| Training data | Complete; review of the Arabic sample in progress |
+| Fine-tuning and transfer experiments | Complete: seven conditions, three seeds each |
+| Report, slides, video and process document | Not started |
 
 ## References
 

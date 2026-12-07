@@ -1,4 +1,4 @@
-"""Sanity check: can each model match a Tigrinya or Arabic sentence to its English translation?
+"""Translation retrieval check: match each Tigrinya or Arabic sentence to its English translation.
 
 Usage:
     python scripts/sanity_retrieval.py
