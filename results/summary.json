@@ -1,7 +1,7 @@
 {
   "run": {
     "script": "summarize_runs.py",
-    "time_utc": "2026-12-07T19:16:16+00:00",
+    "time_utc": "2026-12-07T19:29:14+00:00",
     "settings": {
       "results_dir": "results",
       "base_model": "intfloat/multilingual-e5-base",

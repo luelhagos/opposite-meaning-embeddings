@@ -319,11 +319,6 @@ control. The counts for all conditions and the sentences concerned are listed in
   the choice of test sentences and not the variation between seeds, which is reported
   separately in `results/summary.md`. The control trained on both languages, for example,
   ranges from 84.6% to 87.9% across seeds.
-- **Evaluation environment.** The baseline was scored on a CPU with transformers 4.46.0 and
-  torch 2.10.0; the fine-tuned models were scored on a GPU with transformers 4.57.6 and
-  torch 2.14.1. For 12 of the 758 baseline triplets the two similarities differ by 0.0001 or
-  less, so a few baseline answers could change with the environment. One triplet corresponds
-  to 0.13 points of overall accuracy.
 - **Origin of the test flips.** 155 of the 185 Tigrinya and 45 of the 194 Arabic test flips
   were drafted by the same language model as the training flips, with similar instructions.
   A fine-tuned model may partly learn the style of these drafts. On the 30 Tigrinya flips
@@ -353,8 +348,8 @@ pip install -r requirements.txt
 ```
 
 The code was developed with Python 3.12. `requirements.txt` pins the library versions used
-for the reported fine-tuning results: sentence-transformers 5.7.0, transformers 4.57.6 and
-torch 2.14.1. The first run downloads both models from Hugging Face (about 3 GB in total).
+for the reported results: sentence-transformers 5.7.0, transformers 4.57.6 and torch 2.14.1.
+The first run downloads both models from Hugging Face (about 3 GB in total).
 
 ## Usage
 
@@ -488,6 +483,10 @@ a 95% interval from resampling the test sentences.
   run is expected to differ from the reported one by about as much as the seeds differ from
   each other. The models are loaded from Hugging Face without a pinned revision; the
   reported runs downloaded them in December 2026.
+- **Robust to the environment.** All reported results were produced on one GPU server. The
+  baseline was also scored on a CPU with older library versions (transformers 4.46.0, torch
+  2.10.0): no answer to a test triplet differed, and six of the 1,516 pairs of similarities
+  changed in the fourth decimal place.
 - **Not reproducible.** The drafts of the language model (see [Training
   data](#training-data)) and the judgments of the native speakers.
 
