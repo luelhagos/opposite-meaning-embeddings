@@ -21,8 +21,9 @@ Outputs:
     results/baseline_triplets.json       accuracy per model and direction, with 95% intervals
     results/baseline_per_question.csv    one row per question; correct = False marks a fooled model
 
-Accuracy is also reported by edit type and by source of the flip: written by
-hand, or drafted by a language model and reviewed by a native speaker.
+Accuracy is also reported by edit type and by source of the flip: the first 30
+rows of each file were written by hand; the others were drafted by a language
+model and checked by a native speaker.
 
 The JSON also has a `same_language` block with the project's first triplet
 definition (anchor = original, positive = English, negative = flipped). The
@@ -45,6 +46,7 @@ from common import (
     LANGS,
     MODELS,
     RESULTS_DIR,
+    SOURCES,
     TEST_DIR,
     encode,
     load_flores,
@@ -56,9 +58,6 @@ from common import (
     set_seed,
     write_json,
 )
-
-SOURCES = ["hand-written", "model draft"]
-
 
 def wilson_interval(successes, n, z=1.96):
     """95% confidence interval for a share. Matters because the test sets are small."""
@@ -94,11 +93,6 @@ def summarize_groups(sim_true, sim_flipped, labels, groups):
     }
 
 
-def source_of(row):
-    """Who wrote a flip: a person, or a language model whose draft a person reviewed."""
-    return "model draft" if row["notes"].startswith("model draft") else "hand-written"
-
-
 def load_test_flips(flips_dir, flores):
     """The filled-in test flips of every language. Stops if a file has a problem."""
     flips = {}
@@ -130,7 +124,7 @@ def score_triplets(model, key, name, flips, flores, batch_size):
         original = encode(model, key, [r["original"] for r in rows], batch_size)
         flipped = encode(model, key, [r["flipped"] for r in rows], batch_size)
         edit_types = np.array([r["edit_type"] for r in rows])
-        sources = np.array([source_of(r) for r in rows])
+        sources = np.array([r["source"] for r in rows])
 
         # The query is the same sentence in English, then in the other project language.
         other = [l for l in LANGS if l != lang]

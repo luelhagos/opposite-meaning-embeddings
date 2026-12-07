@@ -10,7 +10,8 @@ correction learned in one language transfers to the other.
 1. **Test set.** We take FLORES-200 sentences with their human Arabic and Tigrinya
    translations. For each sentence we write a flipped version that differs by one word or
    number and has a different meaning. Each flip is labelled as `negation`, `antonym` or
-   `number`.
+   `number`. The first 30 flips per language were written by native speakers; the others
+   were drafted by a language model and checked by a native speaker.
 2. **Evaluation.** The model receives a query and two candidates: the original sentence and
    its flipped version. It is correct when the original has the higher cosine similarity to
    the query. We report triplet accuracy, the share of correct decisions. Chance level is 50%.
@@ -22,24 +23,36 @@ correction learned in one language transfers to the other.
    trained on the same sentences with a random sentence in place of the flipped one.
 5. **Transfer.** We evaluate whether training on one language improves accuracy on the other.
 
-## Preliminary results
+## Baseline results
 
-The figures below are based on the first 30 test sentences per language. At this sample
-size the 95% confidence intervals are about ±15 percentage points.
+Triplet accuracy of the unmodified models on the full test set, by direction (query
+language → candidate language). The 95% confidence intervals are between ±3 and ±7
+percentage points.
 
-Triplet accuracy by direction (query language → candidate language):
-
-| Direction | LaBSE | multilingual-E5 |
-| --- | --- | --- |
-| English → Tigrinya | 70% | 70% |
-| Arabic → Tigrinya | 67% | 67% |
-| English → Arabic | 87% | 93% |
-| Tigrinya → Arabic | 67% | 77% |
+| Direction | Sentences | LaBSE | multilingual-E5 |
+| --- | --- | --- | --- |
+| English → Tigrinya | 186 | 66% | 82% |
+| Arabic → Tigrinya | 186 | 67% | 79% |
+| English → Arabic | 194 | 96% | 93% |
+| Tigrinya → Arabic | 194 | 66% | 81% |
 
 ![Triplet accuracy by direction](results/baseline_accuracy.png)
 
-- Both models separate original and flipped sentences more reliably in Arabic than in Tigrinya.
-- Antonym substitutions account for most errors in both languages; negation is detected more often.
+Accuracy by edit type, with an English query:
+
+| Candidates | Model | negation | antonym | number |
+| --- | --- | --- | --- | --- |
+| Tigrinya | LaBSE | 63% | 64% | 71% |
+| Tigrinya | multilingual-E5 | 95% | 68% | 86% |
+| Arabic | LaBSE | 96% | 94% | 100% |
+| Arabic | multilingual-E5 | 100% | 86% | 96% |
+
+- With an English query, both models separate original and flipped sentences more reliably
+  in Arabic than in Tigrinya.
+- With a Tigrinya query, accuracy on Arabic candidates falls to 66% for LaBSE and 81% for
+  multilingual-E5.
+- multilingual-E5 detects negation in Tigrinya but often misses antonym substitutions.
+  LaBSE is weak on all three edit types in Tigrinya.
 - Both models represent Tigrinya to a useful degree despite not being trained on it. In
   translation retrieval over 1,012 FLORES sentences, top-1 accuracy for Tigrinya → English
   is 79% for LaBSE and 89% for multilingual-E5. Both reach 100% for Arabic → English.
@@ -49,11 +62,10 @@ Triplet accuracy by direction (query language → candidate language):
 | Stage | Status |
 | --- | --- |
 | Proposal | Submitted |
-| Test set, first 30 sentences per language | Complete |
-| Test set, 150 sentences per language | In progress |
-| Baseline evaluation of LaBSE and multilingual-E5 | Complete for the first 30 sentences |
-| Training data | In progress |
-| Fine-tuning and transfer experiments | In progress |
+| Test set | Complete: 186 Tigrinya and 194 Arabic sentences |
+| Baseline evaluation of LaBSE and multilingual-E5 | Complete |
+| Training data | Generated; sample review in progress |
+| Fine-tuning and transfer experiments | Scripts ready; runs not started |
 | Slides, video, process document | Not started |
 
 ## Installation
@@ -79,6 +91,21 @@ python scripts/plot_baseline.py        # plot the triplet accuracy results
 ```
 
 Each result file records the model, random seed, settings and library versions.
+
+## Training data
+
+The training flips are drafted from the FLORES-200 dev split, with one flip of each
+applicable edit type per sentence:
+
+```bash
+python scripts/make_train_prompts.py
+python scripts/request_flip_drafts.py --prompts-dir prompts/train_flips --out-dir drafts/train_answers
+python scripts/build_train_flips.py --sample 50
+```
+
+`build_train_flips.py` keeps a flip only if it differs from the original in exactly one
+place. It writes `data/train/flips_<lang>.jsonl` and `data/train/summary.json`, and with
+`--sample` a page with a random sample for review by a native speaker.
 
 ## Fine-tuning
 
@@ -170,8 +197,8 @@ python scripts/promote_flip_drafts.py --lang tir_Ethi   # after review: move dra
 5. `promote_flip_drafts.py` validates the reviewed file, writes it to `data/test/` and marks
    the new rows `model draft, reviewed` in the `notes` column.
 
-Drafts that are shared for review before they enter the test set are kept in
-`pending_review/`, which has its own instructions.
+Drafts and samples that are shared for review are kept in `pending_review/`, which has
+its own instructions.
 
 ## Repository structure
 
@@ -180,8 +207,9 @@ README.md
 requirements.txt
 data/
   test/                     flipped test sentences, one CSV per language
+  train/                    training flips, one JSONL file per language
   flores/                   FLORES-200 sentences (downloaded, not tracked)
-pending_review/             drafted flips awaiting review by a native speaker
+pending_review/             samples of drafted flips awaiting review by a native speaker
 prompts/
   test_flips/               prompts used to draft test flips
 scripts/
@@ -209,8 +237,17 @@ results/
 
 ## Data
 
-The files in `data/test/` contain sentences from FLORES-200, which is distributed under
+Both data folders contain sentences from FLORES-200, which is distributed under
 CC BY-SA 4.0.
+
+| Folder | FLORES split | Tigrinya flips | Arabic flips | Review |
+| --- | --- | --- | --- | --- |
+| `data/test/` | devtest | 186 | 194 | every flip written or checked by a native speaker |
+| `data/train/` | dev | 2,212 | 2,213 | drafted by a language model and filtered automatically; a random sample is reviewed |
+
+Test set by edit type: Tigrinya 63 negation, 74 antonym and 49 number; Arabic 72 negation,
+77 antonym and 45 number. The training files hold up to three flips per sentence, one per
+edit type.
 
 ## References
 

@@ -18,6 +18,11 @@ ENGLISH = "eng_Latn"
 LANGS = ["tir_Ethi", "arb_Arab"]
 EDIT_TYPES = ["negation", "antonym", "number"]
 
+# The first 30 rows of each test file were written by hand by a native speaker.
+# All later flips were drafted by a language model and checked by a native speaker.
+HAND_WRITTEN_ROWS = 30
+SOURCES = ["hand-written", "model draft"]
+
 # multilingual-e5 expects a "query: " prefix on every input.
 MODELS = {
     "labse": {"name": "sentence-transformers/LaBSE", "prefix": ""},
@@ -87,6 +92,7 @@ def read_flips(path, lang, flores):
                 "flipped_raw": row.get("flipped") or "",
                 "edit_type": edit_type,
                 "notes": (row.get("notes") or "").strip(),
+                "source": SOURCES[0] if line <= HAND_WRITTEN_ROWS + 1 else SOURCES[1],
             }
         )
     return flips, problems
