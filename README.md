@@ -31,8 +31,8 @@ percentage points.
 
 | Direction | Sentences | LaBSE | multilingual-E5 |
 | --- | --- | --- | --- |
-| English → Tigrinya | 186 | 66% | 82% |
-| Arabic → Tigrinya | 186 | 67% | 79% |
+| English → Tigrinya | 185 | 65% | 82% |
+| Arabic → Tigrinya | 185 | 67% | 79% |
 | English → Arabic | 194 | 96% | 93% |
 | Tigrinya → Arabic | 194 | 66% | 81% |
 
@@ -42,8 +42,8 @@ Accuracy by edit type, with an English query:
 
 | Candidates | Model | negation | antonym | number |
 | --- | --- | --- | --- | --- |
-| Tigrinya | LaBSE | 63% | 64% | 71% |
-| Tigrinya | multilingual-E5 | 95% | 68% | 86% |
+| Tigrinya | LaBSE | 63% | 63% | 71% |
+| Tigrinya | multilingual-E5 | 95% | 67% | 86% |
 | Arabic | LaBSE | 96% | 94% | 100% |
 | Arabic | multilingual-E5 | 100% | 86% | 96% |
 
@@ -62,7 +62,7 @@ Accuracy by edit type, with an English query:
 | Stage | Status |
 | --- | --- |
 | Proposal | Submitted |
-| Test set | Complete: 186 Tigrinya and 194 Arabic sentences |
+| Test set | Complete: 185 Tigrinya and 194 Arabic sentences |
 | Baseline evaluation of LaBSE and multilingual-E5 | Complete |
 | Training data | Generated; sample review in progress |
 | Fine-tuning and transfer experiments | Scripts ready; runs not started |
@@ -242,12 +242,13 @@ CC BY-SA 4.0.
 
 | Folder | FLORES split | Tigrinya flips | Arabic flips | Review |
 | --- | --- | --- | --- | --- |
-| `data/test/` | devtest | 186 | 194 | every flip written or checked by a native speaker |
+| `data/test/` | devtest | 185 | 194 | every flip written or checked by a native speaker |
 | `data/train/` | dev | 2,212 | 2,213 | drafted by a language model and filtered automatically; a random sample is reviewed |
 
-Test set by edit type: Tigrinya 63 negation, 74 antonym and 49 number; Arabic 72 negation,
-77 antonym and 45 number. The training files hold up to three flips per sentence, one per
-edit type.
+Test set by edit type: Tigrinya 63 negation, 73 antonym and 49 number; Arabic 72 negation,
+77 antonym and 45 number. 183 sentences have a flip in both languages. One candidate
+sentence, `devtest-0458`, is left out of both languages on purpose. The training files hold
+up to three flips per sentence, one per edit type.
 
 ## References
 
