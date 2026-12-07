@@ -1,12 +1,12 @@
 {
   "run": {
     "script": "baseline_triplets.py",
-    "time_utc": "2026-12-07T02:57:09+00:00",
+    "time_utc": "2026-12-07T19:26:51+00:00",
     "seed": 0,
-    "device": "cpu",
+    "device": "cuda",
     "settings": {
       "flips_dir": "data/test",
-      "batch_size": 8,
+      "batch_size": 32,
       "prefixes": {
         "sentence-transformers/LaBSE": "",
         "intfloat/multilingual-e5-base": "query: "
@@ -14,8 +14,8 @@
     },
     "versions": {
       "sentence_transformers": "5.7.0",
-      "transformers": "4.46.0",
-      "torch": "2.10.0+cu128"
+      "transformers": "4.57.6",
+      "torch": "2.14.1+cu126"
     }
   },
   "results": [
