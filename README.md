@@ -602,7 +602,8 @@ python scripts/promote_flip_drafts.py --lang tir_Ethi   # after review: move the
 
 ```
 README.md
-LICENSE                     CC BY-SA 4.0
+LICENSE                     MIT License, for the code
+LICENSE-DATA                CC BY-SA 4.0, for the sentences
 requirements.txt
 data/
   test/                     flipped test sentences, one CSV file per language
@@ -648,11 +649,12 @@ results/
 
 ## License
 
-This repository, code and data, is released under the Creative Commons
-Attribution-ShareAlike 4.0 International license ([CC BY-SA
-4.0](https://creativecommons.org/licenses/by-sa/4.0/)); see [`LICENSE`](LICENSE). The
-sentences in `data/` come from FLORES-200, which is distributed under the same license, and
-the flipped sentences are derived from them.
+- **Code.** The code is released under the MIT License; see [`LICENSE`](LICENSE).
+- **Sentences.** The original and flipped sentences in `data/`, `drafts/` and `prompts/` and
+  in the per-triplet files in `results/` come from FLORES-200 or are derived from it. They
+  are released under the license of FLORES-200, Creative Commons Attribution-ShareAlike 4.0
+  International ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); see
+  [`LICENSE-DATA`](LICENSE-DATA).
 
 ## References
 
