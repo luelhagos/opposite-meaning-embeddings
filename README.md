@@ -403,10 +403,10 @@ differ from the stored ones.
 
 ### Fine-tuning
 
-Fine-tuning requires a GPU with CUDA. One run trains one condition with one seed and takes
-23 to 52 seconds of training on the GPU used for the reported results; all 21 runs with
-their evaluation took about 25 minutes. Each saved model takes about 1.1 GB of disk space.
-The fine-tuned models are not part of the repository.
+Fine-tuning requires a GPU with CUDA. The reported results were produced on one NVIDIA GH200
+(120 GB). One run trains one condition with one seed and takes 23 to 52 seconds of training
+on this GPU; all 21 runs with their evaluation took about 25 minutes. Each saved model takes
+about 1.1 GB of disk space. The fine-tuned models are not part of the repository.
 
 ```bash
 python scripts/train.py --run both --seed 0
@@ -483,10 +483,10 @@ a 95% interval from resampling the test sentences.
   run is expected to differ from the reported one by about as much as the seeds differ from
   each other. The models are loaded from Hugging Face without a pinned revision; the
   reported runs downloaded them in December 2026.
-- **Robust to the environment.** All reported results were produced on one GPU server. The
-  baseline was also scored on a CPU with older library versions (transformers 4.46.0, torch
-  2.10.0): no answer to a test triplet differed, and six of the 1,516 pairs of similarities
-  changed in the fourth decimal place.
+- **Robust to the environment.** All reported results were produced on one GPU server
+  (NVIDIA GH200, 120 GB). The baseline was also scored on a CPU with older library versions
+  (transformers 4.46.0, torch 2.10.0): no answer to a test triplet differed, and six of the
+  1,516 pairs of similarities changed in the fourth decimal place.
 - **Not reproducible.** The drafts of the language model (see [Training
   data](#training-data)) and the judgments of the native speakers.
 
@@ -602,6 +602,7 @@ python scripts/promote_flip_drafts.py --lang tir_Ethi   # after review: move the
 
 ```
 README.md
+LICENSE                     CC BY-SA 4.0
 requirements.txt
 data/
   test/                     flipped test sentences, one CSV file per language
@@ -647,9 +648,11 @@ results/
 
 ## License
 
-The sentences in `data/` come from FLORES-200, which is distributed under [CC BY-SA
-4.0](https://creativecommons.org/licenses/by-sa/4.0/). The flipped sentences are derived
-from them and are released under the same license.
+This repository, code and data, is released under the Creative Commons
+Attribution-ShareAlike 4.0 International license ([CC BY-SA
+4.0](https://creativecommons.org/licenses/by-sa/4.0/)); see [`LICENSE`](LICENSE). The
+sentences in `data/` come from FLORES-200, which is distributed under the same license, and
+the flipped sentences are derived from them.
 
 ## References
 
