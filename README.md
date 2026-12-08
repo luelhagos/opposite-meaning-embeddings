@@ -1,4 +1,10 @@
+![Opposite Meaning Embeddings: testing meaning sensitivity in multilingual sentence embeddings in Arabic, Tigrinya and English](assets/banner.jpg)
+
 # Opposite Meaning: Testing and Fixing Sentence Embeddings in Tigrinya and Arabic
+
+**Luel Hagos and Shahad Baalkhashir** · IDS 703, Duke University, Fall 2026
+
+[Research questions](#research-questions) · [Summary of results](#summary-of-results) · [Method](#method) · [Results](#results) · [Limitations](#limitations) · [Installation](#installation) · [Usage](#usage) · [Data](#data) · [Extending the test set](#extending-the-test-set) · [Repository structure](#repository-structure) · [License](#license) · [References](#references)
 
 Multilingual embedding models often rate two sentences as nearly identical even when one
 small change, such as adding "not", reverses the meaning. This project measures how often
@@ -605,6 +611,7 @@ README.md
 LICENSE                     MIT License, for the code
 LICENSE-DATA                CC BY-SA 4.0, for the sentences
 requirements.txt
+assets/                     README banner image
 data/
   test/                     flipped test sentences, one CSV file per language
   train/                    training flips, one JSONL file per language, and summary.json
