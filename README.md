@@ -4,16 +4,22 @@
 
 **Luel Hagos and Shahad Baalkhashir** · IDS 703, Duke University, Fall 2026
 
-[Quick start](#quick-start) · [Research questions](#research-questions) · [Summary of results](#summary-of-results) · [Method](#method) · [Results](#results) · [Limitations](#limitations) · [Installation](#installation) · [Usage](#usage) · [Data](#data) · [Extending the test set](#extending-the-test-set) · [Repository structure](#repository-structure) · [License](#license) · [References](#references)
+[Quick start](#quick-start) · [Research questions](#research-questions) ·
+[Summary of results](#summary-of-results) · [Method](#method) · [Results](#results) ·
+[Limitations](#limitations) · [Installation](#installation) · [Usage](#usage) ·
+[Data](#data) · [Extending the test set](#extending-the-test-set) ·
+[Repository structure](#repository-structure) · [License](#license) ·
+[References](#references)
 
 Multilingual embedding models often rate two sentences as nearly identical even when one
 small change, such as adding "not", reverses the meaning. This project measures how often
 that happens in Tigrinya and Arabic, fine-tunes a model to reduce it, and tests whether an
 improvement learned in one language transfers to the other.
 
-On the test set, multilingual-E5 gives a sentence and its altered version an average cosine
-similarity of 0.99, higher than the similarity between the sentence and its own English
-translation (0.82 for Tigrinya, 0.90 for Arabic; see `results/baseline_triplets.json`).
+On the test set, the unmodified multilingual-E5 gives a sentence and its altered version a
+mean cosine similarity of 0.99. That is higher than the similarity between the sentence and
+its own English translation: 0.82 for Tigrinya and 0.90 for Arabic (see
+`results/baseline_triplets.json`).
 
 Main result: fine-tuning multilingual-E5 to tell original sentences from such altered
 sentences raises its accuracy on the test set from 83.8% to between 87.5% and 88.8%. Control
@@ -37,7 +43,7 @@ more similar to the query than the flip.
 
 ```mermaid
 flowchart LR
-    Q["Query in English<br/>In the <b>warm</b> climate of the Middle East,<br/>the house was not so important."]
+    Q["Query in English<br/>In the <b>warm</b> climate<br/>of the Middle East,<br/>the house was not<br/>so important."]
     Q -- "cosine 0.814" --> O["Original in Tigrinya<br/>ምዉቕ (warm)"]
     Q -- "cosine 0.819" --> F["Flip in Tigrinya<br/>ዝሑል (cold)"]
     classDef orig fill:#E6F2F0,stroke:#138577,color:#14243B
@@ -46,21 +52,30 @@ flowchart LR
     class F flip
 ```
 
-*A test triplet from the test set (devtest-0394). The unmodified multilingual-E5 rates the flip as
-closer to the query than the original, so it answers this triplet incorrectly.*
+*A triplet from the test set (`devtest-0394`), scored by the unmodified multilingual-E5. The
+flip is rated as more similar to the query than the original, so the answer is incorrect.*
 
 ## Quick start
 
-Every table and chart can be regenerated from the result files in this repository, without a GPU:
+The repository contains every result file, so all tables and charts can be regenerated
+without a GPU:
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/download_flores.py
-python scripts/summarize_runs.py && python scripts/plot_runs.py && python scripts/error_examples.py
+python scripts/download_flores.py    # FLORES-200 sentences, into data/flores/
+python scripts/summarize_runs.py     # results/summary.md and results/summary.json
+python scripts/plot_runs.py          # results/runs_*.png
+python scripts/plot_baseline.py      # results/baseline_accuracy.png
+python scripts/error_examples.py     # results/error_examples.md
 ```
 
-Fine-tuning needs a CUDA GPU; see [Usage](#usage).
+These five scripts need only `numpy` and `matplotlib`; the other packages in
+`requirements.txt` are used for scoring and fine-tuning. Afterwards, `git status` should
+list only `results/summary.json` as modified, because it records the time of the run.
+
+Scoring the models and fine-tuning are described in [Usage](#usage). Fine-tuning requires a
+GPU with CUDA.
 
 ## Research questions
 
@@ -103,8 +118,8 @@ Differences are in percentage points, with 95% intervals in square brackets.
 
 ## Method
 
-The pipeline at a glance. Training and test sentences come from different FLORES-200 splits,
-so no test sentence is used in training.
+The diagram shows the pipeline. Training and test sentences come from different splits of
+FLORES-200, so no test sentence is used in training.
 
 ```mermaid
 flowchart LR
@@ -116,7 +131,7 @@ flowchart LR
     end
     B --> C["Fine-tune multilingual-E5<br/>flipped vs random negatives<br/>7 conditions × 3 seeds"]
     M["LaBSE and multilingual-E5<br/>without fine-tuning"] --> F
-    C --> F["758 test triplets<br/>and translation retrieval"]
+    C --> F["Evaluation<br/>758 test triplets<br/>and translation retrieval"]
     E --> F
 ```
 
@@ -411,8 +426,8 @@ Run all commands from the repository root. Each result file records the model, t
 seed, the settings and the library versions.
 
 The repository contains every result file, so the tables and charts can be regenerated
-without a GPU: run `python scripts/download_flores.py` once and continue with
-[Analysis](#analysis).
+without a GPU, as shown in [Quick start](#quick-start). The sections below run the whole
+pipeline.
 
 ### Baseline
 
