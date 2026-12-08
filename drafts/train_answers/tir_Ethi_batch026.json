@@ -1,0 +1,394 @@
+[
+ {
+  "id": "dev-0425",
+  "edit_type": "negation",
+  "changed_from": "ረኸበ",
+  "changed_to": "ኣይረኸበን",
+  "flipped": "ይኹን እምበር ቻርለስ ኣብ ቲኦክራሲያዊ ኮሌጅ ትሪኒቲ ካምብሪጅ ዩኒቨርሲቲ ኣተወ፣ ኣብኡ ኸኣ ብዛዕባ ስነ ሰብን ስነ-ጥንቲን መጽናዕቲ ገበረ፣ ጸኒሑ ድማ ሂስትሪ 2 2 (ካልኣይ ዲግሪ) ኣይረኸበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0425",
+  "edit_type": "antonym",
+  "changed_from": "ጸኒሑ",
+  "changed_to": "ኣቐዲሙ",
+  "flipped": "ይኹን እምበር ቻርለስ ኣብ ቲኦክራሲያዊ ኮሌጅ ትሪኒቲ ካምብሪጅ ዩኒቨርሲቲ ኣተወ፣ ኣብኡ ኸኣ ብዛዕባ ስነ ሰብን ስነ-ጥንቲን መጽናዕቲ ገበረ፣ ኣቐዲሙ ድማ ሂስትሪ 2 2 (ካልኣይ ዲግሪ) ረኸበ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0425",
+  "edit_type": "number",
+  "changed_from": "ካልኣይ",
+  "changed_to": "ቀዳማይ",
+  "flipped": "ይኹን እምበር ቻርለስ ኣብ ቲኦክራሲያዊ ኮሌጅ ትሪኒቲ ካምብሪጅ ዩኒቨርሲቲ ኣተወ፣ ኣብኡ ኸኣ ብዛዕባ ስነ ሰብን ስነ-ጥንቲን መጽናዕቲ ገበረ፣ ጸኒሑ ድማ ሂስትሪ 2 2 (ቀዳማይ ዲግሪ) ረኸበ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0426",
+  "edit_type": "negation",
+  "changed_from": "ዝተመረቐ",
+  "changed_to": "ዘይተመረቐ",
+  "flipped": "ቻርለስ እቲ ናይ መጀመሪያ ብዲግሪ ዘይተመረቐ ኣባል ንጉሳዊ ስድራ ብሪጣኒያ እዩ ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0426",
+  "edit_type": "antonym",
+  "changed_from": "መጀመሪያ",
+  "changed_to": "መወዳእታ",
+  "flipped": "ቻርለስ እቲ ናይ መወዳእታ ብዲግሪ ዝተመረቐ ኣባል ንጉሳዊ ስድራ ብሪጣኒያ እዩ ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0426",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "'First' is expressed by the two-word phrase 'ናይ መጀመሪያ'; replacing only 'መጀመሪያ' with an ordinal such as 'ካልኣይ' leaves 'ናይ' ungrammatical, and there is no other number or quantity in the sentence."
+ },
+ {
+  "id": "dev-0427",
+  "edit_type": "negation",
+  "changed_from": "ኢያ",
+  "changed_to": "ኣይኰነትን",
+  "flipped": "ኣውሮጳዊ ቱርኪ (ኣብ ሓውሲ ደሴት ባልካን እትርከብ ምብራቓዊ ትሬስ ወይ ሩሚልያ) 3% ናይታ ሃገር ኣይኰነትን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0427",
+  "edit_type": "antonym",
+  "changed_from": "ምብራቓዊ",
+  "changed_to": "ምዕራባዊ",
+  "flipped": "ኣውሮጳዊ ቱርኪ (ኣብ ሓውሲ ደሴት ባልካን እትርከብ ምዕራባዊ ትሬስ ወይ ሩሚልያ) 3% ናይታ ሃገር ኢያ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0427",
+  "edit_type": "number",
+  "changed_from": "3%",
+  "changed_to": "30%",
+  "flipped": "ኣውሮጳዊ ቱርኪ (ኣብ ሓውሲ ደሴት ባልካን እትርከብ ምብራቓዊ ትሬስ ወይ ሩሚልያ) 30% ናይታ ሃገር ኢያ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0428",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ክሊ ቱርኪ ልዕሊ 1,600 ኪሎ ሜተር ዝንውሓቱን 500 ሚ. ሜ. ዝግፍሑን ኰይኑ ዳርጋ ቕኑዕ ርቡዕ ኵርናዕ ዝቕርጹ ኣይኰነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0428",
+  "edit_type": "antonym",
+  "changed_from": "ልዕሊ",
+  "changed_to": "ትሕቲ",
+  "flipped": "ክሊ ቱርኪ ትሕቲ 1,600 ኪሎ ሜተር ዝንውሓቱን 500 ሚ. ሜ. ዝግፍሑን ኰይኑ ዳርጋ ቕኑዕ ርቡዕ ኵርናዕ ዝቕርጹ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0428",
+  "edit_type": "number",
+  "changed_from": "1,600",
+  "changed_to": "2,400",
+  "flipped": "ክሊ ቱርኪ ልዕሊ 2,400 ኪሎ ሜተር ዝንውሓቱን 500 ሚ. ሜ. ዝግፍሑን ኰይኑ ዳርጋ ቕኑዕ ርቡዕ ኵርናዕ ዝቕርጹ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0429",
+  "edit_type": "negation",
+  "changed_from": "ዚርከብዎ",
+  "changed_to": "ዘይርከብዎ",
+  "flipped": "ቀላያት ዘይርከብዎ ኸባቢ ቱርኪ 783,562 ትርብዒት ኪሎ ሜተር (300,948 ትርብዒት ሚኢ) ዝሓዘ እዩ፣ ካብዚ ድማ 755,688 ትርብዒት ኪሎ ሜተር (291,773 ትርብዒት ሚኢ) ኣብ ደቡባዊ ምዕራብ እስያ ኣብ ኤውሮጳ ድማ 23,764 ትርብዒት ኪሎ ሜተር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0429",
+  "edit_type": "antonym",
+  "changed_from": "ደቡባዊ",
+  "changed_to": "ሰሜናዊ",
+  "flipped": "ቀላያት ዚርከብዎ ኸባቢ ቱርኪ 783,562 ትርብዒት ኪሎ ሜተር (300,948 ትርብዒት ሚኢ) ዝሓዘ እዩ፣ ካብዚ ድማ 755,688 ትርብዒት ኪሎ ሜተር (291,773 ትርብዒት ሚኢ) ኣብ ሰሜናዊ ምዕራብ እስያ ኣብ ኤውሮጳ ድማ 23,764 ትርብዒት ኪሎ ሜተር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0429",
+  "edit_type": "number",
+  "changed_from": "23,764",
+  "changed_to": "53,764",
+  "flipped": "ቀላያት ዚርከብዎ ኸባቢ ቱርኪ 783,562 ትርብዒት ኪሎ ሜተር (300,948 ትርብዒት ሚኢ) ዝሓዘ እዩ፣ ካብዚ ድማ 755,688 ትርብዒት ኪሎ ሜተር (291,773 ትርብዒት ሚኢ) ኣብ ደቡባዊ ምዕራብ እስያ ኣብ ኤውሮጳ ድማ 53,764 ትርብዒት ኪሎ ሜተር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0430",
+  "edit_type": "negation",
+  "changed_from": "ኢያ",
+  "changed_to": "ኣይኰነትን",
+  "flipped": "ቱርኪ ኣብ ዓለም ካብ ዘለዋ ሃገራት እታ መበል 37 ዝዀነት ሃገር ኣይኰነትን ግዝፊ ናይ ሜትሮፖሊታን ፈረንሳን ዩናይትድ ኪንግደምን ድማ ኢዩ",
+  "note": ""
+ },
+ {
+  "id": "dev-0430",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Tigrinya sentence omits the adjective 'largest' and contains no word that has a natural antonym in this context."
+ },
+ {
+  "id": "dev-0430",
+  "edit_type": "number",
+  "changed_from": "37",
+  "changed_to": "17",
+  "flipped": "ቱርኪ ኣብ ዓለም ካብ ዘለዋ ሃገራት እታ መበል 17 ዝዀነት ሃገር ኢያ ግዝፊ ናይ ሜትሮፖሊታን ፈረንሳን ዩናይትድ ኪንግደምን ድማ ኢዩ",
+  "note": ""
+ },
+ {
+  "id": "dev-0431",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ቱርኪ ብሰለስተ ሸነኽ ብባሕሪ ተኸቢባ ኣላ ፣ እዚ ኸኣ ብሸነኽ ምዕራብ ባሕሪ ኤጅያን ብሸነኽ ሰሜን ጸሊም ባሕሪ ብደቡብ ከኣ ባሕሪ መዲተራነያን ኣይኰነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0431",
+  "edit_type": "antonym",
+  "changed_from": "ምዕራብ",
+  "changed_to": "ምብራቕ",
+  "flipped": "ቱርኪ ብሰለስተ ሸነኽ ብባሕሪ ተኸቢባ ኣላ ፣ እዚ ኸኣ ብሸነኽ ምብራቕ ባሕሪ ኤጅያን ብሸነኽ ሰሜን ጸሊም ባሕሪ ብደቡብ ከኣ ባሕሪ መዲተራነያን እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0431",
+  "edit_type": "number",
+  "changed_from": "ብሰለስተ",
+  "changed_to": "ብኣርባዕተ",
+  "flipped": "ቱርኪ ብኣርባዕተ ሸነኽ ብባሕሪ ተኸቢባ ኣላ ፣ እዚ ኸኣ ብሸነኽ ምዕራብ ባሕሪ ኤጅያን ብሸነኽ ሰሜን ጸሊም ባሕሪ ብደቡብ ከኣ ባሕሪ መዲተራነያን እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0432",
+  "edit_type": "negation",
+  "changed_from": "ኣለዋ",
+  "changed_to": "ዘይብላ",
+  "flipped": "ላክሰምበርግ ነዊሕ ታሪኽ እኳ እንተ ዘይብላ ናጽነታ ግን ካብ 1839 ኣትሒዙ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0432",
+  "edit_type": "antonym",
+  "changed_from": "ነዊሕ",
+  "changed_to": "ሓጺር",
+  "flipped": "ላክሰምበርግ ሓጺር ታሪኽ እኳ እንተ ኣለዋ ናጽነታ ግን ካብ 1839 ኣትሒዙ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0432",
+  "edit_type": "number",
+  "changed_from": "1839",
+  "changed_to": "1939",
+  "flipped": "ላክሰምበርግ ነዊሕ ታሪኽ እኳ እንተ ኣለዋ ናጽነታ ግን ካብ 1939 ኣትሒዙ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0433",
+  "edit_type": "negation",
+  "changed_from": "ኰነ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ኣብዚ ግዜና ዘሎ ኽፋል በልጅዩም ኣብ ዝሓለፈ እዋናት ክፍሊ ላክሰምበርግ እኳ እንተ ነበረ ድሕሪ እቲ ኣብ 1830ታት እተገብረ ሰውራ በልጅዩም ኣይኰነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0433",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪ",
+  "changed_to": "ቅድሚ",
+  "flipped": "ኣብዚ ግዜና ዘሎ ኽፋል በልጅዩም ኣብ ዝሓለፈ እዋናት ክፍሊ ላክሰምበርግ እኳ እንተ ነበረ ቅድሚ እቲ ኣብ 1830ታት እተገብረ ሰውራ በልጅዩም ኰነ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0433",
+  "edit_type": "number",
+  "changed_from": "1830ታት",
+  "changed_to": "1930ታት",
+  "flipped": "ኣብዚ ግዜና ዘሎ ኽፋል በልጅዩም ኣብ ዝሓለፈ እዋናት ክፍሊ ላክሰምበርግ እኳ እንተ ነበረ ድሕሪ እቲ ኣብ 1930ታት እተገብረ ሰውራ በልጅዩም ኰነ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0434",
+  "edit_type": "negation",
+  "changed_from": "ተቘጻጺራ",
+  "changed_to": "ኣይተቘጻጸረትን",
+  "flipped": "ላክሰምበርግ ወትሩ ገለልተኛት ሃገር ኰይና ኽትቅጽል እኳ እንተ ጸዓረት ጀርመን ግን ኣብ ቀዳማይ ውግእ ዓለምን ኣብ ካልኣይ ውግእ ዓለምን ኣይተቘጻጸረትን ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0434",
+  "edit_type": "antonym",
+  "changed_from": "ገለልተኛት",
+  "changed_to": "ወገናዊት",
+  "flipped": "ላክሰምበርግ ወትሩ ወገናዊት ሃገር ኰይና ኽትቅጽል እኳ እንተ ጸዓረት ጀርመን ግን ኣብ ቀዳማይ ውግእ ዓለምን ኣብ ካልኣይ ውግእ ዓለምን ተቘጻጺራ ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0435",
+  "edit_type": "negation",
+  "changed_from": "ኰነት",
+  "changed_to": "ኣይኰነትን",
+  "flipped": "ብ1957 ላክሰምበርግ መስራቲ እቲ ሎሚ ሕብረት ኤውሮጳ ተባሂሉ ዚፍለጥ ውድብ ኣይኰነትን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0435",
+  "edit_type": "antonym",
+  "changed_from": "መስራቲ",
+  "changed_to": "ኣፍራሲ",
+  "flipped": "ብ1957 ላክሰምበርግ ኣፍራሲ እቲ ሎሚ ሕብረት ኤውሮጳ ተባሂሉ ዚፍለጥ ውድብ ኰነት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0435",
+  "edit_type": "number",
+  "changed_from": "ብ1957",
+  "changed_to": "ብ1987",
+  "flipped": "ብ1987 ላክሰምበርግ መስራቲ እቲ ሎሚ ሕብረት ኤውሮጳ ተባሂሉ ዚፍለጥ ውድብ ኰነት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0436",
+  "edit_type": "negation",
+  "changed_from": "ዝዓነወ",
+  "changed_to": "ዘይዓነወ",
+  "flipped": "ድሩክጊል ዶንግ ኣብ ላዕለዋይ ክፋል ኣውራጃ ፓሮ (ኣብ ቍሸት ፎንዲ) ዚርከብ ዘይዓነወ ዕርድን ገዳም ቡድህናን እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0436",
+  "edit_type": "antonym",
+  "changed_from": "ላዕለዋይ",
+  "changed_to": "ታሕተዋይ",
+  "flipped": "ድሩክጊል ዶንግ ኣብ ታሕተዋይ ክፋል ኣውራጃ ፓሮ (ኣብ ቍሸት ፎንዲ) ዚርከብ ዝዓነወ ዕርድን ገዳም ቡድህናን እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0437",
+  "edit_type": "negation",
+  "changed_from": "ዝፈጠረ",
+  "changed_to": "ዘይፈጠረ",
+  "flipped": "ብ1649 ዛብድሩንግ ንጋዋንግ ናምጊል ነቲ ኣብ ልዕሊ ሓይልታት ቲቤት-ሞንጎልዝረኸቦ ዓወት ንምዝካር ዕርዲ ኸም ዘይፈጠረ እዩ ዚንገር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0437",
+  "edit_type": "antonym",
+  "changed_from": "ንምዝካር",
+  "changed_to": "ንምርሳዕ",
+  "flipped": "ብ1649 ዛብድሩንግ ንጋዋንግ ናምጊል ነቲ ኣብ ልዕሊ ሓይልታት ቲቤት-ሞንጎልዝረኸቦ ዓወት ንምርሳዕ ዕርዲ ኸም ዝፈጠረ እዩ ዚንገር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0437",
+  "edit_type": "number",
+  "changed_from": "ብ1649",
+  "changed_to": "ብ1749",
+  "flipped": "ብ1749 ዛብድሩንግ ንጋዋንግ ናምጊል ነቲ ኣብ ልዕሊ ሓይልታት ቲቤት-ሞንጎልዝረኸቦ ዓወት ንምዝካር ዕርዲ ኸም ዝፈጠረ እዩ ዚንገር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0438",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ብ1951 ከም ምስሊ ዛብድሩንግ ንጋዋንግ ናምጃል ዝኣመሰለ ቅርስታት ድሩክጊል ዶንግ ጥራይ ከም ዚተርፍ ዝገበረ ባርዕ ኣይኰነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0438",
+  "edit_type": "antonym",
+  "changed_from": "ዚተርፍ",
+  "changed_to": "ዚጠፍእ",
+  "flipped": "ብ1951 ከም ምስሊ ዛብድሩንግ ንጋዋንግ ናምጃል ዝኣመሰለ ቅርስታት ድሩክጊል ዶንግ ጥራይ ከም ዚጠፍእ ዝገበረ ባርዕ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0438",
+  "edit_type": "number",
+  "changed_from": "ብ1951",
+  "changed_to": "ብ1921",
+  "flipped": "ብ1921 ከም ምስሊ ዛብድሩንግ ንጋዋንግ ናምጃል ዝኣመሰለ ቅርስታት ድሩክጊል ዶንግ ጥራይ ከም ዚተርፍ ዝገበረ ባርዕ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0439",
+  "edit_type": "negation",
+  "changed_from": "ዚርከብ",
+  "changed_to": "ዘይርከብ",
+  "flipped": "ድሕሪ እቲ ሓዊ እቲ ዕርዲ ተዓቂቡን ተዓቚቡን እዩ ፣ እዚ ኸኣ ሓደ ኻብቲ ኣብ ቡታን ዘይርከብ ማራኺ ቦታታት እዩ ነይሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0439",
+  "edit_type": "antonym",
+  "changed_from": "ማራኺ",
+  "changed_to": "ኣሰልቻዊ",
+  "flipped": "ድሕሪ እቲ ሓዊ እቲ ዕርዲ ተዓቂቡን ተዓቚቡን እዩ ፣ እዚ ኸኣ ሓደ ኻብቲ ኣብ ቡታን ዚርከብ ኣሰልቻዊ ቦታታት እዩ ነይሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0439",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number is 'ሓደ' ('one') referring to the singular subject 'እዚ' ('this fortress'); changing it to another number makes the sentence ungrammatical and nonsensical."
+ },
+ {
+  "id": "dev-0440",
+  "edit_type": "negation",
+  "changed_from": "ተጨቓጨቓ",
+  "changed_to": "ኣይተጨቓጨቐትን",
+  "flipped": "ኣብ መበል 18 ዘመን ካምቦድያ ኣብ መንጎ እተን ታይላንድን ቬትናምን ዚበሃላ ኽልተ ሓያላት ጐረባብቲ ኣይተጨቓጨቐትን ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0440",
+  "edit_type": "antonym",
+  "changed_from": "ሓያላት",
+  "changed_to": "ድኹማት",
+  "flipped": "ኣብ መበል 18 ዘመን ካምቦድያ ኣብ መንጎ እተን ታይላንድን ቬትናምን ዚበሃላ ኽልተ ድኹማት ጐረባብቲ ተጨቓጨቓ ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0440",
+  "edit_type": "number",
+  "changed_from": "18",
+  "changed_to": "16",
+  "flipped": "ኣብ መበል 16 ዘመን ካምቦድያ ኣብ መንጎ እተን ታይላንድን ቬትናምን ዚበሃላ ኽልተ ሓያላት ጐረባብቲ ተጨቓጨቓ ነበረት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0441",
+  "edit_type": "negation",
+  "changed_from": "ኣጥፍእዎ",
+  "changed_to": "ኣየጥፍእዎን",
+  "flipped": "ታይላንዳውያን ኣብ መበል 18 ዘመን ብተደጋጋሚ ንካምቦድያ ወረርዋ ብ1772 ከኣ ንፕኖም ፈን ኣየጥፍእዎን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0441",
+  "edit_type": "antonym",
+  "changed_from": "ኣጥፍእዎ",
+  "changed_to": "ሃነጽዎ",
+  "flipped": "ታይላንዳውያን ኣብ መበል 18 ዘመን ብተደጋጋሚ ንካምቦድያ ወረርዋ ብ1772 ከኣ ንፕኖም ፈን ሃነጽዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0441",
+  "edit_type": "number",
+  "changed_from": "ብ1772",
+  "changed_to": "ብ1792",
+  "flipped": "ታይላንዳውያን ኣብ መበል 18 ዘመን ብተደጋጋሚ ንካምቦድያ ወረርዋ ብ1792 ከኣ ንፕኖም ፈን ኣጥፍእዎ።",
+  "note": ""
+ }
+]

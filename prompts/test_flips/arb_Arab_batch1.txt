@@ -1,0 +1,331 @@
+You are helping to build a test set of minimal sentence pairs in Modern Standard Arabic.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Modern Standard Arabic. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Modern Standard Arabic sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة مهمة أيضاً للعديد من أصحاب المهن الأخرى.",
+  "edit_type": "negation",
+  "flipped": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة غير مهمة أيضاً للعديد من أصحاب المهن الأخرى."
+ },
+ {
+  "original": "تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند.",
+  "edit_type": "negation",
+  "flipped": "لا تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند."
+ },
+ {
+  "original": "في مناخ الشرق الأوسط الدافئ، لم يكن للمنزل أهميّة كبيرة.",
+  "edit_type": "antonym",
+  "flipped": "في مناخ الشرق الأوسط البارد، لم يكن للمنزل أهميّة كبيرة."
+ },
+ {
+  "original": "تكون النباتات في أفضل أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\".",
+  "edit_type": "antonym",
+  "flipped": "تكون النباتات في أسوأ أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\"."
+ },
+ {
+  "original": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 ميليمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري.",
+  "edit_type": "number",
+  "flipped": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 سنتيمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري."
+ },
+ {
+  "original": "يعمل معيار 802.11n اللاسلكي على ترددي 2.4 جيغاهرتز و5.0 جيغاهرتز.",
+  "edit_type": "number",
+  "flipped": "يعمل معيار 802.11n اللاسلكي على ترددي 1.4 جيغاهرتز و5.0 جيغاهرتز."
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0256",
+  "edit_type": "antonym",
+  "original": "وُجد كلٌ من حمض السيانريك والملامين في عينات البول من الحيوانات الأليفة التي ماتت بعد استهلاك طعام الحيوانات الأليفة الملوث.",
+  "english": "Both cyanuric acid and melamine were found in urine samples from pets that died after consuming contaminated pet food."
+ },
+ {
+  "id": "devtest-0931",
+  "edit_type": "antonym",
+  "original": "في حالة إرسالهم الأشياء عن طريق الشحن الجوي، فربما يستغرق الأمر عدة أيام في بعض الطرق للتفريغ والجمارك.",
+  "english": "If they sent things by air freight, on some routes it may have taken days to get through unloading and customs."
+ },
+ {
+  "id": "devtest-0545",
+  "edit_type": "number",
+  "original": "مع مرور عامين على نهاية الحرب، و أصبح الحلفاء السابقون أعداء الآن وبدأت الحرب الباردة.",
+  "english": "With two years of the end of the war, the former allies were now enemies and the Cold War began."
+ },
+ {
+  "id": "devtest-0722",
+  "edit_type": "antonym",
+  "original": "يقع منتزه كروغر الوطني (KNP) في شمال شرق جنوب إفريقيا، ويمتد بمحاذاة حدود موزمبيق شرقاً، وزيمبابوي شمالاً، ويحدّه جنوباً نهر كروكودايل.",
+  "english": "The Kruger National Park (KNP) lies in the north-east of South Africa and runs along the border of Mozambique in the east, Zimbabwe in the north, and the southern border is the Crocodile River."
+ },
+ {
+  "id": "devtest-0829",
+  "edit_type": "antonym",
+  "original": "إذا لم تكن معتاداً على القيادة على الطرق الريفية، فكن حذراً: يوجد دائماً منحدرات حادة وممرات ضيقة ومنحنيات حادة.",
+  "english": "If you're not used to driving on country roads, keep your wits about you: steep grades, narrow lanes, and sharp curves predominate."
+ },
+ {
+  "id": "devtest-0616",
+  "edit_type": "number",
+  "original": "ولتوضيح تدفق حركة المرور بشكل أفضل، أقيمت علاقات بين الخصائص الرئيسية الثلاثة: (1) التدفق (2) الكثافة، و (3) السرعة.",
+  "english": "To better represent traffic flow, relationships have been established between the three main characteristics: (1) flow, (2) density, and (3) velocity."
+ },
+ {
+  "id": "devtest-0923",
+  "edit_type": "negation",
+  "original": "هذا يعني أنه يمكنك زيارة المدينة التاريخية لبضعةِ أيام كاملة أثناء العودة والنوم على متن السفينةِ ليلًا.",
+  "english": "This means you can visit the historic city for a couple of full days while returning and sleeping on the ship at night."
+ },
+ {
+  "id": "devtest-0150",
+  "edit_type": "negation",
+  "original": "أعربت منظمة \"مانجولا\" الخيرية الطبية ومنظمة أطباء بلا حدود ومنظمة الصحة العالمية، إن هذا هو أسوأ تفشٍ مسجل في البلاد.",
+  "english": "The medical charity Mangola, Medecines Sans Frontieres and the World Health Organisation say it is the worst outbreak recorded in the country."
+ },
+ {
+  "id": "devtest-0317",
+  "edit_type": "negation",
+  "original": "وقد أظهر من خلال بحثه أنه عند إعطاء أحد الهرمونات فإنه سيسرع من نضوج الرئة عند الجنين.",
+  "english": "His research showed that if a hormone was administered it would speed up the baby's foetal lung maturation."
+ },
+ {
+  "id": "devtest-0101",
+  "edit_type": "number",
+  "original": "مع ذلك، فإن النسبة المئوية لمرض السلّ شديد المقاومة للأدوية في إجمالي مجموعة المصابين بالسلّ ما تزال مُنخفضة؛ حيث يُصاب 6000 من إجمالي 330000 شخص في أي لحظة محددة بجنوب إفريقيا.",
+  "english": "However, the percentage of XDR-TB in the entire group of people with tuberculosis still seems to be low; 6,000 of the total 330,000 people infected at any particular moment in South Africa."
+ },
+ {
+  "id": "devtest-0747",
+  "edit_type": "number",
+  "original": "في القرن السادس عشر، نشأت باراغواي، التي كانت تُعرف سابقًا باسم \"المقاطعة العملاقة لجزر الهند\" نتيجة مواجهة بين الغزاة الإسبان ومجموعات السكان الأصليين.",
+  "english": "In the 16th century Paraguay, formerly called \"The Giant Province of the Indies\", was born as a result of the encounter of Spanish conquerors with the native indigenous groups."
+ },
+ {
+  "id": "devtest-0075",
+  "edit_type": "negation",
+  "original": "ووفقًا لآخر تقرير عام، فإن قراءات مستوى سطح البحر تُشير إلى حدوث تسونامي، وقد سُجّل نشاط تسونامي مؤكّد بالقرب من باغو باغو ونيو.",
+  "english": "According to the latest bulletin, sea level readings indicated a tsunami was generated. There was some definite tsunami activity recorded near Pago Pago and Niue."
+ },
+ {
+  "id": "devtest-0920",
+  "edit_type": "number",
+  "original": "القوارب هي هواية وطنية في فنلندا، حيث أنه يوجد قاربٌ لكل سبعةِ أو ثمانيةِ أشخاصٍ.",
+  "english": "Boating is a national pastime in Finland, with a boat to every seven or eight people."
+ },
+ {
+  "id": "devtest-0870",
+  "edit_type": "number",
+  "original": "على ذكر مثال واحد، قد يواجه المواطنون الأمريكيون في الشرق الأوسط مواقف تختلف عما يواجهه الأوروبيون أو العرب.",
+  "english": "As one example, American citizens in the Middle East might face different situations from Europeans or Arabs."
+ },
+ {
+  "id": "devtest-0700",
+  "edit_type": "antonym",
+  "original": "حمل العرب الإسلام إلى البلاد، وقد انتشر على مدي نطاق واسع في جزر القمر ومايوت.",
+  "english": "The Arabs also brought Islam to the lands, and it took in a big way in the Comoros and Mayotte."
+ },
+ {
+  "id": "devtest-0338",
+  "edit_type": "antonym",
+  "original": "وأثارت المخاوف من نقص المواصلات إلى احتمالية إجبار المباراة علي أن تقام خلف أبواب مغلقة، دون تواجد أنصار الفريق.",
+  "english": "Fears of lack of transportation raised the possibility that the game would be forced to play behind closed doors without the team's supporters."
+ },
+ {
+  "id": "devtest-0483",
+  "edit_type": "number",
+  "original": "على سبيل المثال، قد يقول المرء أن محرك السيارة يؤدي بالضرورة إلى تطوير الطرق.",
+  "english": "For example, one might say that the motor car necessarily leads to the development of roads."
+ },
+ {
+  "id": "devtest-0573",
+  "edit_type": "number",
+  "original": "يعتقد العديد من علماء الحفريات اليوم أن مجموعة واحدة من الديناصورات قد نجت وهي على قيد الحياة اليوم. ونسميها الطيور.",
+  "english": "Many paleontologists today believe that one group of dinosaurs survived and is alive today. We call them birds."
+ },
+ {
+  "id": "devtest-0103",
+  "edit_type": "antonym",
+  "original": "يقول العلماء إن الانفجار الناجم عن الاصطدام كان مهولاً.",
+  "english": "Scientists say the explosion caused by the collision was massive."
+ },
+ {
+  "id": "devtest-0362",
+  "edit_type": "negation",
+  "original": "الأسود هي أكثر القطط اجتماعية وتعيش في مجموعات كبيرة تدعى قطعاناً.",
+  "english": "Lions are the most social cats, living in large groups called prides."
+ },
+ {
+  "id": "devtest-0444",
+  "edit_type": "negation",
+  "original": "فقد لغمت بريطانيا المياه الدولية لمنع أي سفينة من دخول قطاعاتٍ كاملةٍ من المحيطات، الأمر الذي يهدد حتى السفن المحايدة.",
+  "english": "Britain mined international waters to prevent any ships from entering entire sections of ocean, causing danger to even neutral ships."
+ },
+ {
+  "id": "devtest-0323",
+  "edit_type": "number",
+  "original": "ادعت رئيسة الوزراء المؤقتة جوليا غيلارد خلال حملة الانتخابات الفيدرالية لعام 2010 أنها تعتقد أن أستراليا ينبغي أن تصبح جمهورية في نهاية عهد الملكة إليزابيث الثانية.",
+  "english": "Caretaker Prime Minister Julia Gillard claimed during the campaign of the 2010 federal election that she believed Australia should become a republic at the end of Queen Elizabeth II's reign."
+ },
+ {
+  "id": "devtest-0625",
+  "edit_type": "number",
+  "original": "نهر الأمازون هو ثاني أطول نهر وأكبر نهر في العالم. يحمل مياه أكثر بثمان مرات من ثاني أكبر نهر في العالم.",
+  "english": "The Amazon River is the second longest and the biggest river on Earth. It carries more than 8 times as much water as the second biggest river."
+ },
+ {
+  "id": "devtest-0655",
+  "edit_type": "negation",
+  "original": "تقترح هذه النظريات إلى أن الناس لديهم احتياجات أو رغباتٍ معينة تظهر ذاتياً عند وصولهم إلى مرحلة البلوغ.",
+  "english": "These theories suggest that people have certain needs and/or desires which have been internalized as they mature to adulthood."
+ },
+ {
+  "id": "devtest-0934",
+  "edit_type": "number",
+  "original": "مع ذلك، فإن هذا لا يأتي بثمن بخس: كقواعد الإبهام الصارمة، يمكنك أن تتوقع أن تدفع ما يصل إلى أربعة أضعاف الأجرة الاقتصادية العادية للأعمال التجارية، وأحد عشر ضعفاً للدرجة الأولى!",
+  "english": "However, this does not come cheap: as rough rules of thumb, you can expect to pay up to four times the normal economy fare for business, and eleven times for first class!"
+ },
+ {
+  "id": "devtest-0209",
+  "edit_type": "negation",
+  "original": "أكد هاميلتون أن مستشفى جامعة هوارد استقبل المريض في حالة مستقرة.",
+  "english": "Hamilton confirmed Howard University Hospital admitted the patient in stable condition."
+ },
+ {
+  "id": "devtest-0565",
+  "edit_type": "antonym",
+  "original": "يمكننا أن نبدأ في العيش بشكل أكثر تناسباً مع البيئة، ويمكننا الانضمام إلى الحركة البيئية، ويمكننا حتى أن نكون نشطاء من أجل تقليل المعاناة المستقبلية بدرجة ما.",
+  "english": "We can start living more friendly to the environment, we can join to the environmental movement, and we can even be activists in order to reduce the future suffering in some degree."
+ },
+ {
+  "id": "devtest-0995",
+  "edit_type": "antonym",
+  "original": "فعلى سبيل المثال زيارة القلاع في وادي لوار أو وادي الراين أو القيام برحلة بحرية إلى مدن مثيرة للاهتمام على نهر الدانوب أو ركوب الزوارق على طول قناة إيري.",
+  "english": "For example visiting castles in the Loire Valley, the Rhine valley or taking a cruise to interesting cites on the Danube or boating along the Erie Canal."
+ },
+ {
+  "id": "devtest-0453",
+  "edit_type": "number",
+  "original": "حقبة الممالك الثلاثة هي واحدة من أكثر الحقب دمويةً في تاريخ الصين القديمة مات آلاف من الناس خلال القتال في سبيل الجلوس على أعلى المقاعد في القصر الكبير في شيان.",
+  "english": "The Three Kingdoms was one of the bloodiest eras in Ancient China’s history thousands of people died fighting to sit in the highest seat in the grand palace at Xi’an."
+ },
+ {
+  "id": "devtest-0886",
+  "edit_type": "number",
+  "original": "وأصبحت عمليات التفتيش في نقاط التفتيش الأمنية أكثر تعدياً على الخصوصيات بكثير في حقبة ما بعد 11 سبتمبر عام 2001.",
+  "english": "Searches at security checkpoints have also become far more intrusive in the post-September 11, 2001 era."
+ },
+ {
+  "id": "devtest-0533",
+  "edit_type": "number",
+  "original": "انقطاع النوم هو عملية الاستيقاظ عن عمد خلال فترة نومك الطبيعية والنوم بعد فترة قصيرة (من 10 إلى 60 دقيقة).",
+  "english": "Sleep interruption is the process of purposefully awakening during your normal sleep period and falling asleep a short time later (10–60 minutes)."
+ },
+ {
+  "id": "devtest-0266",
+  "edit_type": "antonym",
+  "original": "أدلى مدير النيابة العامة، كير ستارمر كيو سي، ببيان صباح اليوم أعلن فيه محاكمة كلّ من هوهني وبرايس.",
+  "english": "The Director of Public Prosecutions, Kier Starmer QC, gave a statement this morning announcing the prosecution of both Huhne and Pryce."
+ },
+ {
+  "id": "devtest-0063",
+  "edit_type": "negation",
+  "original": "انتقد المؤرخون سياسات مكتب التحقيقات الفدرالي السابقة لتركيزه موارده على القضايا سهلة الحل، وبالأخص حالات السيارات المسروقة، وذلك بهدف تعزيز معدل نجاح المكتب.",
+  "english": "Historians have criticized past FBI policies for focusing resources on cases which are easy to solve, especially stolen car cases, with the intent of boosting the agency's success rate."
+ },
+ {
+  "id": "devtest-0824",
+  "edit_type": "antonym",
+  "original": "قد تُفسد الآفات الطعام، وتسبب الإزعاج، أو تسبب ردود فعل تحسسية في الحالات الأسوأ، وتنشر السم، أو تنقل العدوى.",
+  "english": "Pests can spoil food, cause irritation, or in a worse case cause allergic reactions, spread venom, or transmit infections."
+ },
+ {
+  "id": "devtest-1000",
+  "edit_type": "antonym",
+  "original": "يمكن بكل تأكيد تفسير هذا التقليد من وجهة نظر لاهوتية مسيحية، ولكن هناك احتمال أن يكون طقساً دينياً لفصل الربيع والخصوبة من قبل زمن المسيحية.",
+  "english": "There are of course Christian theological explanations for this tradition, but it may well be a pre-Christian Spring and Fertility ritual."
+ },
+ {
+  "id": "devtest-0561",
+  "edit_type": "number",
+  "original": "وفي النهاية، تم استبدال العجلات الخشبية بعجلات حديدية. في عام 1767، تم إدخال أول قضبان حديدية كاملة.",
+  "english": "Eventually, wooden wheels were replaced by iron wheels. In 1767, the first full-iron rails were introduced."
+ },
+ {
+  "id": "devtest-0937",
+  "edit_type": "negation",
+  "original": "عاصمة مولدوفا كيشيناو. اللغة المحلية هي الرومانية لكن الروسية مستخدمة على نطاق واسع.",
+  "english": "The capital of Moldova is Chişinău. The local language is Romanian, but Russian is widely used."
+ },
+ {
+  "id": "devtest-0014",
+  "edit_type": "antonym",
+  "original": "نتفق مع بيان اللجنة الأولمبية الأمريكية بأن مصالح الرياضيين والأندية، ورياضتهم، يمكن أن تُخدم بشكل أفضل من خلال المضي قدماً في تغيير ذي مغزى داخل مؤسستنا، بدلاً من سحب التراخيص.",
+  "english": "We agree with the USOC's statement that the interests of our athletes and clubs, and their sport, may be better served by moving forward with meaningful change within our organization, rather than decertification."
+ },
+ {
+  "id": "devtest-0095",
+  "edit_type": "antonym",
+  "original": "ووفقًا للوكالة النّوويّة اليابانية، تمّ رصد سيزيوم مشعّ وأيودين في المحطّة.",
+  "english": "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant."
+ },
+ {
+  "id": "devtest-0736",
+  "edit_type": "number",
+  "original": "ومنذ عام 1966، كانت سونداربانس محمية للحياة البرية، وتشير التقديرات إلى أن هناك الآن 400 من نمور البنغال الملكية، ونحو 30 ألف غزال منقط في المنطقة.",
+  "english": "Since 1966 the Sundarbans have been a wildlife sanctuary, and it is estimated that there are now 400 Royal Bengal tigers and about 30,000 spotted deer in the area."
+ },
+ {
+  "id": "devtest-0860",
+  "edit_type": "antonym",
+  "original": "وعلى نحو مماثل، فمن خلال الحصول على تأشيرة شنغن، لن تكون في احتياج إلى التقدم بطلب للحصول على تأشيرات الدخول لكل دولة من البلدان الأعضاء في شنغن على حدة، وبالتالي توفير الوقت والمال والأعمال الورقية.",
+  "english": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money and paperwork."
+ },
+ {
+  "id": "devtest-0408",
+  "edit_type": "number",
+  "original": "في 15 آب 1940، غزا الحلفاء جنوب فرنسا، وسُمِّيَ الغَزْوُ بـ\"عملية دراغون\".",
+  "english": "On 15 August 1940, the Allies invaded southern France, the invasion was called \"Operation Dragoon\"."
+ },
+ {
+  "id": "devtest-0727",
+  "edit_type": "negation",
+  "original": "تمنح جزيرة هونج كونج إقليم هونج كونج اسمه وهي المكان الذي يعتبره العديد من السائحين قبلتهم.",
+  "english": "Hong Kong Island gives the territory of Hong Kong its name and is the place that many tourists regard as the main focus."
+ }
+]

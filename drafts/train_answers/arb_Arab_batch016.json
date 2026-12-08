@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0255",
+  "edit_type": "negation",
+  "changed_from": "قام",
+  "changed_to": "لم يقم",
+  "flipped": "لم يقم بقيادة الجزء السوفيتي من مهمة \"أبولو سويوز\" التي كانت علامة على انتهاء سباق الفضاء، وذلك بعد عشر سنوات.",
+  "note": ""
+ },
+ {
+  "id": "dev-0255",
+  "edit_type": "antonym",
+  "changed_from": "انتهاء",
+  "changed_to": "بداية",
+  "flipped": "قام بقيادة الجزء السوفيتي من مهمة \"أبولو سويوز\" التي كانت علامة على بداية سباق الفضاء، وذلك بعد عشر سنوات.",
+  "note": ""
+ },
+ {
+  "id": "dev-0255",
+  "edit_type": "number",
+  "changed_from": "عشر",
+  "changed_to": "خمس",
+  "flipped": "قام بقيادة الجزء السوفيتي من مهمة \"أبولو سويوز\" التي كانت علامة على انتهاء سباق الفضاء، وذلك بعد خمس سنوات.",
+  "note": ""
+ },
+ {
+  "id": "dev-0256",
+  "edit_type": "negation",
+  "changed_from": "لا",
+  "changed_to": "",
+  "flipped": "قالت: \"توجد معلومات استخبارية تشير إلى هجوم وشيك.",
+  "note": ""
+ },
+ {
+  "id": "dev-0256",
+  "edit_type": "antonym",
+  "changed_from": "هجوم",
+  "changed_to": "انسحاب",
+  "flipped": "قالت: \"لا توجد معلومات استخبارية تشير إلى انسحاب وشيك.",
+  "note": ""
+ },
+ {
+  "id": "dev-0257",
+  "edit_type": "negation",
+  "changed_from": "لا",
+  "changed_to": "",
+  "flipped": "ومع ذلك، فإن تخفيض مستوى التهديد إلى المستوى الخطير يعني أن التهديد العام قد زال.\"",
+  "note": ""
+ },
+ {
+  "id": "dev-0257",
+  "edit_type": "antonym",
+  "changed_from": "الخطير",
+  "changed_to": "الآمن",
+  "flipped": "ومع ذلك، فإن تخفيض مستوى التهديد إلى المستوى الآمن لا يعني أن التهديد العام قد زال.\"",
+  "note": ""
+ },
+ {
+  "id": "dev-0258",
+  "edit_type": "negation",
+  "changed_from": "غير",
+  "changed_to": "",
+  "flipped": "في حين أن السلطات متأكدة من مصداقية التهديد، قامت هيئة النقل بولاية ماريلاند بالإغلاق بطلب من مكتب التحقيقات الفيدرالي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0258",
+  "edit_type": "antonym",
+  "changed_from": "بالإغلاق",
+  "changed_to": "بالفتح",
+  "flipped": "في حين أن السلطات غير متأكدة من مصداقية التهديد، قامت هيئة النقل بولاية ماريلاند بالفتح بطلب من مكتب التحقيقات الفيدرالي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0259",
+  "edit_type": "negation",
+  "changed_from": "وتم",
+  "changed_to": "ولم يتم",
+  "flipped": "ولم يتم استعمال شاحنات التفريغ لإغلاق مداخل النفق، كما تم تقديم المساعدة من 80 شرطياً لتوجيه سائقي السيارات إلى الطرق الجانبية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0259",
+  "edit_type": "antonym",
+  "changed_from": "مداخل",
+  "changed_to": "مخارج",
+  "flipped": "وتم استعمال شاحنات التفريغ لإغلاق مخارج النفق، كما تم تقديم المساعدة من 80 شرطياً لتوجيه سائقي السيارات إلى الطرق الجانبية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0259",
+  "edit_type": "number",
+  "changed_from": "80",
+  "changed_to": "40",
+  "flipped": "وتم استعمال شاحنات التفريغ لإغلاق مداخل النفق، كما تم تقديم المساعدة من 40 شرطياً لتوجيه سائقي السيارات إلى الطرق الجانبية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0260",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing the negation 'لم' leaves the negative polarity item 'أي' unnatural in an affirmative statement and would also require changing the verb form and the case of 'أخبار'."
+ },
+ {
+  "id": "dev-0260",
+  "edit_type": "antonym",
+  "changed_from": "البديل",
+  "changed_to": "الأصلي",
+  "flipped": "لم نتلق أي أخبار عن تأخر حركة المرور المؤدية لطريق المدينة الأصلي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0261",
+  "edit_type": "negation",
+  "changed_from": "سعت",
+  "changed_to": "لم تسع",
+  "flipped": "أعلنت نيجيريا في وقت سابق أنها لم تسع للانضمام إلى منطقة التجارة الحرة للقارة الإفريقية قبل انعقاد القمة بأسبوع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0261",
+  "edit_type": "antonym",
+  "changed_from": "قبل",
+  "changed_to": "بعد",
+  "flipped": "أعلنت نيجيريا في وقت سابق أنها سعت للانضمام إلى منطقة التجارة الحرة للقارة الإفريقية بعد انعقاد القمة بأسبوع.",
+  "note": ""
+ },
+ {
+  "id": "dev-0262",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "عدم",
+  "flipped": "أعلن مفوض التجارة والصناعة بالاتحاد الافريقى ألبرت موتشانغا عدم انضمام دولة بنين إلى الاتحاد .",
+  "note": ""
+ },
+ {
+  "id": "dev-0262",
+  "edit_type": "antonym",
+  "changed_from": "أعلن",
+  "changed_to": "أخفى",
+  "flipped": "أخفى مفوض التجارة والصناعة بالاتحاد الافريقى ألبرت موتشانغا انضمام دولة بنين إلى الاتحاد .",
+  "note": ""
+ },
+ {
+  "id": "dev-0263",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Removing 'لم' is ungrammatical with the negative polarity item 'بعد' ('yet'), while negating 'يكفي' clashes with the contrastive conjunction 'لكن' ('but')."
+ },
+ {
+  "id": "dev-0263",
+  "edit_type": "antonym",
+  "changed_from": "لبدء",
+  "changed_to": "لإنهاء",
+  "flipped": "وقال المفوض: \"لم نتفق بعد على قواعد المنشأ وجوهر ضوابط التعريفة، لكن الإطار الذي لدينا يكفي لإنهاء التجارة في 1 يوليو 2020\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0263",
+  "edit_type": "number",
+  "changed_from": "1",
+  "changed_to": "15",
+  "flipped": "وقال المفوض: \"لم نتفق بعد على قواعد المنشأ وجوهر ضوابط التعريفة، لكن الإطار الذي لدينا يكفي لبدء التجارة في 15 يوليو 2020\".",
+  "note": ""
+ },
+ {
+  "id": "dev-0264",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating the main verb 'حافظت' clashes logically with the concessive preposition 'رغم' ('despite the loss')."
+ },
+ {
+  "id": "dev-0264",
+  "edit_type": "antonym",
+  "changed_from": "انتهاء",
+  "changed_to": "بدء",
+  "flipped": "حافظت المحطّة على معنويّاتها، رغم خسارة بوصلة كهربية في وقت سابق أثناء مهمّة محطّة الفضاء، حتى بدء السير في الفضاء.",
+  "note": ""
+ },
+ {
+  "id": "dev-0265",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ليسا",
+  "flipped": "أفاد تشياو وشاريبوف بأنهما ليسا على بعد مسافةٍ آمنةٍ من دافعات تعديل الوضعية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0265",
+  "edit_type": "antonym",
+  "changed_from": "آمنةٍ",
+  "changed_to": "خطيرةٍ",
+  "flipped": "أفاد تشياو وشاريبوف بأنهما على بعد مسافةٍ خطيرةٍ من دافعات تعديل الوضعية.",
+  "note": ""
+ },
+ {
+  "id": "dev-0266",
+  "edit_type": "negation",
+  "changed_from": "وتم",
+  "changed_to": "ولم يتم",
+  "flipped": "قامت المراقبة الأرضية الروسية بتنشيط النفّثات ولم يتم استعادة الوضع الطبيعي للمحطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0266",
+  "edit_type": "antonym",
+  "changed_from": "بتنشيط",
+  "changed_to": "بتعطيل",
+  "flipped": "قامت المراقبة الأرضية الروسية بتعطيل النفّثات وتم استعادة الوضع الطبيعي للمحطة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0267",
+  "edit_type": "negation",
+  "changed_from": "نٌسِبت",
+  "changed_to": "لم تُنسب",
+  "flipped": "رٌفعت دعوى القضية في ولاية فرجينيا لأنها موطن شركة AOL الرائدة في تقديم خدمات الإنترنت، والتي لم تُنسب إليها الاتهامات.",
+  "note": ""
+ },
+ {
+  "id": "dev-0267",
+  "edit_type": "antonym",
+  "changed_from": "رٌفعت",
+  "changed_to": "أُسقطت",
+  "flipped": "أُسقطت دعوى القضية في ولاية فرجينيا لأنها موطن شركة AOL الرائدة في تقديم خدمات الإنترنت، والتي نٌسِبت إليها الاتهامات.",
+  "note": ""
+ },
+ {
+  "id": "dev-0268",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا تعد هذه هي المرة الأولى التي تمت فيها إدانة باستخدام التشريع الذي تم سنَّه في عام ٢٠٠٣ للحد من البريد الإلكتروني الجماعي، والذي يُعرف أيضاً باسم البريد العشوائي، بسبب التوزيع غير المرغوب فيه إلى صناديق بريد المستخدمين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0268",
+  "edit_type": "antonym",
+  "changed_from": "إدانة",
+  "changed_to": "تبرئة",
+  "flipped": "تعد هذه هي المرة الأولى التي تمت فيها تبرئة باستخدام التشريع الذي تم سنَّه في عام ٢٠٠٣ للحد من البريد الإلكتروني الجماعي، والذي يُعرف أيضاً باسم البريد العشوائي، بسبب التوزيع غير المرغوب فيه إلى صناديق بريد المستخدمين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0268",
+  "edit_type": "number",
+  "changed_from": "٢٠٠٣",
+  "changed_to": "٢٠٠٥",
+  "flipped": "تعد هذه هي المرة الأولى التي تمت فيها إدانة باستخدام التشريع الذي تم سنَّه في عام ٢٠٠٥ للحد من البريد الإلكتروني الجماعي، والذي يُعرف أيضاً باسم البريد العشوائي، بسبب التوزيع غير المرغوب فيه إلى صناديق بريد المستخدمين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0269",
+  "edit_type": "negation",
+  "changed_from": "انضم",
+  "changed_to": "لم ينضم",
+  "flipped": "لم ينضم هيسوس البالغ من العمر 21 عاماً إلى مانشستر سيتي العام الماضي في يناير 2017 قادماً من نادي بالميراس البرازيلي مقابل مبلغ يبلغ 27 مليون جنيه إسترليني.",
+  "note": ""
+ },
+ {
+  "id": "dev-0269",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word can be replaced by a natural antonym without altering other words (e.g., changing 'الماضي' to 'القادم' clashes with the past verb 'انضم', and replacing 'انضم' or 'قادماً' requires changing their prepositions)."
+ },
+ {
+  "id": "dev-0269",
+  "edit_type": "number",
+  "changed_from": "27",
+  "changed_to": "35",
+  "flipped": "انضم هيسوس البالغ من العمر 21 عاماً إلى مانشستر سيتي العام الماضي في يناير 2017 قادماً من نادي بالميراس البرازيلي مقابل مبلغ يبلغ 35 مليون جنيه إسترليني.",
+  "note": ""
+ },
+ {
+  "id": "dev-0270",
+  "edit_type": "negation",
+  "changed_from": "وأحرز",
+  "changed_to": "ولم يحرز",
+  "flipped": "منذ ذلك الحين، شارك البرازيلي في 53 مباراة للنادي في جميع المسابقات ولم يحرز 24 هدفاً.",
+  "note": ""
+ },
+ {
+  "id": "dev-0270",
+  "edit_type": "antonym",
+  "changed_from": "وأحرز",
+  "changed_to": "وأضاع",
+  "flipped": "منذ ذلك الحين، شارك البرازيلي في 53 مباراة للنادي في جميع المسابقات وأضاع 24 هدفاً.",
+  "note": ""
+ },
+ {
+  "id": "dev-0270",
+  "edit_type": "number",
+  "changed_from": "53",
+  "changed_to": "38",
+  "flipped": "منذ ذلك الحين، شارك البرازيلي في 38 مباراة للنادي في جميع المسابقات وأحرز 24 هدفاً.",
+  "note": ""
+ },
+ {
+  "id": "dev-0271",
+  "edit_type": "negation",
+  "changed_from": "أعرب",
+  "changed_to": "لم يعرب",
+  "flipped": "كما لم يعرب الدكتور لي عن قلقه إزاء التقارير التي تفيد بأن الأطفال في تركيا قد أصيبوا الآن بفيروس إنفلونزا الطيور (A(H5N1 دون أن يمرضوا.",
+  "note": ""
+ },
+ {
+  "id": "dev-0271",
+  "edit_type": "antonym",
+  "changed_from": "قلقه",
+  "changed_to": "ارتياحه",
+  "flipped": "كما أعرب الدكتور لي عن ارتياحه إزاء التقارير التي تفيد بأن الأطفال في تركيا قد أصيبوا الآن بفيروس إنفلونزا الطيور (A(H5N1 دون أن يمرضوا.",
+  "note": ""
+ },
+ {
+  "id": "dev-0271",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only digits in the sentence appear inside the virus subtype name '(A(H5N1', which is not a number, quantity, or unit."
+ }
+]

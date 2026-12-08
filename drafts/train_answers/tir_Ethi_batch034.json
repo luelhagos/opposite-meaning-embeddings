@@ -1,0 +1,298 @@
+[
+ {
+  "id": "dev-0561",
+  "edit_type": "negation",
+  "changed_from": "የድልዮም",
+  "changed_to": "ኣየድልዮምን",
+  "flipped": "እቲ ተጠቃዕቲ ናብኡ፣ናብኣ ወይ ናብ ማንም ኣውቶማቲክ ከይሕ ባንዴራ ክቐርቡ ከለዉ እቲ ቦታ ምስትውዓል ኣየድልዮምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0561",
+  "edit_type": "antonym",
+  "changed_from": "ተጠቃዕቲ",
+  "changed_to": "ኣጥቃዕቲ",
+  "flipped": "እቲ ኣጥቃዕቲ ናብኡ፣ናብኣ ወይ ናብ ማንም ኣውቶማቲክ ከይሕ ባንዴራ ክቐርቡ ከለዉ እቲ ቦታ ምስትውዓል የድልዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0562",
+  "edit_type": "negation",
+  "changed_from": "ትኽእል",
+  "changed_to": "ኣይትኽእልን",
+  "flipped": "ክትሕግዝ ከለኻ እንተደኣ ተጎኪእኻ፣ ነቲ ኩነታት መሊስካ ከተጋድዶ ኣይትኽእልን ኢኻ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0562",
+  "edit_type": "antonym",
+  "changed_from": "ከተጋድዶ",
+  "changed_to": "ከተመሓይሾ",
+  "flipped": "ክትሕግዝ ከለኻ እንተደኣ ተጎኪእኻ፣ ነቲ ኩነታት መሊስካ ከተመሓይሾ ትኽእል ኢኻ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0563",
+  "edit_type": "negation",
+  "changed_from": "ኣካላዊ",
+  "changed_to": "ዘይኣካላዊ",
+  "flipped": "ምጽናዕቲ ከምዘመልክቶ ስልክይና ፣ ፍርሒን መቕዘፍቲ ርክብ ቃንዛን ዘይኣካላዊ ጉድኣት ኣብ ታሕተወይ ናይ ድሕሪት ቃንዛ ተጠቅዕቲ ውሽጢ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0563",
+  "edit_type": "antonym",
+  "changed_from": "ታሕተወይ",
+  "changed_to": "ላዕለዋይ",
+  "flipped": "ምጽናዕቲ ከምዘመልክቶ ስልክይና ፣ ፍርሒን መቕዘፍቲ ርክብ ቃንዛን ኣካላዊ ጉድኣት ኣብ ላዕለዋይ ናይ ድሕሪት ቃንዛ ተጠቅዕቲ ውሽጢ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0564",
+  "edit_type": "negation",
+  "changed_from": "'ዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ብስሩዕ ሰሙናዊ ስትራክቸርድ ናይ ፒኤ ክፍለ ግዜያት ኩነታዊ ኩነታት ናይ መንፈስ ጭንቀት ከምኡውን ፍርሒ ዘይኮነ ናይ ዕንወት ውጽኢት ጥራሕ ኣይኮነን ኔሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0564",
+  "edit_type": "antonym",
+  "changed_from": "ፍርሒ",
+  "changed_to": "ትብዓት",
+  "flipped": "ብስሩዕ ሰሙናዊ ስትራክቸርድ ናይ ፒኤ ክፍለ ግዜያት ኩነታዊ ኩነታት ናይ መንፈስ ጭንቀት ከምኡውን ትብዓት ዘይኮነ ናይ ዕንወት ውጽኢት ጥራሕ 'ዩ ኔሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0565",
+  "edit_type": "negation",
+  "changed_from": "ዝሳተፉ",
+  "changed_to": "ዘይሳተፉ",
+  "flipped": "እቶም ኣብ ስሩዕ ንጥፈት ዘይሳተፉ ዝያዳ ደገፍ የድልዮም ነበረ፣ ደገፍ ዘድለዮም ድማ ኣብ ኣሉታዊ ኣራእያ ናይ ቃንዛ፣ ከምኡ'ውን ሕዱር ቃንዛን ናይ ቀጨውጨው ስምዒትን ካብ ልሙድ ኣካላዊ ምንቅስቃስ ምፍልላይ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0565",
+  "edit_type": "antonym",
+  "changed_from": "ዝያዳ",
+  "changed_to": "ዝወሓደ",
+  "flipped": "እቶም ኣብ ስሩዕ ንጥፈት ዝሳተፉ ዝወሓደ ደገፍ የድልዮም ነበረ፣ ደገፍ ዘድለዮም ድማ ኣብ ኣሉታዊ ኣራእያ ናይ ቃንዛ፣ ከምኡ'ውን ሕዱር ቃንዛን ናይ ቀጨውጨው ስምዒትን ካብ ልሙድ ኣካላዊ ምንቅስቃስ ምፍልላይ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0566",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኰነን",
+  "flipped": "ራኢ ወይ ናይ ምርኣይ ክእለት ኣብ ስርዓት ድህሰሳ ክፍሊ ኣካላት ወይ ኣዒንቲ ኣይኰነን ዚምርኰስ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0566",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural single-word antonym that fits grammatically and semantically."
+ },
+ {
+  "id": "dev-0567",
+  "edit_type": "negation",
+  "changed_from": "ኣሎ",
+  "changed_to": "የለን",
+  "flipped": "ከከም ብቕዓታት እቲ ተህዋስያን እተሓላለኸ እተፈላለየ ዓይነት ኣዒንቲ የለን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0567",
+  "edit_type": "antonym",
+  "changed_from": "እተሓላለኸ",
+  "changed_to": "ቀሊል",
+  "flipped": "ከከም ብቕዓታት እቲ ተህዋስያን ቀሊል እተፈላለየ ዓይነት ኣዒንቲ ኣሎ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0568",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "እቲ እተፈላለየ ህንጸት እተፈላለየ ኽእለት የብሉን ንእተፈላለየ ንውሓት ማዕበል ዚጥንቀቕ እተፈላለየ ደረጃ ምቅርራብ ዘለዎ ከምኡውን ነቲ ውጽኢት ንምርዳእ እተፈላለየ መስርሕ የድልዮ እተፈላለየ ቝጽርታት ድማ ኣወንታዊ ብዝዀነ መገዲ ኺዓዪ ኣለዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0568",
+  "edit_type": "antonym",
+  "changed_from": "ኣወንታዊ",
+  "changed_to": "ኣሉታዊ",
+  "flipped": "እቲ እተፈላለየ ህንጸት እተፈላለየ ኽእለት ኣለዎ ንእተፈላለየ ንውሓት ማዕበል ዚጥንቀቕ እተፈላለየ ደረጃ ምቅርራብ ዘለዎ ከምኡውን ነቲ ውጽኢት ንምርዳእ እተፈላለየ መስርሕ የድልዮ እተፈላለየ ቝጽርታት ድማ ኣሉታዊ ብዝዀነ መገዲ ኺዓዪ ኣለዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0569",
+  "edit_type": "negation",
+  "changed_from": "ዝተወሰነ",
+  "changed_to": "ዘይተወሰነ",
+  "flipped": "ህዝቢ ማለት ጥርኑፍ ጉጅለ ናይ እንስሳታት ሓደ ዓሌት ኣብ ዘይተወሰነ ጆግራፊካዊ ቦታ ማለት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0569",
+  "edit_type": "antonym",
+  "changed_from": "ጥርኑፍ",
+  "changed_to": "ብቱን",
+  "flipped": "ህዝቢ ማለት ብቱን ጉጅለ ናይ እንስሳታት ሓደ ዓሌት ኣብ ዝተወሰነ ጆግራፊካዊ ቦታ ማለት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0570",
+  "edit_type": "negation",
+  "changed_from": "እንተለዎም",
+  "changed_to": "እንተዘይብሎም",
+  "flipped": "ኣብ ሓደ ህዝቢ ዝርከቡ ኩሎም ውልቀሰባት ኣብ ሓደ ዝተወሰነ ደጋዊ ባህርያት ተመሳሳልነት እንተዘይብሎም፣ ከም ሞኖሞርፊክ እዮም ዝፍለጡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0570",
+  "edit_type": "antonym",
+  "changed_from": "ተመሳሳልነት",
+  "changed_to": "ፍልልይ",
+  "flipped": "ኣብ ሓደ ህዝቢ ዝርከቡ ኩሎም ውልቀሰባት ኣብ ሓደ ዝተወሰነ ደጋዊ ባህርያት ፍልልይ እንተለዎም፣ ከም ሞኖሞርፊክ እዮም ዝፍለጡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0571",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ግለሰባት ናይ ሓደ ውሱን ባህሪ ብዙሕ ፍልልያት ዘርእዩ ፖሊሞርፊክ ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0571",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ውሑድ",
+  "flipped": "ግለሰባት ናይ ሓደ ውሱን ባህሪ ውሑድ ፍልልያት ዘርእዩ ፖሊሞርፊክ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0572",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating the coordinated compound imperfective verbs requires changing both verbs, which cannot be done naturally with a single-word edit."
+ },
+ {
+  "id": "dev-0572",
+  "edit_type": "antonym",
+  "changed_from": "እተፈላለየ",
+  "changed_to": "ተመሳሳሊ",
+  "flipped": "ሰፈር ጻጸ ሰራዊት እውን ኣብ ተመሳሳሊ ደረጃታት ይምርሹን ሰፈሩ ይሰፍሩን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0573",
+  "edit_type": "negation",
+  "changed_from": "ይምለሱ",
+  "changed_to": "ኣይምለሱን",
+  "flipped": "አብ ብርኪ ሰበኸ ሳግም ሰራዊት አብ እዋን ላይቲ ይዋፈሩ ቐትሪ ድማ ናብ ማዓሰከር ኣይምለሱን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0573",
+  "edit_type": "antonym",
+  "changed_from": "ቐትሪ",
+  "changed_to": "ለይቲ",
+  "flipped": "አብ ብርኪ ሰበኸ ሳግም ሰራዊት አብ እዋን ላይቲ ይዋፈሩ ለይቲ ድማ ናብ ማዓሰከር ይምለሱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0574",
+  "edit_type": "negation",
+  "changed_from": "ይሰርሕ",
+  "changed_to": "ኣይሰርሕን",
+  "flipped": "እቲ ዕስለ ክርከብ ዝኽእል መግቢ ምስ ጎደለ፣ ሱጉምታዊ መድረኽ ይጅምር። ኣብዚ መድረኽ እዚ፣ እቲ ዕስለ መዓልታዊ ዝቕየሩ ግዝያዊ ሰፈራታት ኣይሰርሕን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0574",
+  "edit_type": "antonym",
+  "changed_from": "ጎደለ",
+  "changed_to": "ወሰኸ",
+  "flipped": "እቲ ዕስለ ክርከብ ዝኽእል መግቢ ምስ ወሰኸ፣ ሱጉምታዊ መድረኽ ይጅምር። ኣብዚ መድረኽ እዚ፣ እቲ ዕስለ መዓልታዊ ዝቕየሩ ግዝያዊ ሰፈራታት ይሰርሕ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0575",
+  "edit_type": "negation",
+  "changed_from": "ይፀንሑ",
+  "changed_to": "ኣይፀንሑን",
+  "flipped": "ነዝ ነፍሰወከፍ እዞም ወራራታት ዕስለ ወይ ድማ ጉዕዞታት እዚኦም ንኣስታት 17 መዓልትታት ኣይፀንሑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0575",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural single-word antonym that clearly changes the meaning."
+ },
+ {
+  "id": "dev-0575",
+  "edit_type": "number",
+  "changed_from": "17",
+  "changed_to": "30",
+  "flipped": "ነዝ ነፍሰወከፍ እዞም ወራራታት ዕስለ ወይ ድማ ጉዕዞታት እዚኦም ንኣስታት 30 መዓልትታት ይፀንሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0576",
+  "edit_type": "negation",
+  "changed_from": "ዝመፀ",
+  "changed_to": "ዘይመፀ",
+  "flipped": "ዋህዮ እንታይ ማለት እዩ? ሴል ዝብል ቃል “ሴላ” ካብ ዝብል ግሪክኛ ዘይመፀ ኮይኑ ትርጉሙ ድማ “ንእሽተይ ክፍሊ” እንትኸውን፣ ንመጀመሪያ ግዜ ድማ ብ ቅርጺ ናይ ኮርክ ዝዕዘብ ናይ ማይክረስኮብ ኪኢላ ኢዩ ስም ተዋሂቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0576",
+  "edit_type": "antonym",
+  "changed_from": "ንእሽተይ",
+  "changed_to": "ዓባይ",
+  "flipped": "ዋህዮ እንታይ ማለት እዩ? ሴል ዝብል ቃል “ሴላ” ካብ ዝብል ግሪክኛ ዝመፀ ኮይኑ ትርጉሙ ድማ “ዓባይ ክፍሊ” እንትኸውን፣ ንመጀመሪያ ግዜ ድማ ብ ቅርጺ ናይ ኮርክ ዝዕዘብ ናይ ማይክረስኮብ ኪኢላ ኢዩ ስም ተዋሂቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0576",
+  "edit_type": "number",
+  "changed_from": "ንመጀመሪያ",
+  "changed_to": "ንካልኣይ",
+  "flipped": "ዋህዮ እንታይ ማለት እዩ? ሴል ዝብል ቃል “ሴላ” ካብ ዝብል ግሪክኛ ዝመፀ ኮይኑ ትርጉሙ ድማ “ንእሽተይ ክፍሊ” እንትኸውን፣ ንካልኣይ ግዜ ድማ ብ ቅርጺ ናይ ኮርክ ዝዕዘብ ናይ ማይክረስኮብ ኪኢላ ኢዩ ስም ተዋሂቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0577",
+  "edit_type": "negation",
+  "changed_from": "ይስርሑ",
+  "changed_to": "ኣይስርሑን",
+  "flipped": "ሓደ ዋህዮ መሰረታዊ ክፋል ናይ ኩሎም ሂወታውያን ኮይኑ፣ ኩሎም ሂወታውያን ብሓደ ወይ ልዕሊኡ ዋህዮታት ኣይስርሑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0577",
+  "edit_type": "antonym",
+  "changed_from": "ልዕሊኡ",
+  "changed_to": "ትሕቲኡ",
+  "flipped": "ሓደ ዋህዮ መሰረታዊ ክፋል ናይ ኩሎም ሂወታውያን ኮይኑ፣ ኩሎም ሂወታውያን ብሓደ ወይ ትሕቲኡ ዋህዮታት ይስርሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0577",
+  "edit_type": "number",
+  "changed_from": "ብሓደ",
+  "changed_to": "ብዓሰርተ",
+  "flipped": "ሓደ ዋህዮ መሰረታዊ ክፋል ናይ ኩሎም ሂወታውያን ኮይኑ፣ ኩሎም ሂወታውያን ብዓሰርተ ወይ ልዕሊኡ ዋህዮታት ይስርሑ።",
+  "note": ""
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "id": "dev-0969",
+  "edit_type": "negation",
+  "changed_from": "ኣይኣትዋን",
+  "changed_to": "ይኣትዋ",
+  "flipped": "ርኡይ ልምዓት ኮርፖሬት ዘይምህላዉ ክፋል እቲ ሰሓበይነቱ እዩ። እተን ቁሸታት ብመንገድታት፣ ባቡራትን ጀልባታትን ዝተራኸባ ኮይነን ካብ ደገ ተሽከርከርቲ ይኣትዋ እየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0969",
+  "edit_type": "antonym",
+  "changed_from": "ርኡይ",
+  "changed_to": "ሕቡእ",
+  "flipped": "ሕቡእ ልምዓት ኮርፖሬት ዘይምህላዉ ክፋል እቲ ሰሓበይነቱ እዩ። እተን ቁሸታት ብመንገድታት፣ ባቡራትን ጀልባታትን ዝተራኸባ ኮይነን ካብ ደገ ተሽከርከርቲ ኣይኣትዋን እየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0970",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "አብ ቤልጂየም ዝዝረብን አብ ስዊዘርላንድ ዝዝርብን ካብ አብ ፈረንሳይ ዝዝረብ ዝንቕ ቋንቋ ፈረንሳይኛ ብመጠኑ ይፍለ እዩ ብ መጠኑ ድማ ማዕረን እኩልን ኣይኮነን ንምርዳእ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0970",
+  "edit_type": "antonym",
+  "changed_from": "ብመጠኑ",
+  "changed_to": "ብዓቢኡ",
+  "flipped": "አብ ቤልጂየም ዝዝረብን አብ ስዊዘርላንድ ዝዝርብን ካብ አብ ፈረንሳይ ዝዝረብ ዝንቕ ቋንቋ ፈረንሳይኛ ብዓቢኡ ይፍለ እዩ ብ መጠኑ ድማ ማዕረን እኩልን እዩ ንምርዳእ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0971",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "ብፍሉይ፣ ቁጽራዊ ስርዓት ኣብ ተዛረብቲ ፈረንሳኛ በልጁምን ስዊዘርላንድን ካብቲ ኣብ ፈረንሳ ዝዝረብ ፈረንሳኛ ገለ ንኣሽቱ ፍልልያት የብሉን፣ ከምኡ ድማ ኣደማምጻ ናይ ገለ ቃላት ቁሩብ ፍልይ ዝበለ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0971",
+  "edit_type": "antonym",
+  "changed_from": "ንኣሽቱ",
+  "changed_to": "ዓበይቲ",
+  "flipped": "ብፍሉይ፣ ቁጽራዊ ስርዓት ኣብ ተዛረብቲ ፈረንሳኛ በልጁምን ስዊዘርላንድን ካብቲ ኣብ ፈረንሳ ዝዝረብ ፈረንሳኛ ገለ ዓበይቲ ፍልልያት ኣለዎ፣ ከምኡ ድማ ኣደማምጻ ናይ ገለ ቃላት ቁሩብ ፍልይ ዝበለ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0972",
+  "edit_type": "negation",
+  "changed_from": "መተረድኡ",
+  "changed_to": "ኣይምተረድኡን",
+  "flipped": "ዝኾነ ኮይኑ ኩሎም ፈረንሳይኛ ቋንቋ ተዛረብቲ ቤልጅምያውያንን ስዊሲን ኣብ ትምርቲ ቤት ስሩዕ ፈረንሳይኛ ተዝማህሩ ኔሮም፣ ስሩዕ ናይ ፈረንሳይኛ ቑጽሪ ኣጠቓቕማ ኣይምተረድኡን ኔሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0972",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No natural single-word non-negated lexical antonym exists in this sentence (the opposite of ስሩዕ is the negated form ዘይስሩዕ, and replacing ኩሎም with a negative quantifier requires negating the verb)."
+ },
+ {
+  "id": "dev-0973",
+  "edit_type": "negation",
+  "changed_from": "ይሕብር",
+  "changed_to": "ኣይሕብርን",
+  "flipped": "ብብዙሕ ዝኢሉ ኢድ ምውዝዋዝ ምሕዝነታዊ ምልክት እዩ “ሰላም” ዝብል ኣይሕብርን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0973",
+  "edit_type": "antonym",
+  "changed_from": "ሰላም",
+  "changed_to": "ቻው",
+  "flipped": "ብብዙሕ ዝኢሉ ኢድ ምውዝዋዝ ምሕዝነታዊ ምልክት እዩ “ቻው” ዝብል ይሕብር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0974",
+  "edit_type": "negation",
+  "changed_from": "ዝነብሩ",
+  "changed_to": "ዘይነብሩ",
+  "flipped": "ኣብ ማለዥያ ዋላ ብውሕዱ በቶም ኣብ ገጠር ማለዥያ ዘይነብሩ ሰባት፣ ትርጉሙ “ናብዚ ንዓ” ማለት እዩ። ልክዕ ከምቲ ብኣጻብዕ ኢድና ጌርና ንዓ ንብል። እዚ ብኣጻብዕቲ ጌርካ ምጽዋዕ ኣብ ሃገራት ምዕራብ ዝተለመደን ንዑኡ ጥራሕ ዝጠቅምን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0974",
+  "edit_type": "antonym",
+  "changed_from": "ገጠር",
+  "changed_to": "ከተማታት",
+  "flipped": "ኣብ ማለዥያ ዋላ ብውሕዱ በቶም ኣብ ከተማታት ማለዥያ ዝነብሩ ሰባት፣ ትርጉሙ “ናብዚ ንዓ” ማለት እዩ። ልክዕ ከምቲ ብኣጻብዕ ኢድና ጌርና ንዓ ንብል። እዚ ብኣጻብዕቲ ጌርካ ምጽዋዕ ኣብ ሃገራት ምዕራብ ዝተለመደን ንዑኡ ጥራሕ ዝጠቅምን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0975",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "ብተመሳሳሊ ኣብ ውሽጢ ስጳኛ፣ ከብዲ ኢድ ናብ'ቲ ኢዱ ዝውዝውዝ ሰብ ዝጥምት እንተኾይኑ(ኣብ ክንዲ ናብ'ቲ ሓደ ሰብ)፣ ንሓደ እንግሊዛዊ ተጓዓዛይ ኣብ ክንዲ ናይ “ቻው” መልእኽቲ፣ ከም ናይ “ምጻእ ወይ ተመለስ” መልእኽቲ ኮይኑ ክርድኦ ኣይክእልን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0975",
+  "edit_type": "antonym",
+  "changed_from": "ብተመሳሳሊ",
+  "changed_to": "ብኣንጻሩ",
+  "flipped": "ብኣንጻሩ ኣብ ውሽጢ ስጳኛ፣ ከብዲ ኢድ ናብ'ቲ ኢዱ ዝውዝውዝ ሰብ ዝጥምት እንተኾይኑ(ኣብ ክንዲ ናብ'ቲ ሓደ ሰብ)፣ ንሓደ እንግሊዛዊ ተጓዓዛይ ኣብ ክንዲ ናይ “ቻው” መልእኽቲ፣ ከም ናይ “ምጻእ ወይ ተመለስ” መልእኽቲ ኮይኑ ክርድኦ ይኽእል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0976",
+  "edit_type": "negation",
+  "changed_from": "ዘለዎም",
+  "changed_to": "ዘይብሎም",
+  "flipped": "ሓገዝቲ ቋንቋታት ናይ ምርድዳእ ጸገም ዘይብሎም ህዝብታት ንኽረዳድኡ ዘኽእሉ ሰብ ዝሰርሖም ወይ ከኣ ዝተሃንጹ ቋንቋታት እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0976",
+  "edit_type": "antonym",
+  "changed_from": "ዝተሃንጹ",
+  "changed_to": "ተፈጥሮኣውያን",
+  "flipped": "ሓገዝቲ ቋንቋታት ናይ ምርድዳእ ጸገም ዘለዎም ህዝብታት ንኽረዳድኡ ዘኽእሉ ሰብ ዝሰርሖም ወይ ከኣ ተፈጥሮኣውያን ቋንቋታት እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0977",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ካብ'ቲ ብተፈጥሮ ብሓደ ምኽንያት ይኹን ካልእ ኣብ መንጎ ተዛረብቲ ካልኦት ቋንቋታት ዓብላሊ ዝኾነ ሊንጓ ፍራንካ ቋንቋ ዝተፈለዩ ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0977",
+  "edit_type": "antonym",
+  "changed_from": "ዓብላሊ",
+  "changed_to": "ንኡስ",
+  "flipped": "ካብ'ቲ ብተፈጥሮ ብሓደ ምኽንያት ይኹን ካልእ ኣብ መንጎ ተዛረብቲ ካልኦት ቋንቋታት ንኡስ ዝኾነ ሊንጓ ፍራንካ ቋንቋ ዝተፈለዩ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0977",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number word, ብሓደ, is part of the fixed idiom ብሓደ ምኽንያት ይኹን ካልእ ('for one reason or another'), so replacing it with another number would be unnatural."
+ },
+ {
+  "id": "dev-0978",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "ኣብ ሙቀት ቀትሪ፣ ገያሾ ናይ ማይ ዋርዋርታ (ወይ ካልኦት ነገራት) ከጋጥሞም ኣይክእሉን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0978",
+  "edit_type": "antonym",
+  "changed_from": "ቀትሪ",
+  "changed_to": "ለይቲ",
+  "flipped": "ኣብ ሙቀት ለይቲ፣ ገያሾ ናይ ማይ ዋርዋርታ (ወይ ካልኦት ነገራት) ከጋጥሞም ይኽእሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0979",
+  "edit_type": "negation",
+  "changed_from": "ዘይርከብ",
+  "changed_to": "ዝርከብ",
+  "flipped": "እንተደኣ እቲ ተጓዓዛይ ነቲ ዋርዋርታ ስዒብዎ፣ ብቐሊል ዝርከብ ሓይልን ዝተረፈ ማይን ብምብኻን ሓደገኛ ክኸውን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0979",
+  "edit_type": "antonym",
+  "changed_from": "ሓደገኛ",
+  "changed_to": "ውሑስ",
+  "flipped": "እንተደኣ እቲ ተጓዓዛይ ነቲ ዋርዋርታ ስዒብዎ፣ ብቐሊል ዘይርከብ ሓይልን ዝተረፈ ማይን ብምብኻን ውሑስ ክኸውን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0980",
+  "edit_type": "negation",
+  "changed_from": "እንተዘይተኸዲንና",
+  "changed_to": "እንተተኸዲንና",
+  "flipped": "ዋላ እቶም ኣዝዮም ውዑያት ዝበሃሉ በረኻታት ኣብ ለይቲ ኣዝዮም ዝሑላት ክኾኑ ይኽእሉ እዮም። ውሑድ መቐተ-ሰብነት ሙቐት ዝህቡ ክዳውንቲ እንተተኸዲንና ርኡይ ሓደጋ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0980",
+  "edit_type": "antonym",
+  "changed_from": "ዝሑላት",
+  "changed_to": "ውዑያት",
+  "flipped": "ዋላ እቶም ኣዝዮም ውዑያት ዝበሃሉ በረኻታት ኣብ ለይቲ ኣዝዮም ውዑያት ክኾኑ ይኽእሉ እዮም። ውሑድ መቐተ-ሰብነት ሙቐት ዝህቡ ክዳውንቲ እንተዘይተኸዲንና ርኡይ ሓደጋ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0981",
+  "edit_type": "negation",
+  "changed_from": "ተጠንቀቅ",
+  "changed_to": "ኣይትጠንቀቕ",
+  "flipped": "ብፍላይ አብ ክረምቲ በቲ ጫካ ክትከድን ካምፕ ተደሊኻ ነተን ጣንጡ ኣይትጠንቀቕ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0981",
+  "edit_type": "antonym",
+  "changed_from": "ክረምቲ",
+  "changed_to": "ሓጋይ",
+  "flipped": "ብፍላይ አብ ሓጋይ በቲ ጫካ ክትከድን ካምፕ ተደሊኻ ነተን ጣንጡ ተጠንቀቅ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0982",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ዋላ'ውን ብማእከል ናይ ሳብትሮፒካል ጫካ ትዝውር እንተለኻ፣ እተን ውሑዳት ደቓይቅ ማዕጾ ከፊትካ ንመኪናኻ ትኣተወሉ ግዜ፣ ጣንጡ ናብ ውሽጢ መኪናኻ ምሳኻ ንኽኣትዋ እኹል ግዜ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0982",
+  "edit_type": "antonym",
+  "changed_from": "እኹል",
+  "changed_to": "ውሑድ",
+  "flipped": "ዋላ'ውን ብማእከል ናይ ሳብትሮፒካል ጫካ ትዝውር እንተለኻ፣ እተን ውሑዳት ደቓይቅ ማዕጾ ከፊትካ ንመኪናኻ ትኣተወሉ ግዜ፣ ጣንጡ ናብ ውሽጢ መኪናኻ ምሳኻ ንኽኣትዋ ውሑድ ግዜ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0983",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "በርድ ፍሉ ወይ ድማ ኣቪያን ፍሉ ዝባሃል ሕማም ደርሁ፤ ናብ ኣዕዋፍ ይኹን መጥበውቲ ክምሓላለፍ ኣይክእልን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0983",
+  "edit_type": "antonym",
+  "changed_from": "ናብ",
+  "changed_to": "ካብ",
+  "flipped": "በርድ ፍሉ ወይ ድማ ኣቪያን ፍሉ ዝባሃል ሕማም ደርሁ፤ ካብ ኣዕዋፍ ይኹን መጥበውቲ ክምሓላለፍ ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0984",
+  "edit_type": "negation",
+  "changed_from": "ዝወሓዱ",
+  "changed_to": "ዘይወሓዱ",
+  "flipped": "እስካብ ሕዚ አብ ልዕሊ ሰብ ዘጋጠሙ መሰል ጉዳያት ካብ ሽሕ ዘይወሓዱ ምዃኖም እኳ ተተገለፀ ዝተወሰኑ ሞይቶም እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0984",
+  "edit_type": "antonym",
+  "changed_from": "ዝወሓዱ",
+  "changed_to": "ዝበዝሑ",
+  "flipped": "እስካብ ሕዚ አብ ልዕሊ ሰብ ዘጋጠሙ መሰል ጉዳያት ካብ ሽሕ ዝበዝሑ ምዃኖም እኳ ተተገለፀ ዝተወሰኑ ሞይቶም እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0984",
+  "edit_type": "number",
+  "changed_from": "ሽሕ",
+  "changed_to": "ሚእቲ",
+  "flipped": "እስካብ ሕዚ አብ ልዕሊ ሰብ ዘጋጠሙ መሰል ጉዳያት ካብ ሚእቲ ዝወሓዱ ምዃኖም እኳ ተተገለፀ ዝተወሰኑ ሞይቶም እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0985",
+  "edit_type": "negation",
+  "changed_from": "ዝተዋፈሩ",
+  "changed_to": "ዘይተዋፈሩ",
+  "flipped": "መብዛሕትኦም አብ ምርባሕ ደርሁ ምስ ዘይተዋፈሩ ሰባት ዝሳተፉ እኳ እንተኾነ ንሓለውቲ ኣዕዋፍ ጉድኣት አለዎ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0985",
+  "edit_type": "antonym",
+  "changed_from": "ጉድኣት",
+  "changed_to": "ጥቕሚ",
+  "flipped": "መብዛሕትኦም አብ ምርባሕ ደርሁ ምስ ዝተዋፈሩ ሰባት ዝሳተፉ እኳ እንተኾነ ንሓለውቲ ኣዕዋፍ ጥቕሚ አለዎ እዩ።",
+  "note": ""
+ }
+]

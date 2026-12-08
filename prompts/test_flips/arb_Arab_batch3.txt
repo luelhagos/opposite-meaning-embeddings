@@ -1,0 +1,331 @@
+You are helping to build a test set of minimal sentence pairs in Modern Standard Arabic.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Modern Standard Arabic. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Modern Standard Arabic sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة مهمة أيضاً للعديد من أصحاب المهن الأخرى.",
+  "edit_type": "negation",
+  "flipped": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة غير مهمة أيضاً للعديد من أصحاب المهن الأخرى."
+ },
+ {
+  "original": "تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند.",
+  "edit_type": "negation",
+  "flipped": "لا تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند."
+ },
+ {
+  "original": "في مناخ الشرق الأوسط الدافئ، لم يكن للمنزل أهميّة كبيرة.",
+  "edit_type": "antonym",
+  "flipped": "في مناخ الشرق الأوسط البارد، لم يكن للمنزل أهميّة كبيرة."
+ },
+ {
+  "original": "تكون النباتات في أفضل أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\".",
+  "edit_type": "antonym",
+  "flipped": "تكون النباتات في أسوأ أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\"."
+ },
+ {
+  "original": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 ميليمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري.",
+  "edit_type": "number",
+  "flipped": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 سنتيمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري."
+ },
+ {
+  "original": "يعمل معيار 802.11n اللاسلكي على ترددي 2.4 جيغاهرتز و5.0 جيغاهرتز.",
+  "edit_type": "number",
+  "flipped": "يعمل معيار 802.11n اللاسلكي على ترددي 1.4 جيغاهرتز و5.0 جيغاهرتز."
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0617",
+  "edit_type": "antonym",
+  "original": "تساعد هذه العلاقات في تخطيط مرافق الطرق وتصميمها وتشغيلها.",
+  "english": "These relationships help in planning, design, and operations of roadway facilities."
+ },
+ {
+  "id": "devtest-0901",
+  "edit_type": "negation",
+  "original": "وُضع أبو الهول كخلفيّة وراوٍ لقصّة طويلة.",
+  "english": "The Sphinx is set as the backdrop and the narrator of a long story."
+ },
+ {
+  "id": "devtest-0601",
+  "edit_type": "number",
+  "original": "قاموا بتجربتين لوسم إما حمض العاثيات النووي مستخدمين فوسفور مشع أو بروتينها بكبريت مشع.",
+  "english": "They did two experiments marking either the DNA in the phage with a radioactive phosphorus or the protein of the phage with radioactive sulfur."
+ },
+ {
+  "id": "devtest-0294",
+  "edit_type": "negation",
+  "original": "كان يجب على الحراس الإشراف الوثيق على المطلقين في تجربة مكافحة الآفات التكميلية، إذ كانت التجربة تحت المراقبة ويتم تقييم فاعليتها.",
+  "english": "Shooters in the supplementary pest control trial were to be closely supervised by rangers, as the trial was monitored and its effectiveness evaluated."
+ },
+ {
+  "id": "devtest-0455",
+  "edit_type": "negation",
+  "original": "كما أنه من بعد الثورة، كانت المهن مفتوحةً لجميع المتقدّمين الذكور ممّا سمح للأكثر طموحاً ونجاحاً بالنجاح.",
+  "english": "Also after the Revolution occupations were open to all male applicants allowing the most ambitious and successful to succeed."
+ },
+ {
+  "id": "devtest-0992",
+  "edit_type": "negation",
+  "original": "هناك أيضاً عدد قليل من الحافلات المتجهة شمالاً إلى مدينة الخليل، وهي مكان الدفن التقليدي لآباء الكتاب المقدس \"إبراهيم\" و\"إسحاق\" و\"يعقوب\" وزوجاتهم.",
+  "english": "There are also a few buses going north to Hebron, the traditional burial place of the Biblical patriarchs Abraham, Isaac, Jacob, and their wives."
+ },
+ {
+  "id": "devtest-0610",
+  "edit_type": "antonym",
+  "original": "يشارك الجميع في المجتمع ويستخدمون أنظمة المواصلات. يشتكي الجميع من أنظمة المواصلات.",
+  "english": "Everyone participates in society and uses transportation systems. Almost everyone complains about transportation systems."
+ },
+ {
+  "id": "devtest-0817",
+  "edit_type": "number",
+  "original": "يساعد كيّ الملابس المبلّلة على تجفيفها. توفّر العديد من الفنادق مكواة وطاولة كيّ للاستعارة، حتى إذا لم تكن موجودة بالغرفة.",
+  "english": "Ironing damp clothes can help them dry. Many hotels have an iron and ironing board available for loan, even if one is not present in the room."
+ },
+ {
+  "id": "devtest-1010",
+  "edit_type": "antonym",
+  "original": "و يُعد الانسجام في مكان العمل أمراَ بالغ الأهمية، حيث يؤكد على الجهد الجماعي بدلاً من الإشادة بالإنجازات الفردية.",
+  "english": "Workplace harmony is crucial, emphasizing group effort rather than praising individual accomplishments."
+ },
+ {
+  "id": "devtest-0324",
+  "edit_type": "number",
+  "original": "يوافق 34 في المئة من الذين شملهم الاستبيان على وجهة النظر هذه، ويريدون أن تكون الملكة إليزابيث الثانية آخر ملكة لأستراليا.",
+  "english": "34 per cent of those in the poll share this view, wanting Queen Elizabeth II to be Australia's last monarch."
+ },
+ {
+  "id": "devtest-0589",
+  "edit_type": "antonym",
+  "original": "قد يختار هؤلاء الأزواج وضع خطة تبني لأطفالهم.",
+  "english": "These couples may choose to make an adoption plan for their baby."
+ },
+ {
+  "id": "devtest-0247",
+  "edit_type": "number",
+  "original": "بدأت الرياح في الدخول بعد خمس دقائق من بداية العرض، وبعد دقيقة وصلت سرعة الرياح إلى 70 كم في الساعة... ثم هطلت الأمطار، لكن بصعوبة وغزارة تصل إلى القدر الذي يصفع جلدك كالإبرة، ثم هطلت الثلوج من السماء، وفزع الناس صارخين يركضون فوق بعضهم البعض.",
+  "english": "Five minutes into the display a wind starts rolling in, about a minute later, the wind is reaching 70km/h... then the rain comes, but so hard and so large that it slaps your skin like a needle, then hail fell from the sky, people panicking and screaming and running over each other."
+ },
+ {
+  "id": "devtest-0297",
+  "edit_type": "number",
+  "original": "أدى مارتيلي أمس القسم في مجلس انتخابي مؤقت جديد مكون من تسعة أعضاء.",
+  "english": "Martelly swore in a new Provisional Electoral Council (CEP) of nine members yesterday."
+ },
+ {
+  "id": "devtest-0188",
+  "edit_type": "negation",
+  "original": "يزعم تشامبرز، وهو لا أدري، أن قضيته \"تافهة\" وأن \"أي شخص يستطيع مقاضاة أي شخص\".",
+  "english": "Chambers, an agnostic, argues that his lawsuit is \"frivolous\" and \"anybody can sue anybody.\""
+ },
+ {
+  "id": "devtest-0193",
+  "edit_type": "number",
+  "original": "صرح بيري أنه قد \"أعود إلى تكساس لتقييم نتائج المؤتمر الحزبي للليلة، وتحديد ما إذا كان هناك مجال للتقدم لي في هذا السباق\"، لكن قال لاحقاً أنه سيظل في السباق وينافس في 21 من كانون الثاني في انتخابات كارولاينا الجنوبية.",
+  "english": "Perry stated that he would \"return to Texas to assess the results of tonight's caucus, determine whether there is a path forward for myself in this race\", but later said that he would remain in the race and compete in the January 21 South Carolina primary."
+ },
+ {
+  "id": "devtest-0841",
+  "edit_type": "negation",
+  "original": "متوفرٌ الآن على نطاقٍ واسعٍ في جميع أنحاء جزر الأرخبيل، يتميّز المطبخ الجاويّ بمجموعةٍ من الأطباق المتبّلة ببساطةٍ، النكهات السّائدة التي يفضّلها الجاويّون هي الفول السوداني والفلفل والسّكر (خاصة سكر جوز الهند الجاوي) والتوابل العطرية المختلفة.",
+  "english": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices."
+ },
+ {
+  "id": "devtest-0191",
+  "edit_type": "negation",
+  "original": "احتل رئيس مجلس النواب السابق نيوت جينجريتش، وحاكم تكساس ريك بيري، وعضوة الكونجرس ميشيل باكمان المراكز الرابع، والخامس، والسادس على التوالي.",
+  "english": "Former House Speaker Newt Gingrich, Texas governor Rick Perry, and Congresswoman Michele Bachmann finished in fourth, fifth, and sixth place, respectively."
+ },
+ {
+  "id": "devtest-0033",
+  "edit_type": "number",
+  "original": "لقد انفجرت سيارة ملغومة صباح أمس في قسم للشرطة في غازي عنتاب في تركيا، مما تسبب بمقتل ضابطين من الشرطة وإصابة أكثر من عشرين آخرين بجروح.",
+  "english": "A car bomb detonated at police headquarters in Gaziantep, Turkey yesterday morning killed two police officers and injured more than twenty other people."
+ },
+ {
+  "id": "devtest-0627",
+  "edit_type": "number",
+  "original": "تأتي 20٪ من المياه التي تصب من أنهار الكوكب في المحيطات من نهر الأمازون.",
+  "english": "A full 20 percent of the water that pours out of the planet's rivers into the oceans comes from the Amazon."
+ },
+ {
+  "id": "devtest-0672",
+  "edit_type": "number",
+  "original": "(Angel (2006، يشرح طريقة الاستمرارية كطريقةٍ يتم استخدامها لمساعدة المؤسسات على الوصول إلى مستوى أعلى من الأداء.",
+  "english": "Angel (2006), explains the Continuum approach as a method being used to help organizations reach a higher level of performance."
+ },
+ {
+  "id": "devtest-0950",
+  "edit_type": "negation",
+  "original": "إضافة إلى ذلك من ناحية الشمال يمكنك زيارة حرم السيدة فاطمة العظيم (ضريح مقدس)، وهو مكان الظهورات المريمية الشهيرة على مستوى العالم.",
+  "english": "Also to the north visit the great Sanctuary of Our Lady of Fatima (Shrine), a place of worldwide famous Marian apparitions."
+ },
+ {
+  "id": "devtest-0487",
+  "edit_type": "negation",
+  "original": "في سياق الحركة الرومانسية، شكلت الجغرافيا الأفراد، وبمرور الوقت نشأت العادات والثقافة المتصلة بتلك الجغرافيا، وكان هؤلاء، باعتبارهم في وئام مع مكان المجتمع، أفضل من القوانين المفروضة تعسفيًا.",
+  "english": "In the context of Romanticism, the geography molded individuals, and over time customs and culture related to that geography arose, and these, being in harmony with the place of the society, were better than arbitrarily imposed laws."
+ },
+ {
+  "id": "devtest-0070",
+  "edit_type": "negation",
+  "original": "بعد أسبوعٍ من الخسائر في انتخابات التجديد النصفي، أخبر (بوش) جمهوره عن توسيع التجارة في قارة آسيا.",
+  "english": "After a week of losses in the midterm election, Bush told an audience about the expansion of trade in Asia."
+ },
+ {
+  "id": "devtest-0091",
+  "edit_type": "antonym",
+  "original": "تمّكن العلماء من استنتاج أن المادة الداكنة تؤثر على المادة الداكنة الأخرى بنفس الطريقة التي تؤثر بها المادة الطبيعية.",
+  "english": "The scientists were able to conclude that the dark matter affect other dark matter in the same way regular matter does."
+ },
+ {
+  "id": "devtest-0695",
+  "edit_type": "antonym",
+  "original": "المناطق الكبيرة في الشمال هي مناطق قليلة السكان نوعا ما والبعض غير مأهول تقريبا.",
+  "english": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness."
+ },
+ {
+  "id": "devtest-0775",
+  "edit_type": "negation",
+  "original": "كل الشواطئ رملية تقريباً تسمح بسباحة آمنة، ومعظمها تظلها أشجار البوتوكوا.",
+  "english": "They are almost all sandy beaches with safe swimming, and most have shade provided by pohutukawa trees."
+ },
+ {
+  "id": "devtest-0133",
+  "edit_type": "negation",
+  "original": "يحاول المتفاوضون تصحيح الوضع، ولكن مطالب السجناء غير واضحة.",
+  "english": "Negotiators tried to rectify the situation, but the prisoners' demands are not clear."
+ },
+ {
+  "id": "devtest-0153",
+  "edit_type": "number",
+  "original": "استهلت دولة جنوب أفريقيا -مصنفة البطولة الأولى- المنافسة كما ينبغي بتحقيقها فوز سهل بنتيجة 26 - 00 على زامبيا المصنفة الخامسة في البطولة.",
+  "english": "Tournament top seeds South Africa started on the right note when they had a comfortable 26 - 00 win against 5th seeded Zambia."
+ },
+ {
+  "id": "devtest-0039",
+  "edit_type": "negation",
+  "original": "وخلال رحلته، واجه إيواساكي مشاكل في العديد من المناسبات.",
+  "english": "During his trip, Iwasaki ran into trouble on many occasions."
+ },
+ {
+  "id": "devtest-0862",
+  "edit_type": "negation",
+  "original": "للتعريف اختلافات جغرافية، حيث قد يكون الحد العمري أقصر في أماكن مثل أمريكا الشمالية منه في أوروبا.",
+  "english": "The definition has geographic variations, where the age limit might be shorter in places such as North America than in Europe."
+ },
+ {
+  "id": "devtest-0912",
+  "edit_type": "negation",
+  "original": "لابد من وجود مزوِّد خدمة هاتف محلي قادر على تقديم مزيد من المعلومات عن طرق الاتصال بهذه الخدمة.",
+  "english": "Your local telephone service provider should be able to give more information about connecting to this service."
+ },
+ {
+  "id": "devtest-0716",
+  "edit_type": "number",
+  "original": "تستطيع أن تركب البودا بودا (وهي درّاجة نارية تعمل كتاكسي) للتجول في مدينة غوما، والسعر المعتاد (محلياً) حوالي 500 فرنكٍ كونغوليٍ مقابل رحلة قصيرة.",
+  "english": "You can use boda-boda (motorcycle taxi) to get around Goma. The normal (local) price is ~500 Congolese Francs for the short ride."
+ },
+ {
+  "id": "devtest-0998",
+  "edit_type": "negation",
+  "original": "كما تبنى غير المؤمنين في البلدان المسيحية وغير المسيحيين في مختلف أنحاء العالم العديد من التقاليد المحيطة بالأعياد.",
+  "english": "Many of the traditions surrounding the holiday have been adopted also by non-believers in Christian countries and non-Christians around the world."
+ },
+ {
+  "id": "devtest-0898",
+  "edit_type": "number",
+  "original": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال.",
+  "english": "The pyramid sound and light show is one of the most interesting things in the area for kids."
+ },
+ {
+  "id": "devtest-0699",
+  "edit_type": "negation",
+  "original": "معظم الجزر الصغيرة هي دول مستقلة، أو مرتبطة بفرنسا، وتعرف باسم المنتجعات الشاطئية الفاخرة.",
+  "english": "Most of the smaller islands are independent nations, or associated with France, and known as luxury beach resorts."
+ },
+ {
+  "id": "devtest-0400",
+  "edit_type": "negation",
+  "original": "كانت هناك اختلافات كثيرة بين الناس والملوك والعادات والتاريخ في دول \"الدنمارك\" و\"السويد\" و\"النرويج\" و\"أيسلندا\"،على الرغم من أن كل دولة كانت \"إسكندنافية\".",
+  "english": "Though each country was 'Scandinavian', there were many differences between the people, kings, customs and history of Denmark, Sweden, Norway and Iceland."
+ },
+ {
+  "id": "devtest-0857",
+  "edit_type": "negation",
+  "original": "أوروبا قارة صغيرة نسبياً ولكن فيها العديد من الدول المستقلة. وفي ظل الظروف العادية، فإن السفر عبر عدة بلدان يعني اضطرارك إلى المرور عبر طلبات الحصول على التأشيرة ومراقبة جوازات السفر عدة مرات.",
+  "english": "Europe is a continent that is relatively small but with many independent countries. Under normal circumstances, travelling through multiple countries would mean having to go through visa applications and passport control multiple times."
+ },
+ {
+  "id": "devtest-0978",
+  "edit_type": "antonym",
+  "original": "اللغة الفارسية لديها قواعد سهلة نسبياً وغالباً مألوفة.",
+  "english": "Persian has a relatively easy and mostly regular grammar."
+ },
+ {
+  "id": "devtest-0537",
+  "edit_type": "number",
+  "original": "يرتبط مقدارُ السلام الداخلي الذي يملكه الشخص بشكل عكسي بمقدار التوتر في جسده وروحه.",
+  "english": "The amount of inner peace a person possesses correlates oppositely to the amount of tension in one’s body and spirit."
+ },
+ {
+  "id": "devtest-0282",
+  "edit_type": "antonym",
+  "original": "لكن أصيب السائق بجروح خطيرة في الرأس.",
+  "english": "However, the driver sustained serious injuries to the head."
+ },
+ {
+  "id": "devtest-0534",
+  "edit_type": "antonym",
+  "original": "ويمكن القيام بذلك بسهولة باستخدام منبه هادئة نسبياً ليُعيدك إلى وعيك دون إيقاظك كلياً.",
+  "english": "This can be easily done by using a relatively quiet alarm clock to bring you to consciousness without fully waking you."
+ },
+ {
+  "id": "devtest-0831",
+  "edit_type": "negation",
+  "original": "غريب، بالرغم من أن خدمة الهواتف النقالة أقوى هنا من الكثير من المناطق الأخرى بالطريق. على سبيل المثال غابات بنسلفانيا.",
+  "english": "Curiously, though, mobile phone service is much stronger here than along many other stretches of the route, e.g. the Pennsylvania Wilds."
+ },
+ {
+  "id": "devtest-0241",
+  "edit_type": "antonym",
+  "original": "أنهى مايكل شوماخر السباق بعد ألونسو بفترة قصيرة بسبب تضرر نظام التعليق في الصراعات المتعددة أثناء السباق.",
+  "english": "Michael Schumacher ended his race not long after Alonso, because of the suspension damage in the numerous battles during the race."
+ }
+]

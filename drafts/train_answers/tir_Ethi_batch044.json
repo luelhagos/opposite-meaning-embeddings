@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0731",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናይ ደገ ምንቅስቃስ ንዘሑጉሶም ሰባት፣ ባሕርን ሰማይን ብሓባር ናብ ዝረኣየሉ ብራኸ (ሲ ቱ ስካይ ኮሪደር) ናይ እግሪ ጉዕዞ ምግባር ግዲ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0731",
+  "edit_type": "antonym",
+  "changed_from": "ደገ",
+  "changed_to": "ውሽጢ",
+  "flipped": "ናይ ውሽጢ ምንቅስቃስ ንዘሑጉሶም ሰባት፣ ባሕርን ሰማይን ብሓባር ናብ ዝረኣየሉ ብራኸ (ሲ ቱ ስካይ ኮሪደር) ናይ እግሪ ጉዕዞ ምግባር ግዲ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0732",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ዊስትለር (ካብ ቫንኩቨር ናይ 1.5 ሰዓት መንገዲ ብመኪና) ክባር ዋላኳ እንተኾነ ብ2010 ናይ ሓጋይ ኦሎምፒክ ምኽንያት ዝተፈለጠ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0732",
+  "edit_type": "antonym",
+  "changed_from": "ክባር",
+  "changed_to": "ሕሱር",
+  "flipped": "ዊስትለር (ካብ ቫንኩቨር ናይ 1.5 ሰዓት መንገዲ ብመኪና) ሕሱር ዋላኳ እንተኾነ ብ2010 ናይ ሓጋይ ኦሎምፒክ ምኽንያት ዝተፈለጠ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0732",
+  "edit_type": "number",
+  "changed_from": "1.5",
+  "changed_to": "2.5",
+  "flipped": "ዊስትለር (ካብ ቫንኩቨር ናይ 2.5 ሰዓት መንገዲ ብመኪና) ክባር ዋላኳ እንተኾነ ብ2010 ናይ ሓጋይ ኦሎምፒክ ምኽንያት ዝተፈለጠ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0733",
+  "edit_type": "negation",
+  "changed_from": "ሞክሩ",
+  "changed_to": "ኣይትሞክሩ",
+  "flipped": "ብወቅቲ ክረምቲ፣ ኣብ ውሽጢ ሰሜን ኣሜሪካ ብዘለው ሓደሓደ ፍሉያት ናይ በረድ መሸራተቲ ተሓጎሱ ከምኡ እውን ብወቅቲ ሓጋይ ዝተወሰኑ ናይ እምባ ሳይክል ጉዕዞ ኣይትሞክሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0733",
+  "edit_type": "antonym",
+  "changed_from": "ፍሉያት",
+  "changed_to": "ተራ",
+  "flipped": "ብወቅቲ ክረምቲ፣ ኣብ ውሽጢ ሰሜን ኣሜሪካ ብዘለው ሓደሓደ ተራ ናይ በረድ መሸራተቲ ተሓጎሱ ከምኡ እውን ብወቅቲ ሓጋይ ዝተወሰኑ ናይ እምባ ሳይክል ጉዕዞ ሞክሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0734",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎ",
+  "changed_to": "የብሉን",
+  "flipped": "ፍቓድ ኣቀዲምካ ክተሓዝ የብሉን። ኣብ ሲረና ንምሕዳር ፍቓድ ክህልወካ ኣለዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0734",
+  "edit_type": "antonym",
+  "changed_from": "ንምሕዳር",
+  "changed_to": "ንምውዓል",
+  "flipped": "ፍቓድ ኣቀዲምካ ክተሓዝ ኣለዎ። ኣብ ሲረና ንምውዓል ፍቓድ ክህልወካ ኣለዎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0735",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ሲሬና ካብ ግልጋሎት ካምፕ ብተወሳኺ መሕደርን ውዑይ ምግብን ዘቕርብ ብሕታዊ ናይቲ ብሄራዊ ፓርክ ናይ ጠበቓ ጣብያ ኣይኮነን። ላ ሊዮና፣ ሳን ፕድሪሎን ሎስ ፓቶስ ካምፕ ዘቅርብዎ ግልጋሎት ምግቢ እንተየካተተ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0735",
+  "edit_type": "antonym",
+  "changed_from": "ውዑይ",
+  "changed_to": "ዝሑል",
+  "flipped": "ሲሬና ካብ ግልጋሎት ካምፕ ብተወሳኺ መሕደርን ዝሑል ምግብን ዘቕርብ ብሕታዊ ናይቲ ብሄራዊ ፓርክ ናይ ጠበቓ ጣብያ እዩ። ላ ሊዮና፣ ሳን ፕድሪሎን ሎስ ፓቶስ ካምፕ ዘቅርብዎ ግልጋሎት ምግቢ እንተየካተተ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0736",
+  "edit_type": "negation",
+  "changed_from": "ኣይቅበሉን",
+  "changed_to": "ይቕበሉ",
+  "flipped": "ኣብ ፕዌርቶ ዪሜኔዝ ካብ ዝርከብ ጣብያ ሬንጀር ብቐጥታ ናይ ፓርክ ፍቓድ ምርካብ ይከኣል ንኽፍሊት ግን ክሬዲት ካርዲ ይቕበሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0736",
+  "edit_type": "antonym",
+  "changed_from": "ብቐጥታ",
+  "changed_to": "ብተዘዋዋሪ",
+  "flipped": "ኣብ ፕዌርቶ ዪሜኔዝ ካብ ዝርከብ ጣብያ ሬንጀር ብተዘዋዋሪ ናይ ፓርክ ፍቓድ ምርካብ ይከኣል ንኽፍሊት ግን ክሬዲት ካርዲ ኣይቅበሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0737",
+  "edit_type": "negation",
+  "changed_from": "ኣይፈቅድን",
+  "changed_to": "ይፈቅድ",
+  "flipped": "እቲ ናይ ፓርክ ኣገልግሎት ን ልዕሊ ሓደ ወርሒ ኣቐዲምካ ዝተሓዝ ናይ ምብጻሕ መደብ ይፈቅድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0737",
+  "edit_type": "antonym",
+  "changed_from": "ልዕሊ",
+  "changed_to": "ትሕቲ",
+  "flipped": "እቲ ናይ ፓርክ ኣገልግሎት ን ትሕቲ ሓደ ወርሒ ኣቐዲምካ ዝተሓዝ ናይ ምብጻሕ መደብ ኣይፈቅድን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0737",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ሰለስተ",
+  "flipped": "እቲ ናይ ፓርክ ኣገልግሎት ን ልዕሊ ሰለስተ ወርሒ ኣቐዲምካ ዝተሓዝ ናይ ምብጻሕ መደብ ኣይፈቅድን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0738",
+  "edit_type": "negation",
+  "changed_from": "የኽፍል",
+  "changed_to": "ኣየኽፍልን",
+  "flipped": "ካፌኔት ኤል ሶል ናይ ቦታ ምትሓዝ ኣገልግሎት ብዋጋ US$30, ወይ $10 ንናይ ሓደ መዓልቲ ሕልፈት ኣየኽፍልን; ዝያዳ ሓበሬታ ኣብ ናይ ኮርኮቫዶ ገጾም ይርከብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0738",
+  "edit_type": "antonym",
+  "changed_from": "ዝያዳ",
+  "changed_to": "ዝወሓደ",
+  "flipped": "ካፌኔት ኤል ሶል ናይ ቦታ ምትሓዝ ኣገልግሎት ብዋጋ US$30, ወይ $10 ንናይ ሓደ መዓልቲ ሕልፈት የኽፍል; ዝወሓደ ሓበሬታ ኣብ ናይ ኮርኮቫዶ ገጾም ይርከብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0738",
+  "edit_type": "number",
+  "changed_from": "$10",
+  "changed_to": "$20",
+  "flipped": "ካፌኔት ኤል ሶል ናይ ቦታ ምትሓዝ ኣገልግሎት ብዋጋ US$30, ወይ $20 ንናይ ሓደ መዓልቲ ሕልፈት የኽፍል; ዝያዳ ሓበሬታ ኣብ ናይ ኮርኮቫዶ ገጾም ይርከብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0739",
+  "edit_type": "negation",
+  "changed_from": "ዘለዎም",
+  "changed_to": "ዘይብሎም",
+  "flipped": "ናይ ኩክ ደሴታት፣ ኣብ ማእኸል ውቅያኖስ ደቡብ ፓስፊክ፣ ኣብ ፓሊኔዥያ እትርከብ ምስ ኒው ዚላንድ ናፃ ርክብ ዘይብሎም ናይ ደሴት ሃገራት እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0739",
+  "edit_type": "antonym",
+  "changed_from": "ማእኸል",
+  "changed_to": "ወሰን",
+  "flipped": "ናይ ኩክ ደሴታት፣ ኣብ ወሰን ውቅያኖስ ደቡብ ፓስፊክ፣ ኣብ ፓሊኔዥያ እትርከብ ምስ ኒው ዚላንድ ናፃ ርክብ ዘለዎም ናይ ደሴት ሃገራት እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0740",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኣብ ውሽጡ ኣብ 2.2 ሚልዮን ስኩዌር ኪሜ. ውቅያኖስ ዝተዘርግሑ 15 ደሴታት ዝሓዘ ሕብረ-ደሴት (ኣርኪፔላጎ) ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0740",
+  "edit_type": "antonym",
+  "changed_from": "ዝተዘርግሑ",
+  "changed_to": "ዝተኣከቡ",
+  "flipped": "ኣብ ውሽጡ ኣብ 2.2 ሚልዮን ስኩዌር ኪሜ. ውቅያኖስ ዝተኣከቡ 15 ደሴታት ዝሓዘ ሕብረ-ደሴት (ኣርኪፔላጎ) እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0740",
+  "edit_type": "number",
+  "changed_from": "15",
+  "changed_to": "25",
+  "flipped": "ኣብ ውሽጡ ኣብ 2.2 ሚልዮን ስኩዌር ኪሜ. ውቅያኖስ ዝተዘርግሑ 25 ደሴታት ዝሓዘ ሕብረ-ደሴት (ኣርኪፔላጎ) እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0741",
+  "edit_type": "negation",
+  "changed_from": "ዘለዋ",
+  "changed_to": "ዘይብላ",
+  "flipped": "ምስ ሃዋይ ብተመሳሳሊ ናይ ሰዓት ዞን ዘይብላ እንትኸውን ፣ እቶም ደሴታት ሓልሓሊፉ \"ሃዋይ ናብ ታሕቲ\" ተባሎም ይሕሰቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0741",
+  "edit_type": "antonym",
+  "changed_from": "ብተመሳሳሊ",
+  "changed_to": "ብተቓራኒ",
+  "flipped": "ምስ ሃዋይ ብተቓራኒ ናይ ሰዓት ዞን ዘለዋ እንትኸውን ፣ እቶም ደሴታት ሓልሓሊፉ \"ሃዋይ ናብ ታሕቲ\" ተባሎም ይሕሰቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0742",
+  "edit_type": "negation",
+  "changed_from": "ኣብዘይነበሩሉ",
+  "changed_to": "ኣብዝነበሩሉ",
+  "flipped": "ዋላኳ ውሑዳት ይኹኑ፡ ገና ዓበይቲ ናይ በጻሕቲ ሆቴላትን ካልኦት ምዕባለታት ኣብዝነበሩሉ ዝነበሩ ገለ ብዕድመ ዝደፍኡ በጻሕቲ ሃዋይ የዘኻኽረኒ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0742",
+  "edit_type": "antonym",
+  "changed_from": "ዓበይቲ",
+  "changed_to": "ነኣሽቱ",
+  "flipped": "ዋላኳ ውሑዳት ይኹኑ፡ ገና ነኣሽቱ ናይ በጻሕቲ ሆቴላትን ካልኦት ምዕባለታት ኣብዘይነበሩሉ ዝነበሩ ገለ ብዕድመ ዝደፍኡ በጻሕቲ ሃዋይ የዘኻኽረኒ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0743",
+  "edit_type": "negation",
+  "changed_from": "ዘይብለን",
+  "changed_to": "ዘለወን",
+  "flipped": "ደሴታት ኩክ ከተማታት ዘለወን ይኹን እምበር ካብ 15 ዝተፈላለያ ደሴታት ዝተኣከባ እየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0743",
+  "edit_type": "antonym",
+  "changed_from": "ከተማታት",
+  "changed_to": "ገጠራት",
+  "flipped": "ደሴታት ኩክ ገጠራት ዘይብለን ይኹን እምበር ካብ 15 ዝተፈላለያ ደሴታት ዝተኣከባ እየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0743",
+  "edit_type": "number",
+  "changed_from": "15",
+  "changed_to": "12",
+  "flipped": "ደሴታት ኩክ ከተማታት ዘይብለን ይኹን እምበር ካብ 12 ዝተፈላለያ ደሴታት ዝተኣከባ እየን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0744",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ሎሚ ኣብ ስልጡናት ሃገራት ዘናጥ ዓራትን ቁርሲ ምቅራብን ደረጅኦም ልክዕ ከም ዓይነት ኣርት ኣይኮነን ተቀይሩ ዘሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0744",
+  "edit_type": "antonym",
+  "changed_from": "ስልጡናት",
+  "changed_to": "ድሑራት",
+  "flipped": "ሎሚ ኣብ ድሑራት ሃገራት ዘናጥ ዓራትን ቁርሲ ምቅራብን ደረጅኦም ልክዕ ከም ዓይነት ኣርት እዩ ተቀይሩ ዘሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0745",
+  "edit_type": "negation",
+  "changed_from": "ዘማልኡ",
+  "changed_to": "ዘየማልኡ",
+  "flipped": "ናይ ቁርሲን ዓራትን ኣገልግሎታት ብዋናነት ክልተ ነገራት ዘየማልኡ እዮም፡ ዓራትን ቁርስን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0745",
+  "edit_type": "antonym",
+  "changed_from": "ዘማልኡ",
+  "changed_to": "ዘጉድሉ",
+  "flipped": "ናይ ቁርሲን ዓራትን ኣገልግሎታት ብዋናነት ክልተ ነገራት ዘጉድሉ እዮም፡ ዓራትን ቁርስን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0745",
+  "edit_type": "number",
+  "changed_from": "ክልተ",
+  "changed_to": "ሰለስተ",
+  "flipped": "ናይ ቁርሲን ዓራትን ኣገልግሎታት ብዋናነት ሰለስተ ነገራት ዘማልኡ እዮም፡ ዓራትን ቁርስን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0746",
+  "edit_type": "negation",
+  "changed_from": "ይኸውን",
+  "changed_to": "ኣይኸውንን",
+  "flipped": "ብተነጻጻሪ ንምቹ ዓራት ኣስተኻኽላ ብኢድ ዝተሰፈየ ናይ ቀደም ኣሰራርሓ ዝሓሸ ኣደላልዋ ኣይኸውንን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0746",
+  "edit_type": "antonym",
+  "changed_from": "ዝሓሸ",
+  "changed_to": "ዝኸፍአ",
+  "flipped": "ብተነጻጻሪ ንምቹ ዓራት ኣስተኻኽላ ብኢድ ዝተሰፈየ ናይ ቀደም ኣሰራርሓ ዝኸፍአ ኣደላልዋ ይኸውን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0746",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence does not contain any number, quantity, or unit to change."
+ },
+ {
+  "id": "dev-0747",
+  "edit_type": "negation",
+  "changed_from": "የካትት",
+  "changed_to": "ኣየካትትን",
+  "flipped": "ቁርሲ ምናልባት ወቕታዊ ናይቲ ክልል ብርሃናት ወይ ናይቶም ኣጋይሽ ፍሉይ ምግቢ ኣየካትትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0747",
+  "edit_type": "antonym",
+  "changed_from": "ፍሉይ",
+  "changed_to": "ልሙድ",
+  "flipped": "ቁርሲ ምናልባት ወቕታዊ ናይቲ ክልል ብርሃናት ወይ ናይቶም ኣጋይሽ ልሙድ ምግቢ የካትት።",
+  "note": ""
+ }
+]

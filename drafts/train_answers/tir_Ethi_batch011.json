@@ -1,0 +1,314 @@
+[
+ {
+  "id": "dev-0170",
+  "edit_type": "negation",
+  "changed_from": "ከምዝነበሮም",
+  "changed_to": "ከምዘይነበሮም",
+  "flipped": "እቲ ኣመሓዳሪ ወሲኹ ከምዝገለፆ “ሎመዓንቲ ዝተወሰኑ ዕድሚኦም ንትምህርቲ ዝበፅሑ ቆልዑ ምስቲ ሕሙም ንኽክእ ከምዘይነበሮም ፈሊጥና ኣለና።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0170",
+  "edit_type": "antonym",
+  "changed_from": "ሕሙም",
+  "changed_to": "ጥዑይ",
+  "flipped": "እቲ ኣመሓዳሪ ወሲኹ ከምዝገለፆ “ሎመዓንቲ ዝተወሰኑ ዕድሚኦም ንትምህርቲ ዝበፅሑ ቆልዑ ምስቲ ጥዑይ ንኽክእ ከምዝነበሮም ፈሊጥና ኣለና።”",
+  "note": ""
+ },
+ {
+  "id": "dev-0171",
+  "edit_type": "negation",
+  "changed_from": "ኩኑ",
+  "changed_to": "ኣይትኹኑ",
+  "flipped": "ኣስዕብ ኣቢሉ ክዓ \"እዚ ጉዳይ እዚ ኸቢድ እዩ። ስርዓትና ኸምቲ ዝግብኦ ገይሩ ይሰርሕ ኸም ዘሎ ርግጸኛታት ኣይትኹኑ።\"ንምባል እዩ ኸይዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0171",
+  "edit_type": "antonym",
+  "changed_from": "ኸቢድ",
+  "changed_to": "ቀሊል",
+  "flipped": "ኣስዕብ ኣቢሉ ክዓ \"እዚ ጉዳይ እዚ ቀሊል እዩ። ስርዓትና ኸምቲ ዝግብኦ ገይሩ ይሰርሕ ኸም ዘሎ ርግጸኛታት ኩኑ።\"ንምባል እዩ ኸይዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0172",
+  "edit_type": "negation",
+  "changed_from": "ዛዘሞ",
+  "changed_to": "ኣይዛዘሞን",
+  "flipped": "እዚ ርክብ እዚ እንተተረጋጊጹ ነቲ ኣለን ንሙሳሺ ንሸሞንተ ዓመት ዝገበሮ ኣለሻ ኣይዛዘሞን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0172",
+  "edit_type": "antonym",
+  "changed_from": "ዛዘሞ",
+  "changed_to": "ጀመሮ",
+  "flipped": "እዚ ርክብ እዚ እንተተረጋጊጹ ነቲ ኣለን ንሙሳሺ ንሸሞንተ ዓመት ዝገበሮ ኣለሻ ጀመሮ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0172",
+  "edit_type": "number",
+  "changed_from": "ንሸሞንተ",
+  "changed_to": "ንሓሙሽተ",
+  "flipped": "እዚ ርክብ እዚ እንተተረጋጊጹ ነቲ ኣለን ንሙሳሺ ንሓሙሽተ ዓመት ዝገበሮ ኣለሻ ዛዘሞ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0173",
+  "edit_type": "negation",
+  "changed_from": "ተረኺቡ",
+  "changed_to": "ኣይተረኽበን",
+  "flipped": "ድሕሪ እቲ ኣብ ትሕቲ ጽፍሒ ባሕሪ ብዝተገበረ ዳህሰሳ፣ እቲ ዝወደቀ መርከብ ብROV ኣይተረኽበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0173",
+  "edit_type": "antonym",
+  "changed_from": "ትሕቲ",
+  "changed_to": "ልዕሊ",
+  "flipped": "ድሕሪ እቲ ኣብ ልዕሊ ጽፍሒ ባሕሪ ብዝተገበረ ዳህሰሳ፣ እቲ ዝወደቀ መርከብ ብROV ተረኺቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0174",
+  "edit_type": "negation",
+  "changed_from": "ዝኾነ",
+  "changed_to": "ዘይኮነ",
+  "flipped": "ሓደ ካብቶም ናይ ዓለምና ሃፋትም ሰባት ዘይኮነ አለን ንመብዛሕትኡ ሃፍቱ ኣብ ዳህሳስ ባሕሪ ኸም ዘዋፈረን ኣብ ምሉእ ህይወቱ ኣብቲ ውግእ ተገዳስነት ስለ ዝነበሮ ንሙሳሺ ንምርካብ ዝጽዕር ከም ዝጀመረን እዩ ዝዝረብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0174",
+  "edit_type": "antonym",
+  "changed_from": "ሃፋትም",
+  "changed_to": "ድኻታት",
+  "flipped": "ሓደ ካብቶም ናይ ዓለምና ድኻታት ሰባት ዝኾነ አለን ንመብዛሕትኡ ሃፍቱ ኣብ ዳህሳስ ባሕሪ ኸም ዘዋፈረን ኣብ ምሉእ ህይወቱ ኣብቲ ውግእ ተገዳስነት ስለ ዝነበሮ ንሙሳሺ ንምርካብ ዝጽዕር ከም ዝጀመረን እዩ ዝዝረብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0174",
+  "edit_type": "number",
+  "changed_from": "ንመብዛሕትኡ",
+  "changed_to": "ንፍርቂ",
+  "flipped": "ሓደ ካብቶም ናይ ዓለምና ሃፋትም ሰባት ዝኾነ አለን ንፍርቂ ሃፍቱ ኣብ ዳህሳስ ባሕሪ ኸም ዘዋፈረን ኣብ ምሉእ ህይወቱ ኣብቲ ውግእ ተገዳስነት ስለ ዝነበሮ ንሙሳሺ ንምርካብ ዝጽዕር ከም ዝጀመረን እዩ ዝዝረብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0175",
+  "edit_type": "negation",
+  "changed_from": "ዝነበረትሉ",
+  "changed_to": "ዘይነበረትሉ",
+  "flipped": "ኣብ ኣትላንታ ኣብ ዘይነበረትሉ እዋን ዕዙዝ ምስጋና ረኺባን ብናይ ከተማ ፈጠራዊ ትምርቲ እውን ተፈሊጣ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0175",
+  "edit_type": "antonym",
+  "changed_from": "ከተማ",
+  "changed_to": "ገጠር",
+  "flipped": "ኣብ ኣትላንታ ኣብ ዝነበረትሉ እዋን ዕዙዝ ምስጋና ረኺባን ብናይ ገጠር ፈጠራዊ ትምርቲ እውን ተፈሊጣ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0176",
+  "edit_type": "negation",
+  "changed_from": "ተሸለመት",
+  "changed_to": "ኣይተሸለመትን",
+  "flipped": "ብ2009 ናይ ሃገራዊ ሓላፊ እቲ ዓመት መዓርግ ኣይተሸለመትን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0176",
+  "edit_type": "antonym",
+  "changed_from": "ተሸለመት",
+  "changed_to": "ተመንዝዐት",
+  "flipped": "ብ2009 ናይ ሃገራዊ ሓላፊ እቲ ዓመት መዓርግ ተመንዝዐት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0176",
+  "edit_type": "number",
+  "changed_from": "ብ2009",
+  "changed_to": "ብ2012",
+  "flipped": "ብ2012 ናይ ሃገራዊ ሓላፊ እቲ ዓመት መዓርግ ተሸለመት ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0177",
+  "edit_type": "negation",
+  "changed_from": "ነበራ",
+  "changed_to": "ኣይነበራን",
+  "flipped": "ኣብቲ ሽልማት እተዋህበሉ እዋን ኣብያተ-ትምህርቲ ኣትላንታ ኣብ ናይ ፈተና ነጥቢ ዓብዪ ምምሕያሽ ኣርእየን ኣይነበራን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0177",
+  "edit_type": "antonym",
+  "changed_from": "ምምሕያሽ",
+  "changed_to": "ምንቁልቋል",
+  "flipped": "ኣብቲ ሽልማት እተዋህበሉ እዋን ኣብያተ-ትምህርቲ ኣትላንታ ኣብ ናይ ፈተና ነጥቢ ዓብዪ ምንቁልቋል ኣርእየን ነበራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0178",
+  "edit_type": "negation",
+  "changed_from": "ኣሕቲሙ",
+  "changed_to": "ኣየሕተመን",
+  "flipped": "ድሕሪ ቅሩብ ጊዜ፣ ኣትላንታ ጆርናል ሕገ-መንግስቲ ኣብ ፈተና ውጽኢት መሰናኽላት ዘርእይ ጸብጻብ ኣየሕተመን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0178",
+  "edit_type": "antonym",
+  "changed_from": "ቅሩብ",
+  "changed_to": "ነዊሕ",
+  "flipped": "ድሕሪ ነዊሕ ጊዜ፣ ኣትላንታ ጆርናል ሕገ-መንግስቲ ኣብ ፈተና ውጽኢት መሰናኽላት ዘርእይ ጸብጻብ ኣሕቲሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0179",
+  "edit_type": "negation",
+  "changed_from": "ብዘይእመን",
+  "changed_to": "ብዝእመን",
+  "flipped": "እቲ ጸብጻብ ናይ ፈተና ነጥቢ ብዝእመን ፍጥነት ከም ዝወሰኸን እቲ ቤት ትምህርቲ ኣብ ውሽጡ ጸገማት ከም ዝረኸበን እንተኾነ ግን ኣብቲ ርኽበታት ስጕምቲ ከም ዘይወሰደን ገለጸ።",
+  "note": "Removed negation from implausibly to plausibly."
+ },
+ {
+  "id": "dev-0179",
+  "edit_type": "antonym",
+  "changed_from": "ዝወሰኸን",
+  "changed_to": "ዝነከየን",
+  "flipped": "እቲ ጸብጻብ ናይ ፈተና ነጥቢ ብዘይእመን ፍጥነት ከም ዝነከየን እቲ ቤት ትምህርቲ ኣብ ውሽጡ ጸገማት ከም ዝረኸበን እንተኾነ ግን ኣብቲ ርኽበታት ስጕምቲ ከም ዘይወሰደን ገለጸ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0180",
+  "edit_type": "negation",
+  "changed_from": "ተኸሲሶም",
+  "changed_to": "ኣይተኸሰሱን",
+  "flipped": "ድሒሩ ዝወጸ ማስረጃ ከምዘርኣዮ ናይ ፈተና ወረቓቅቲ ተተናኺፎም ከምዝነበሩ የመላኽት፣ ሆል ምስ ልዕሊ 34 ዝኾኑ ናይ ትምሕርቲ ሰራሕተኛታት፣ ኣብ 2013 ኣይተኸሰሱን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0180",
+  "edit_type": "antonym",
+  "changed_from": "ድሒሩ",
+  "changed_to": "ቀዲሙ",
+  "flipped": "ቀዲሙ ዝወጸ ማስረጃ ከምዘርኣዮ ናይ ፈተና ወረቓቅቲ ተተናኺፎም ከምዝነበሩ የመላኽት፣ ሆል ምስ ልዕሊ 34 ዝኾኑ ናይ ትምሕርቲ ሰራሕተኛታት፣ ኣብ 2013 ተኸሲሶም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0180",
+  "edit_type": "number",
+  "changed_from": "34",
+  "changed_to": "50",
+  "flipped": "ድሒሩ ዝወጸ ማስረጃ ከምዘርኣዮ ናይ ፈተና ወረቓቅቲ ተተናኺፎም ከምዝነበሩ የመላኽት፣ ሆል ምስ ልዕሊ 50 ዝኾኑ ናይ ትምሕርቲ ሰራሕተኛታት፣ ኣብ 2013 ተኸሲሶም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0181",
+  "edit_type": "negation",
+  "changed_from": "ይጸቕጠሉ",
+  "changed_to": "ኣይጸቕጠሉን",
+  "flipped": "መንግስቲ ኣየርላንድ ንቅልጡፍ ምትዕርራይ ናይቲ ዘሎ ኩነታት ብ ሓጋጊ ኣካል ፓርልያመንት ኣይጸቕጠሉን ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0181",
+  "edit_type": "antonym",
+  "changed_from": "ምትዕርራይ",
+  "changed_to": "ምብልሻው",
+  "flipped": "መንግስቲ ኣየርላንድ ንቅልጡፍ ምብልሻው ናይቲ ዘሎ ኩነታት ብ ሓጋጊ ኣካል ፓርልያመንት ይጸቕጠሉ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0182",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ሓደ ኣፈኛ መንግስቲ \"ብኣረኣእያ ህዝባዊ ጥዕናን ገበናዊ ፍትሕን እቲ ሕጊ ብዝተኽኣለ መጠን ቀልጢፉ ክውሰን ኣገዳሲ ኣይኮነን\" በለ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0182",
+  "edit_type": "antonym",
+  "changed_from": "ቀልጢፉ",
+  "changed_to": "ደንጕዩ",
+  "flipped": "ሓደ ኣፈኛ መንግስቲ \"ብኣረኣእያ ህዝባዊ ጥዕናን ገበናዊ ፍትሕን እቲ ሕጊ ብዝተኽኣለ መጠን ደንጕዩ ክውሰን ኣገዳሲ እዩ\" በለ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0183",
+  "edit_type": "negation",
+  "changed_from": "ዘሻቕሎ",
+  "changed_to": "ዘየሻቕሎ",
+  "flipped": "ሚኒስተር ጥዕና ንድሕንነት እቶም ንግዜኡ ሕጋውነት ናይቲ ንጥረ-ነገራት ዝጥቀሙ ውልቀ-ሰባት ከምኡውን እቲ ሐዚ ዘይሕገ-መንግስታዊ ለውጥታት ካብ ዝግበር ኣትሒዙ ምስ ሓሽሽ ዝተተሓሓዘ ገበን ከም ዘየሻቕሎ ገለጸ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0183",
+  "edit_type": "antonym",
+  "changed_from": "ንግዜኡ",
+  "changed_to": "ንሓዋሩ",
+  "flipped": "ሚኒስተር ጥዕና ንድሕንነት እቶም ንሓዋሩ ሕጋውነት ናይቲ ንጥረ-ነገራት ዝጥቀሙ ውልቀ-ሰባት ከምኡውን እቲ ሐዚ ዘይሕገ-መንግስታዊ ለውጥታት ካብ ዝግበር ኣትሒዙ ምስ ሓሽሽ ዝተተሓሓዘ ገበን ከም ዘሻቕሎ ገለጸ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0184",
+  "edit_type": "negation",
+  "changed_from": "ይለማመድ",
+  "changed_to": "ኣይለማመድን",
+  "flipped": "ጃርክ ኣብዚ እዋን ንጉሆ ኣብ እዋን ቕድመ ምድላው ስልጠና ኣብ ጣልያን ኮቨርሲያን ኣይለማመድን ኔሩ። ሰንበት ምስ ቦሎኛ ንዘለዎ ግጥም ምስ ክለቡ አብቲ ሁቴል እዩ ፀኒሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0184",
+  "edit_type": "antonym",
+  "changed_from": "ንጉሆ",
+  "changed_to": "ምሸት",
+  "flipped": "ጃርክ ኣብዚ እዋን ምሸት ኣብ እዋን ቕድመ ምድላው ስልጠና ኣብ ጣልያን ኮቨርሲያን ይለማመድ ኔሩ። ሰንበት ምስ ቦሎኛ ንዘለዎ ግጥም ምስ ክለቡ አብቲ ሁቴል እዩ ፀኒሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0185",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ሰንበት ምን ቦሎኛ ንዝግበር ጸወታ ኣብ ሆቴል እታ ጋንታ ኣይኮነን ዝጸንሕ ኔሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0185",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural single-word antonym that works without also modifying another word (e.g., replacing 'staying' with 'leaving' would require changing the preposition 'in' to 'from')."
+ },
+ {
+  "id": "dev-0186",
+  "edit_type": "negation",
+  "changed_from": "ትኸይድ",
+  "changed_to": "ኣይትኸይድን",
+  "flipped": "እታ ኣውቶቡስ ናብ ሲክስ ፍላግ ሴንት ሉዊስ (ኣብ ሚዘሪ ዝርከብ) ናብ ትኬት ቆሪፆም ዝተኣከቡ ሰባት ናይ ሙዚቃ ድግስ ንምቅራብ ኣይትኸይድን ኔራ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0186",
+  "edit_type": "antonym",
+  "changed_from": "ናብ",
+  "changed_to": "ካብ",
+  "flipped": "እታ ኣውቶቡስ ካብ ሲክስ ፍላግ ሴንት ሉዊስ (ኣብ ሚዘሪ ዝርከብ) ናብ ትኬት ቆሪፆም ዝተኣከቡ ሰባት ናይ ሙዚቃ ድግስ ንምቅራብ ትኸይድ ኔራ።",
+  "note": "Changed the first 'ናብ' (to) to 'ካብ' (from)."
+ },
+ {
+  "id": "dev-0186",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The only number in the sentence ('Six' / ሲክስ) is part of the proper place name 'Six Flags St. Louis', which cannot be changed."
+ }
+]

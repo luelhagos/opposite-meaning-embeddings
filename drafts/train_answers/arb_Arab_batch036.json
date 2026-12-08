@@ -1,0 +1,298 @@
+[
+ {
+  "id": "dev-0595",
+  "edit_type": "negation",
+  "changed_from": "هي",
+  "changed_to": "ليست",
+  "flipped": "الخليّة ليست أصغر الأجزاء البنيويّة والوظيفيّة في الكائنات الحيّة (الأشياء).",
+  "note": ""
+ },
+ {
+  "id": "dev-0595",
+  "edit_type": "antonym",
+  "changed_from": "أصغر",
+  "changed_to": "أكبر",
+  "flipped": "الخليّة هي أكبر الأجزاء البنيويّة والوظيفيّة في الكائنات الحيّة (الأشياء).",
+  "note": ""
+ },
+ {
+  "id": "dev-0596",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا تأتي كلمة الخليّة من الكلمة اللاتينية cella والتي معناها غرفةٌ صغيرةٌ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0596",
+  "edit_type": "antonym",
+  "changed_from": "صغيرةٌ",
+  "changed_to": "كبيرةٌ",
+  "flipped": "تأتي كلمة الخليّة من الكلمة اللاتينية cella والتي معناها غرفةٌ كبيرةٌ.",
+  "note": ""
+ },
+ {
+  "id": "dev-0597",
+  "edit_type": "negation",
+  "changed_from": "فسوف",
+  "changed_to": "فلن",
+  "flipped": "إذا وضعت كائنات حية تحت المجهر، فلن تلاحظ أنها مكوّنة من مربعات أو كرات صغيرة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0597",
+  "edit_type": "antonym",
+  "changed_from": "تحت",
+  "changed_to": "فوق",
+  "flipped": "إذا وضعت كائنات حية فوق المجهر، فسوف تلاحظ أنها مكوّنة من مربعات أو كرات صغيرة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0598",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ما",
+  "flipped": "ما رأى روبرت هوك وهو عالمُ أحياء من إنجلترا مربعاتٍ صغيرةٍ في الفلين باستخدام المجهر.",
+  "note": ""
+ },
+ {
+  "id": "dev-0598",
+  "edit_type": "antonym",
+  "changed_from": "صغيرةٍ",
+  "changed_to": "كبيرةً",
+  "flipped": "رأى روبرت هوك وهو عالمُ أحياء من إنجلترا مربعاتٍ كبيرةً في الفلين باستخدام المجهر.",
+  "note": ""
+ },
+ {
+  "id": "dev-0599",
+  "edit_type": "negation",
+  "changed_from": "كان",
+  "changed_to": "لم يكن",
+  "flipped": "لم يكن أول شخص يلاحظ الخلايا الميتة، والتي بدت مثل الغرف.",
+  "note": ""
+ },
+ {
+  "id": "dev-0599",
+  "edit_type": "antonym",
+  "changed_from": "الميتة",
+  "changed_to": "الحية",
+  "flipped": "كان أول شخص يلاحظ الخلايا الحية، والتي بدت مثل الغرف.",
+  "note": ""
+ },
+ {
+  "id": "dev-0599",
+  "edit_type": "number",
+  "changed_from": "أول",
+  "changed_to": "ثالث",
+  "flipped": "كان ثالث شخص يلاحظ الخلايا الميتة، والتي بدت مثل الغرف.",
+  "note": ""
+ },
+ {
+  "id": "dev-0600",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا تستطيع العناصر والمركبات الانتقال من حالة إلى أخرى دون أن تتغير.",
+  "note": ""
+ },
+ {
+  "id": "dev-0600",
+  "edit_type": "antonym",
+  "changed_from": "تتغير",
+  "changed_to": "تثبت",
+  "flipped": "تستطيع العناصر والمركبات الانتقال من حالة إلى أخرى دون أن تثبت.",
+  "note": ""
+ },
+ {
+  "id": "dev-0600",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Arabic sentence contains no number, quantity, or unit (English 'one state' is expressed with the indefinite singular 'حالة'), and changing 'حالة' to dual or plural would clash with 'أخرى'."
+ },
+ {
+  "id": "dev-0601",
+  "edit_type": "negation",
+  "changed_from": "لا",
+  "changed_to": "",
+  "flipped": "لا يزال للنيتروجين كغاز نفس خصائص النيتروجين السائل. تكون الحالة السائلة أكثر كثافة ولكن الجزيئات تبقى كما هي.",
+  "note": "Removed 'لا' before 'تبقى' since the clause is already negative in the original Arabic sentence."
+ },
+ {
+  "id": "dev-0601",
+  "edit_type": "antonym",
+  "changed_from": "أكثر",
+  "changed_to": "أقل",
+  "flipped": "لا يزال للنيتروجين كغاز نفس خصائص النيتروجين السائل. تكون الحالة السائلة أقل كثافة ولكن الجزيئات لا تبقى كما هي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0602",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "والماء مثال آخر. حيث لا يتكون مركب الماء من ذرتين هيدروجين وذرة أكسجين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0602",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym that fits grammatically and semantically in this context."
+ },
+ {
+  "id": "dev-0602",
+  "edit_type": "number",
+  "changed_from": "ذرتين",
+  "changed_to": "ذرة",
+  "flipped": "والماء مثال آخر. حيث يتكون مركب الماء من ذرة هيدروجين وذرة أكسجين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0603",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لن",
+  "flipped": "لن يحمل التركيب الجزيئي نفسه سواء كان في حالة غازية، أو سائلة، أو صلبة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0603",
+  "edit_type": "antonym",
+  "changed_from": "يحمل",
+  "changed_to": "يفقد",
+  "flipped": "يفقد التركيب الجزيئي نفسه سواء كان في حالة غازية، أو سائلة، أو صلبة.",
+  "note": ""
+ },
+ {
+  "id": "dev-0604",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "مع أن حالته الفيزيائية قد تتغير، فإن حالته الكيميائية لا تبقي كما هي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0604",
+  "edit_type": "antonym",
+  "changed_from": "تتغير",
+  "changed_to": "تثبت",
+  "flipped": "مع أن حالته الفيزيائية قد تثبت، فإن حالته الكيميائية تبقي كما هي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0605",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "غير",
+  "flipped": "الوقت شيء يحيط بنا ويؤثر على كلّ ما نقوم به، إلا أنه غير صعب على الفهم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0605",
+  "edit_type": "antonym",
+  "changed_from": "صعب",
+  "changed_to": "سهل",
+  "flipped": "الوقت شيء يحيط بنا ويؤثر على كلّ ما نقوم به، إلا أنه سهل على الفهم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0606",
+  "edit_type": "negation",
+  "changed_from": "وقد",
+  "changed_to": "وما",
+  "flipped": "وما درس علماء الدين والفلسفة والعلوم الوقت لآلاف السنين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0606",
+  "edit_type": "antonym",
+  "changed_from": "درس",
+  "changed_to": "تجاهل",
+  "flipped": "وقد تجاهل علماء الدين والفلسفة والعلوم الوقت لآلاف السنين.",
+  "note": ""
+ },
+ {
+  "id": "dev-0607",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "نحن لا نختبر الوقت كسلسلة من الأحداث التي تمر من المستقبل مروراً بالحاضر وحتى الماضي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0607",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The sentence's main antonyms ('المستقبل' and 'الماضي') are paired endpoints ('من المستقبل ... وحتى الماضي'); replacing only one creates an unnatural repetition, while swapping both requires two edits."
+ },
+ {
+  "id": "dev-0608",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لن",
+  "flipped": "وبالوقت أيضًا لن نقارن مدة (طول) الأحداث.",
+  "note": ""
+ },
+ {
+  "id": "dev-0608",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No main word in the sentence has a natural antonym in this context; 'طول' is only a parenthetical gloss for 'مدة', so replacing it with 'قصر' clashes with 'مدة'."
+ },
+ {
+  "id": "dev-0609",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "ليس",
+  "flipped": "ليس بإمكانك أن تميّز بنفسك أن الوقت يمر عن طريق رصد عملية تكرار لحدث دوري، وهو الحدث الذي يتكرر باستمرار بشكل منتظم.",
+  "note": ""
+ },
+ {
+  "id": "dev-0609",
+  "edit_type": "antonym",
+  "changed_from": "منتظم",
+  "changed_to": "عشوائي",
+  "flipped": "بإمكانك أن تميّز بنفسك أن الوقت يمر عن طريق رصد عملية تكرار لحدث دوري، وهو الحدث الذي يتكرر باستمرار بشكل عشوائي.",
+  "note": ""
+ },
+ {
+  "id": "dev-0610",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لا",
+  "flipped": "لا يتم استخدام أجهزة الحاسوب اليوم لمعالجة ملفات الصور والفيديو.",
+  "note": ""
+ },
+ {
+  "id": "dev-0610",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural antonym that fits grammatically: replacing 'اليوم' with 'قديماً' or 'أمس' clashes with the present-tense verb 'يتم', and 'استخدام' or 'معالجة' lack natural opposites in this context."
+ },
+ {
+  "id": "dev-0611",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "لن",
+  "flipped": "يمكن إعداد الرسوم المتحركة المتقدمة باستخدام الحاسب الآلي، وهذا النوع من الرسوم المتحركة لن يُستخدَم بشكل متزايد في التلفزيون والأفلام.",
+  "note": ""
+ },
+ {
+  "id": "dev-0611",
+  "edit_type": "antonym",
+  "changed_from": "متزايد",
+  "changed_to": "متناقص",
+  "flipped": "يمكن إعداد الرسوم المتحركة المتقدمة باستخدام الحاسب الآلي، وهذا النوع من الرسوم المتحركة يُستخدَم بشكل متناقص في التلفزيون والأفلام.",
+  "note": ""
+ }
+]

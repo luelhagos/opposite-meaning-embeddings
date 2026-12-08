@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0323",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እቲ ብ2010 ህቦብላ ኣትላንቲክ ተባሂሉ ዝተጸውዐ ራብዓይ ህቦብላ ትሮፒካዊ ህቦብላ ዳንየል ኣብ ምብራቓዊ ኣትላንቲክ ውቅያኖስ ኣይኮነን ተፈጢሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0323",
+  "edit_type": "antonym",
+  "changed_from": "ምብራቓዊ",
+  "changed_to": "ምዕራባዊ",
+  "flipped": "እቲ ብ2010 ህቦብላ ኣትላንቲክ ተባሂሉ ዝተጸውዐ ራብዓይ ህቦብላ ትሮፒካዊ ህቦብላ ዳንየል ኣብ ምዕራባዊ ኣትላንቲክ ውቅያኖስ እዩ ተፈጢሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0323",
+  "edit_type": "number",
+  "changed_from": "ራብዓይ",
+  "changed_to": "ሓምሻይ",
+  "flipped": "እቲ ብ2010 ህቦብላ ኣትላንቲክ ተባሂሉ ዝተጸውዐ ሓምሻይ ህቦብላ ትሮፒካዊ ህቦብላ ዳንየል ኣብ ምብራቓዊ ኣትላንቲክ ውቅያኖስ እዩ ተፈጢሩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0324",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating the compound verb 'ኔሩዎ እዩ' naturally in Tigrinya requires replacing both words with 'ኣይነበሮን', which exceeds a single-word edit."
+ },
+ {
+  "id": "dev-0324",
+  "edit_type": "antonym",
+  "changed_from": "ዝላዓለ",
+  "changed_to": "ዝተሓተ",
+  "flipped": "እቲ ካብ ሚያሚ፣ ፍሎሪዳ 3000 ማይል ሪሒቑ ዘሎ ህቦብላ፣ እቲ ዝተሓተ ፍጥነት ንፋሱ 40 ሜ ብሰዓት(64 ኪ.ሜ./ሰዓት)ዝነፍስ ንፋስ ኔሩዎ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0324",
+  "edit_type": "number",
+  "changed_from": "3000",
+  "changed_to": "1000",
+  "flipped": "እቲ ካብ ሚያሚ፣ ፍሎሪዳ 1000 ማይል ሪሒቑ ዘሎ ህቦብላ፣ እቲ ዝላዓለ ፍጥነት ንፋሱ 40 ሜ ብሰዓት(64 ኪ.ሜ./ሰዓት)ዝነፍስ ንፋስ ኔሩዎ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0325",
+  "edit_type": "negation",
+  "changed_from": "ከምዝኽእል",
+  "changed_to": "ከምዘይክእል",
+  "flipped": "ተመራመርቲ ሃገራዊ ማእኸል ሃሪኬን ብረቡዕ ዳንኤሌ ናብ ሃሪኬን ክብርትዕ ከምዘይክእል ይእምቱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0325",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing 'ክብርትዕ' (strengthen) with 'ክደክም' (weaken) clashes semantically with 'ናብ ሃሪኬን' (into a hurricane), and no other word has a natural antonym here."
+ },
+ {
+  "id": "dev-0326",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እቲ ህቦብላ ካብ መሬት ኣዝዩ ዝረሓቐ ብምዃኑ ኣብ ሕቡራት መንግስታት ኣሜሪካ ወይ ካሪብያን ከሕድሮ ዝኽእል ጽልዋ ንምግምጋም ኣጸጋሚ ኣይኮነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0326",
+  "edit_type": "antonym",
+  "changed_from": "ኣጸጋሚ",
+  "changed_to": "ቀሊል",
+  "flipped": "እቲ ህቦብላ ካብ መሬት ኣዝዩ ዝረሓቐ ብምዃኑ ኣብ ሕቡራት መንግስታት ኣሜሪካ ወይ ካሪብያን ከሕድሮ ዝኽእል ጽልዋ ንምግምጋም ቀሊል እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0327",
+  "edit_type": "negation",
+  "changed_from": "ረኺቡ",
+  "changed_to": "ኣይረኸበን",
+  "flipped": "ኣብ'ቲ ቀንዲ ከተማ ክሮወሽያ፣ ዛግረብ፣ ዝተወልደ ቦበክ ተጻዋቲ ፓርቲዛን ቤልግሬድ ከሎ ውሩይነት ኣይረኸበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0327",
+  "edit_type": "antonym",
+  "changed_from": "ዝተወልደ",
+  "changed_to": "ዝሞተ",
+  "flipped": "ኣብ'ቲ ቀንዲ ከተማ ክሮወሽያ፣ ዛግረብ፣ ዝሞተ ቦበክ ተጻዋቲ ፓርቲዛን ቤልግሬድ ከሎ ውሩይነት ረኺቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0328",
+  "edit_type": "negation",
+  "changed_from": "ጸኒሑ",
+  "changed_to": "ኣይጸንሐን",
+  "flipped": "ንሱ ኣብ 1945 ተጸንቢርዎም፣ ክሳዕ 1958 ድማ ኣይጸንሐን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0328",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Replacing either 'ተጸንቢርዎም' (joined them) or 'ጸኒሑ' (stayed) with an antonym contradicts the other clause or 'ክሳዕ 1958' (until 1958)."
+ },
+ {
+  "id": "dev-0328",
+  "edit_type": "number",
+  "changed_from": "1958",
+  "changed_to": "1950",
+  "flipped": "ንሱ ኣብ 1945 ተጸንቢርዎም፣ ክሳዕ 1950 ድማ ጸኒሑ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0329",
+  "edit_type": "negation",
+  "changed_from": "ኣቑጺሩ",
+  "changed_to": "ኣየቑጸረን",
+  "flipped": "ምስ ጋንትኡ ኣብ ዝነበረሉ ግዜ ኣብ 468 ጸወታታት 403 ሽቶ ኣየቑጸረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0329",
+  "edit_type": "antonym",
+  "changed_from": "ኣቑጺሩ",
+  "changed_to": "ስሒቱ",
+  "flipped": "ምስ ጋንትኡ ኣብ ዝነበረሉ ግዜ ኣብ 468 ጸወታታት 403 ሽቶ ስሒቱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0329",
+  "edit_type": "number",
+  "changed_from": "403",
+  "changed_to": "250",
+  "flipped": "ምስ ጋንትኡ ኣብ ዝነበረሉ ግዜ ኣብ 468 ጸወታታት 250 ሽቶ ኣቑጺሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0330",
+  "edit_type": "negation",
+  "changed_from": "የለን",
+  "changed_to": "ኣሎ",
+  "flipped": "ካብ ቦቤክ ንላዕሊ ነታ ክለብ ዝተሰለፈ ይኹን ብዙሕ ጎል ዘእተወ ሰብ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0330",
+  "edit_type": "antonym",
+  "changed_from": "ንላዕሊ",
+  "changed_to": "ንታሕቲ",
+  "flipped": "ካብ ቦቤክ ንታሕቲ ነታ ክለብ ዝተሰለፈ ይኹን ብዙሕ ጎል ዘእተወ ሰብ የለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0330",
+  "edit_type": "number",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ሓደ",
+  "flipped": "ካብ ቦቤክ ንላዕሊ ነታ ክለብ ዝተሰለፈ ይኹን ሓደ ጎል ዘእተወ ሰብ የለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0331",
+  "edit_type": "negation",
+  "changed_from": "ተረቚሑ",
+  "changed_to": "ኣይተረቘሐን",
+  "flipped": "ንሱ ኣብ 1995 ዓ.ም ኣብ ናይ ፓርቲዛን ታሪኽ እቲ ዝበለጸ ተጻዋታይ ተባሂሉ ኣይተረቘሐን ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0331",
+  "edit_type": "antonym",
+  "changed_from": "ዝበለጸ",
+  "changed_to": "ዝኸፍአ",
+  "flipped": "ንሱ ኣብ 1995 ዓ.ም ኣብ ናይ ፓርቲዛን ታሪኽ እቲ ዝኸፍአ ተጻዋታይ ተባሂሉ ተረቚሑ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0331",
+  "edit_type": "number",
+  "changed_from": "1995",
+  "changed_to": "1985",
+  "flipped": "ንሱ ኣብ 1985 ዓ.ም ኣብ ናይ ፓርቲዛን ታሪኽ እቲ ዝበለጸ ተጻዋታይ ተባሂሉ ተረቚሑ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0332",
+  "edit_type": "negation",
+  "changed_from": "ፈሊሙ",
+  "changed_to": "ኣይፈለመን",
+  "flipped": "እቲ ምድላው ብደረጃ ዓለምለኽ ውሩያት ዝኾኑ ጋንታ ሰርክ ዲዩ ሶለይል ዝገበርዎ ፍሉይ ምርኢት ኣይፈለመን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0332",
+  "edit_type": "antonym",
+  "changed_from": "ፈሊሙ",
+  "changed_to": "ዛዚሙ",
+  "flipped": "እቲ ምድላው ብደረጃ ዓለምለኽ ውሩያት ዝኾኑ ጋንታ ሰርክ ዲዩ ሶለይል ዝገበርዎ ፍሉይ ምርኢት ዛዚሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0333",
+  "edit_type": "negation",
+  "changed_from": "ዝተዓጀበ",
+  "changed_to": "ዘይተዓጀበ",
+  "flipped": "ድሕሪኡ ብናይ ኢስታንቡል ስቴት ሲምፎኒ ኦርኬስትራ፣ ጃኒሳሪ ባንድን ደረፍቲ ፋቲህ ኤርኮችን ሙሰሊም ጉርስን ዘይተዓጀበ እዩ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0333",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪኡ",
+  "changed_to": "ቅድሚኡ",
+  "flipped": "ቅድሚኡ ብናይ ኢስታንቡል ስቴት ሲምፎኒ ኦርኬስትራ፣ ጃኒሳሪ ባንድን ደረፍቲ ፋቲህ ኤርኮችን ሙሰሊም ጉርስን ዝተዓጀበ እዩ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0334",
+  "edit_type": "negation",
+  "changed_from": "ደይቡ",
+  "changed_to": "ኣይደየበን",
+  "flipped": "ብድሕሪኡ ወርሊንግ ደርቪሽስ ናብ መድረኽ ኣይደየበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0334",
+  "edit_type": "antonym",
+  "changed_from": "ደይቡ",
+  "changed_to": "ወሪዱ",
+  "flipped": "ብድሕሪኡ ወርሊንግ ደርቪሽስ ናብ መድረኽ ወሪዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0335",
+  "edit_type": "negation",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "Negating the compound verb 'ኣቕሪቡ እዩ' naturally in Tigrinya requires replacing both words with 'ኣየቕረበን', which exceeds a single-word edit."
+ },
+ {
+  "id": "dev-0335",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word has a natural antonym in this context; replacing 'ብሓባር' (together) with 'በይኑ' (alone) clashes with 'ምስ' (with)."
+ },
+ {
+  "id": "dev-0336",
+  "edit_type": "negation",
+  "changed_from": "ኣርእዮም",
+  "changed_to": "ኣየርኣዩን",
+  "flipped": "ኣብ መወዳእታ ፋየር ኦፍ ኣናቶሊያ ዝብል ሽም ዘለዎም ቱርካውያን ጉጅለ ሳዕሳዕቲ “ትሮይ” ዝበሃል ምርኢት ኣየርኣዩን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0336",
+  "edit_type": "antonym",
+  "changed_from": "መወዳእታ",
+  "changed_to": "መጀመርታ",
+  "flipped": "ኣብ መጀመርታ ፋየር ኦፍ ኣናቶሊያ ዝብል ሽም ዘለዎም ቱርካውያን ጉጅለ ሳዕሳዕቲ “ትሮይ” ዝበሃል ምርኢት ኣርእዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0337",
+  "edit_type": "negation",
+  "changed_from": "ሞተ",
+  "changed_to": "ኣይሞተን",
+  "flipped": "ፒተር ሌንዝ ዝበሃል ወዲ 13 ዓመት ተቐዳዳማይ ሞተር ብሽክሌታ ኣብ ኢንድያናፖሊስ ሞተር ስፒድወይ ሓደጋ ምስ ኣጋጠሞ ኣይሞተን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0337",
+  "edit_type": "antonym",
+  "changed_from": "ሞተ",
+  "changed_to": "ደሓነ",
+  "flipped": "ፒተር ሌንዝ ዝበሃል ወዲ 13 ዓመት ተቐዳዳማይ ሞተር ብሽክሌታ ኣብ ኢንድያናፖሊስ ሞተር ስፒድወይ ሓደጋ ምስ ኣጋጠሞ ደሓነ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0337",
+  "edit_type": "number",
+  "changed_from": "13",
+  "changed_to": "18",
+  "flipped": "ፒተር ሌንዝ ዝበሃል ወዲ 18 ዓመት ተቐዳዳማይ ሞተር ብሽክሌታ ኣብ ኢንድያናፖሊስ ሞተር ስፒድወይ ሓደጋ ምስ ኣጋጠሞ ሞተ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0338",
+  "edit_type": "negation",
+  "changed_from": "ወቕዖ",
+  "changed_to": "ኣይወቕዖን",
+  "flipped": "ሌንዝ ኣብ ምምዋቕ እናሃለወ፣ ካብ ብስክሌትኡ ወዲቑ ካብኡ ዛቬር ዛይት ዝበሃል ድሕሪኡ ዝነበረ ተቐዳዳማይ ድማ ኣይወቕዖን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0338",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪኡ",
+  "changed_to": "ቅድሚኡ",
+  "flipped": "ሌንዝ ኣብ ምምዋቕ እናሃለወ፣ ካብ ብስክሌትኡ ወዲቑ ካብኡ ዛቬር ዛይት ዝበሃል ቅድሚኡ ዝነበረ ተቐዳዳማይ ድማ ወቕዖ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0339",
+  "edit_type": "negation",
+  "changed_from": "ተወሲዱ",
+  "changed_to": "ኣይተወስደን",
+  "flipped": "ብቀጥታ ድማ በቶም ኣብ መንገዲ ዝነበሩ ኣባላት ሕክምና ረድኤት ድሕሪ ምርካቡ ናብ'ቲ መወዳእትኡ ዝሞተሉ ዞባዊ ሆስፒታል ኣይተወስደን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0339",
+  "edit_type": "antonym",
+  "changed_from": "ዝሞተሉ",
+  "changed_to": "ዝደሓነሉ",
+  "flipped": "ብቀጥታ ድማ በቶም ኣብ መንገዲ ዝነበሩ ኣባላት ሕክምና ረድኤት ድሕሪ ምርካቡ ናብ'ቲ መወዳእትኡ ዝደሓነሉ ዞባዊ ሆስፒታል ተወሲዱ።",
+  "note": ""
+ }
+]

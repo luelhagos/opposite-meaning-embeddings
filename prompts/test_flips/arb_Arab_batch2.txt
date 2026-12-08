@@ -1,0 +1,331 @@
+You are helping to build a test set of minimal sentence pairs in Modern Standard Arabic.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Modern Standard Arabic. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Modern Standard Arabic sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة مهمة أيضاً للعديد من أصحاب المهن الأخرى.",
+  "edit_type": "negation",
+  "flipped": "تُعد تربية الرنة مصدر رزق مهم بالنسبة للصاميين، كما أن الثقافة المحيطة بالتجارة غير مهمة أيضاً للعديد من أصحاب المهن الأخرى."
+ },
+ {
+  "original": "تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند.",
+  "edit_type": "negation",
+  "flipped": "لا تقع شواطئ طرق تاماكي على مرفأ ويتيماتا، في ضواحي خليج ميشن وسانت هيليرز في وسط أوكلاند."
+ },
+ {
+  "original": "في مناخ الشرق الأوسط الدافئ، لم يكن للمنزل أهميّة كبيرة.",
+  "edit_type": "antonym",
+  "flipped": "في مناخ الشرق الأوسط البارد، لم يكن للمنزل أهميّة كبيرة."
+ },
+ {
+  "original": "تكون النباتات في أفضل أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\".",
+  "edit_type": "antonym",
+  "flipped": "تكون النباتات في أسوأ أحوالها حينما تظل في بيئة طبيعية، لذا قاوم رغبتك في القطف حتى ولو كانت عينة \"واحدة فقط\"."
+ },
+ {
+  "original": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 ميليمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري.",
+  "edit_type": "number",
+  "flipped": "فعلى سبيل المثال، تنسيق تصوير الصور الساكنة الأكثر شيوعاً في العالم هو 35 سنتيمتراً، وهو حجم الفيلم المسيطر في نهاية عصر الفيلم التناظري."
+ },
+ {
+  "original": "يعمل معيار 802.11n اللاسلكي على ترددي 2.4 جيغاهرتز و5.0 جيغاهرتز.",
+  "edit_type": "number",
+  "flipped": "يعمل معيار 802.11n اللاسلكي على ترددي 1.4 جيغاهرتز و5.0 جيغاهرتز."
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0844",
+  "edit_type": "antonym",
+  "original": "إذا سقط الخيّال من فوق الحصان لكن بقيت قدمه عالقة في الطوق، قد يتم جره إذا ركض الحصان بعيداً. هناك عدد من الاحتياطات التي يمكن اتخاذها للحد من ذلك الخطر.",
+  "english": "If a rider is thrown from a horse but has a foot caught in the stirrup, they could be dragged if the horse runs away. To minimize this risk, a number of safety precautions can be taken."
+ },
+ {
+  "id": "devtest-0803",
+  "edit_type": "antonym",
+  "original": "على الطرق الجليدية والثلجية، يكون الاحتكاك منخفضاً ولا تتمكّن من القيادة كما لو كنت تقود على أسفلت ناعمٍ.",
+  "english": "On icy and snowy roadways, friction is low and you cannot drive as if you were on bare asphalt."
+ },
+ {
+  "id": "devtest-0684",
+  "edit_type": "antonym",
+  "original": "تتيح التقنية الحل من خلال الزيارات الميدانية الافتراضية. يمكن للطلاب مشاهدة القطع الأثرية بالمتحف أو زيارة حوض الأسماك أو الاستمتاع بالفن الجميل أثناء جلوسهم زملائهم في الصف.",
+  "english": "Technology offers the solution with virtual field trips. Students can look at museum artifacts, visit an aquarium, or admire beautiful art while sitting with their class."
+ },
+ {
+  "id": "devtest-0640",
+  "edit_type": "negation",
+  "original": "يمكنك أيضاً أن تحصل على سبائك تحتوي على كميات صغيرة من العناصر غير المعدنية مثل الكربون.",
+  "english": "You can also have alloys that include small amounts of non-metallic elements like carbon."
+ },
+ {
+  "id": "devtest-0001",
+  "edit_type": "antonym",
+  "original": "نبه الدكتور إيهود أور -أستاذ الطب في جامعة دالهوزي في هاليفاكس، نوفا سكوتيا ورئيس الشعبة الطبية والعلمية في الجمعية الكندية للسكري- إلى أن البحث لا يزال في أيامه الأولى.",
+  "english": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days."
+ },
+ {
+  "id": "devtest-0626",
+  "edit_type": "number",
+  "original": "نهر الأمازون هو أيضاً أعرض نهر على الأرض، يصل عرضه في أوقات إلى 6 أميال.",
+  "english": "The Amazon is also the widest river on Earth, at times six miles wide."
+ },
+ {
+  "id": "devtest-0505",
+  "edit_type": "negation",
+  "original": "ربما تعرض الأطفال المتوحشون إلى إساءة معاملة أثناء الطفولة أو صدمات شديدة قبل التخلي عنهم أو هروبهم.",
+  "english": "Feral children may have experienced severe child abuse or trauma before being abandoned or running away."
+ },
+ {
+  "id": "devtest-0847",
+  "edit_type": "negation",
+  "original": "وادي كوشامو - وجهة التسلق الأولى في تشيلي، والمعروفة باسم يوسمايت في أمريكا الجنوبية، مع مجموعة متنوعة من الجدران وصخور الجرانيت الكبيرة.",
+  "english": "Cochamó Valley - Chile's premier climbing destination, known as the Yosemite of South America, with a variety of granite big walls and crags."
+ },
+ {
+  "id": "devtest-0888",
+  "edit_type": "antonym",
+  "original": "تيارات السحب هي التدفق العائد من الأمواج التي تقطع الشاطئ، غالباً عند الشعاب المرجانية أو شيءٍ من ذلك القبيل.",
+  "english": "Rip currents are the returning flow from waves breaking off the beach, often at a reef or similar."
+ },
+ {
+  "id": "devtest-0341",
+  "edit_type": "antonym",
+  "original": "يمكن تشكيل الذهب على شتى الأشكال. يمكن لفه في أشكالٍ صغيرة.",
+  "english": "Gold may be worked into all sorts of shapes. It can be rolled into tiny shapes."
+ },
+ {
+  "id": "devtest-0249",
+  "edit_type": "negation",
+  "original": "أعلنت هيئة الإذاعة اليابانية أن محطة الكاشيوازاكي كاريوا للطاقة النووية في محافظة نيكاتا كانت تعمل بشكل عادي.",
+  "english": "NHK also reported that the Kashiwazaki Kariwa nuclear power plant in Niigata prefecture was operating normally."
+ },
+ {
+  "id": "devtest-0971",
+  "edit_type": "antonym",
+  "original": "يُعد \"الخبز بزيت الزيتون\" من أمثلة العشاء الشعبي البسيط، خاصة أثناء فصل الصيف: خبز بزيت الزيتون والطماطم وأي توابل متوفرة مثل: الجبن، وسمك التونة، وما إلى ذلك.",
+  "english": "A simple popular dinner, especially during the summer, is the Pa amb Oli: Bread with olive oil, tomato, and any available condiments such as cheese, tunafish, etc."
+ },
+ {
+  "id": "devtest-0333",
+  "edit_type": "antonym",
+  "original": "وقال عن الشائعات بأنها \"ثرثرةٌ سياسيةٌ وسخافةٌ\".",
+  "english": "He referred to the rumors as \"political chatter and silliness\"."
+ },
+ {
+  "id": "devtest-0720",
+  "edit_type": "number",
+  "original": "كانت إحدى المحطات الرئيسية لهنري لويس غيتس فى مسلسل PBS عن عجائب العالم الأفريقي الخاصة.",
+  "english": "It was one of the major stops during Henry Louis Gates' PBS special Wonders of the African World."
+ },
+ {
+  "id": "devtest-0891",
+  "edit_type": "antonym",
+  "original": "حالما تسبح خارج التيار ستكون السباحة في العودة لا تقل سهولة عن المعتاد.",
+  "english": "As soon as you get out of the current, swimming back is no more difficult than normally."
+ },
+ {
+  "id": "devtest-0064",
+  "edit_type": "number",
+  "original": "بدأ الكونجرس في تمويل مبادرة الفحش في السنة المالية 2005 وحدد أن مكتب التحقيقات الفدرالي يجب أن يخصص 10 عملاء للمواد الإباحية للبالغين.",
+  "english": "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography."
+ },
+ {
+  "id": "devtest-0195",
+  "edit_type": "negation",
+  "original": "نُقل المصور إلى مركز رونالد ريجان الطبي بجامعة كاليفورنيا حيث وافته المنية لاحقاً.",
+  "english": "The photographer was transported to Ronald Reagan UCLA Medical Center, where he subsequently died."
+ },
+ {
+  "id": "devtest-0581",
+  "edit_type": "number",
+  "original": "راجع الملصق للتعرف على إرشادات الإسعافات الأولية الخاصة بالسم المحدد.",
+  "english": "Check the label for specific first aid instructions for that specific poison."
+ },
+ {
+  "id": "devtest-0227",
+  "edit_type": "number",
+  "original": "خسر موراي المجموعة الأولى في شوط كسر التعادل، بعد كسر كلا اللاعبين لجميع ضربات الإرسال بالمجموعة بالكامل.",
+  "english": "Murray lost the first set in a tie break after both men held each and every serve in the set."
+ },
+ {
+  "id": "devtest-0244",
+  "edit_type": "number",
+  "original": "أظهرت كاميرا مثبتة على متن المكوك بعد حوالي 3 دقائق من الإطلاق قطعاً عديدة من رغوة العزل وهي تنفصل عن خزان الوقود.",
+  "english": "Around 3 minutes into the launch, an on-board camera showed numerous pieces of insulation foam break away from the fuel tank."
+ },
+ {
+  "id": "devtest-0822",
+  "edit_type": "negation",
+  "original": "تختلف المرشحات من حيث الفاعلية، إذا كان لديك أي مخاوف، فعليك التفكير في شراء مياهك في زجاجات محكمة الغلق من شركة حسنة السمعة.",
+  "english": "Filters vary in effectiveness, and should you have a concern, then you should consider buying your water in a sealed bottle from a reputable company."
+ },
+ {
+  "id": "devtest-0145",
+  "edit_type": "antonym",
+  "original": "أشارت النتائج النهائية للانتخابات الرئاسية والبرلمانية في ناميبيا إلى إعادة انتخاب الرئيس الحالي هيفيكيبنيي بوهامبا بفارق كبير.",
+  "english": "Final results from Namibian presidential and parliamentary elections have indicated that the incumbent president, Hifikepunye Pohamba, has been reelected by a large margin."
+ },
+ {
+  "id": "devtest-0918",
+  "edit_type": "antonym",
+  "original": "لا تحتاج إلى يخت في الأرخبيل والبحيرات.",
+  "english": "In the archipelagos and lakes you do not necessarily need a yacht."
+ },
+ {
+  "id": "devtest-0556",
+  "edit_type": "antonym",
+  "original": "كانت الماعز الداجنة تُربى عموماً في قطعان تجولت على التلال أو مناطق الرعي الأخرى، وغالباً ما تُرعى بواسطة رعاة الماعز الذين كانوا في الغالب أطفالاً أو مراهقين، على غرار الراعي المعروف على نطاق واسع. ولا تزال طرق الرعي هذه مستخدمة حتى اليوم.",
+  "english": "Domestic goats were generally kept in herds that wandered on hills or other grazing areas, often tended by goatherds who were frequently children or adolescents, similar to the more widely known shepherd. These methods of herding are still used today."
+ },
+ {
+  "id": "devtest-0458",
+  "edit_type": "antonym",
+  "original": "كان محمد مهتمّاً بشدة بالأمور التي تتجاوز هذه الحياة الدنيويّة. اعتاد التردّد على غار أصبح يعرف بـ\"حراء\"، فوق جبل \"النور\" للتأمّل.",
+  "english": "Muhammad was deeply interested in matters beyond this mundane life. He used to frequent a cave that became known as “Hira‘” on the Mountain of “Noor” (light) for contemplation."
+ },
+ {
+  "id": "devtest-0093",
+  "edit_type": "antonym",
+  "original": "يتصاعد من المصنع دخاناً أبيض، وهذا ما أظهرته تقارير تلفزيونية.",
+  "english": "Television reports show white smoke coming from the plant."
+ },
+ {
+  "id": "devtest-0082",
+  "edit_type": "number",
+  "original": "قدر سلاح المهندسين الأمريكيين أن 6 بوصات من الأمطار يمكن أن تخترق السدود الترابية المتضررة سابقاً.",
+  "english": "The U.S. Corps of Engineers estimated that 6 inches of rainfall could breach the previously damaged levees."
+ },
+ {
+  "id": "devtest-0327",
+  "edit_type": "antonym",
+  "original": "لم يستطع تناول الأدوية اللازمة للتغلّب على الألم إذ أن استخدامها ممنوع في الألعاب.",
+  "english": "He has been unable to take the drugs needed to overcome his pain as they are banned from the Games."
+ },
+ {
+  "id": "devtest-0896",
+  "edit_type": "number",
+  "original": "عندما سافرت إلى الخارج في البداية، ربما كان الناس صبورين ومتفهمين، مع العلم أن المسافرين في بلد جديد بحاجة إلى التكيف.",
+  "english": "When you went abroad at first, people were probably patient and understanding, knowing that travellers in a new country need to adapt."
+ },
+ {
+  "id": "devtest-0520",
+  "edit_type": "number",
+  "original": "تم التعرف على \"المشاركة الشخصية\" و \"العلاقات المستمرة\" كجوانب تحفيزية جديدة بواسطة إيمي ومكورد (1998) عندما درسوا رد فعل الجمهور على مواقع الويب.",
+  "english": "“Personal involvement” and “continuing relationships” were also identified as new motivation aspects by Eighmey and McCord (1998) when they investigated audience reactions to websites."
+ },
+ {
+  "id": "devtest-0501",
+  "edit_type": "antonym",
+  "original": "ربما تكون الصفات التي تحدد تميز ثقافة فرعية هي لغوية، أو جمالية، أو دينية، أو سياسية، أو جنسية، أو جغرافية، أو مجموعة من العوامل.",
+  "english": "The qualities that determine a subculture as distinct may be linguistic, aesthetic, religious, political, sexual, geographical, or a combination of factors."
+ },
+ {
+  "id": "devtest-0111",
+  "edit_type": "antonym",
+  "original": "وقالت الشرطة إن الجثة بدت وكأنها كانت هناك منذ يوم تقريباً.",
+  "english": "Police said that the body appeared to have been there for about a day."
+ },
+ {
+  "id": "devtest-0308",
+  "edit_type": "antonym",
+  "original": "كما صرح مركز التحذير من التسونامي في منطقة المحيط الهادئ أنه لا توجد أي مؤشرات على إمكانية حدوث موجة تسونامي.",
+  "english": "Also the Pacific Tsunami Warning Center said that there was no Tsunami indication."
+ },
+ {
+  "id": "devtest-0564",
+  "edit_type": "number",
+  "original": "عُثر على فصائل ذات قدمين في حفريات أسترالوبيثكس من 4.2 إلى 3.9 مليون سنةٍ مضت، على الرغم من أن ساحيلانثروبوس قد يكون قد مشى على قدمين منذ سبعة ملايين سنةٍ.",
+  "english": "Bipedal specializations are found in Australopithecus fossils from 4.2-3.9 million years ago, although Sahelanthropus may have walked on two legs as early as seven million years ago."
+ },
+ {
+  "id": "devtest-0298",
+  "edit_type": "number",
+  "original": "إنه المجلس الانتخابي المؤقت الخامس لمارتيلي خلال أربع سنوات.",
+  "english": "It is Martelly's fifth CEP in four years."
+ },
+ {
+  "id": "devtest-0723",
+  "edit_type": "number",
+  "original": "تبلغ مساحة المنتزه 19500 كم مربع وهو ينقسم إلى 14 منطقة بيئية مختلفة، يدعم كلّ منها حياةً بريةً مختلفةً.",
+  "english": "The park covers 19,500 km² and is divided in 14 different ecozones, each supporting different wildlife."
+ },
+ {
+  "id": "devtest-0127",
+  "edit_type": "negation",
+  "original": "تشمل الموضوعات الأخرى المدرجة على جدول أعمال بالي الحفاظ على الغابات المتبقية في العالم، وتبادل التكنولوجيات لمساعدة الدول النامية على النمو بطرق أقل تلويثاً",
+  "english": "Other subjects on the agenda in Bali include saving the world's remaining forests, and sharing technologies to help developing nations grow in less-polluting ways."
+ },
+ {
+  "id": "devtest-0560",
+  "edit_type": "antonym",
+  "original": "وقد أصبح ذلك عرف متبع، إلا أن الحديد أدى إلى المزيد من التآكل للعجلات الخشبية للعربات.",
+  "english": "This became common practice, but the iron caused more wear on the wooden wheels of the wagons."
+ },
+ {
+  "id": "devtest-0340",
+  "edit_type": "number",
+  "original": "أفاد باحثون من جامعة برينستون بالولايات المتحدة وجامعة أوبسالا بالسويد أن تطور الأنواع الجديدة استغرق جيلين فقط - على الرغم من أنه كان يعتقد أن هذه العملية تستغرق وقتاً أطول بكثير- بسبب التكاثر بين عصفور داروين المتوطن، وعصفور الأرض متوسط الحجم، وعصفور الصبار المهاجر، وعصفور الأرض ذو المنقار الحاد.",
+  "english": "Researchers from Princeton University in the United States and Uppsala University in Sweden reported the new species evolved in just two generations, though this process had been believed to take much longer, due to breeding between an endemic Darwin finch, Geospiza fortes, and the immigrant cactus finch, Geospiza conirostris."
+ },
+ {
+  "id": "devtest-0834",
+  "edit_type": "antonym",
+  "original": "تحتوي العديد من المخبوزات الألمانية على اللوز، والبندق، وجوز الأشجار الأخرى. وغالبًا ما يتناول الألمان الكعك الشعبي مع فنجان من القهوة القوية.",
+  "english": "Many German baked goods also feature almonds, hazelnuts, and other tree nuts. Popular cakes often pair particularly well with a cup of strong coffee."
+ },
+ {
+  "id": "devtest-0553",
+  "edit_type": "antonym",
+  "original": "لو فشل الحلفاء، لتمكنت ألمانيا على الأرجح من غزو بريطانيا كما فعلت مع بقية أوروبا.",
+  "english": "Had the Allies failed, Germany probably would have been able to conquer Britain as it had the rest of Europe."
+ },
+ {
+  "id": "devtest-0208",
+  "edit_type": "antonym",
+  "original": "صرحت دانييلا لانتين، إحدى خبراء المرض التابعين للأمم المتحدة أنه من المرجح أن يكون سبب تفشي المرض هو قوات حفظ السلام.",
+  "english": "Danielle Lantagne, a UN expert on the disease, stated the outbreak was likely caused by the peacekeepers."
+ },
+ {
+  "id": "devtest-0982",
+  "edit_type": "antonym",
+  "original": "عادة ما تكون مراصد ما قبل الحداثة مهملة اليوم، وتبقى كمتاحف أو مواقع تعليمية.",
+  "english": "Pre-modern observatories are usually obsolete today, and remain as museums, or sites of education."
+ }
+]

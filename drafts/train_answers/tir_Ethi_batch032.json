@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0527",
+  "edit_type": "negation",
+  "changed_from": "ተቐቲሉ",
+  "changed_to": "ኣይተቐትለን",
+  "flipped": "እ.ኤ.አ. ሰነ 28 መዓልቲ ናይ ሊቢያ ጠቕላሊ ገዛኢ ከምኡውን የሙሶሎኒ ወራሲ ዝኮኑ ማርሻል ኢታሎ ባልቦ ኣብ ብሩክ እናዓለበ ብዓርኪ ጥይት ኣይተቐትለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0527",
+  "edit_type": "antonym",
+  "changed_from": "ብዓርኪ",
+  "changed_to": "ብጸላኢ",
+  "flipped": "እ.ኤ.አ. ሰነ 28 መዓልቲ ናይ ሊቢያ ጠቕላሊ ገዛኢ ከምኡውን የሙሶሎኒ ወራሲ ዝኮኑ ማርሻል ኢታሎ ባልቦ ኣብ ብሩክ እናዓለበ ብጸላኢ ጥይት ተቐቲሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0527",
+  "edit_type": "number",
+  "changed_from": "28",
+  "changed_to": "15",
+  "flipped": "እ.ኤ.አ. ሰነ 15 መዓልቲ ናይ ሊቢያ ጠቕላሊ ገዛኢ ከምኡውን የሙሶሎኒ ወራሲ ዝኮኑ ማርሻል ኢታሎ ባልቦ ኣብ ብሩክ እናዓለበ ብዓርኪ ጥይት ተቐቲሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0528",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ዘመናዊ ናይ ሓጹር ስፖርት ብዩኒቨርሲቲ ተማሃሮ ክሳብ ሞያዊ ከምኡውን ኦሊምፕያዊ ውድድር ብብዙሕ ደረጃታት ዝጸወትዎ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0528",
+  "edit_type": "antonym",
+  "changed_from": "ዘመናዊ",
+  "changed_to": "ጥንታዊ",
+  "flipped": "ጥንታዊ ናይ ሓጹር ስፖርት ብዩኒቨርሲቲ ተማሃሮ ክሳብ ሞያዊ ከምኡውን ኦሊምፕያዊ ውድድር ብብዙሕ ደረጃታት ዝጸወትዎ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0529",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እቲ ስፖርት ብዋናነት ዝፅወት ብ መልክዕ ቃልሲ ኽልተ ሰባት ኣይኮነን። እቲ ሓደ ነቲ ኻሊእ ብምቅላስ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0529",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word has a natural single-word antonym that fits without contradicting the paired clause (ቃልሲ and ብምቅላስ reinforce each other across the two sentences)."
+ },
+ {
+  "id": "dev-0529",
+  "edit_type": "number",
+  "changed_from": "ኽልተ",
+  "changed_to": "ኣርባዕተ",
+  "flipped": "እቲ ስፖርት ብዋናነት ዝፅወት ብ መልክዕ ቃልሲ ኣርባዕተ ሰባት እዩ። እቲ ሓደ ነቲ ኻሊእ ብምቅላስ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0530",
+  "edit_type": "negation",
+  "changed_from": "ዝጥቀምሉ",
+  "changed_to": "ዘይጥቀምሉ",
+  "flipped": "ጎልፍ ጸወታ ኮይኑ ተጻወቲ ኣብ ክለባት ኩዕሶ ናብ ጉድጓድ ብምእታው ዘይጥቀምሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0530",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single word has a natural antonym that can be changed alone; replacing ብምእታው ('putting in') with ብምውጻእ ('taking out') would also require changing ናብ ('into') to ካብ ('out of')."
+ },
+ {
+  "id": "dev-0531",
+  "edit_type": "negation",
+  "changed_from": "ይፍጸሙ",
+  "changed_to": "ኣይፍጸሙን",
+  "flipped": "ኣብልዕሊ ስሩዕ ዙርያ እዋን ዓሰርተ ሸሞንተ ሃጓፋት ይጻወቱ ፣ ተጻወትቲ ብዙሕ ጊዜ ብመጀመርያ ነዃል ብክጅምር ብዓሰርተ ሻሙናይ ኣይፍጸሙን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0531",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ውሑድ",
+  "flipped": "ኣብልዕሊ ስሩዕ ዙርያ እዋን ዓሰርተ ሸሞንተ ሃጓፋት ይጻወቱ ፣ ተጻወትቲ ውሑድ ጊዜ ብመጀመርያ ነዃል ብክጅምር ብዓሰርተ ሻሙናይ ይፍጸሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0531",
+  "edit_type": "number",
+  "changed_from": "ሻሙናይ",
+  "changed_to": "ሓሙሻይ",
+  "flipped": "ኣብልዕሊ ስሩዕ ዙርያ እዋን ዓሰርተ ሸሞንተ ሃጓፋት ይጻወቱ ፣ ተጻወትቲ ብዙሕ ጊዜ ብመጀመርያ ነዃል ብክጅምር ብዓሰርተ ሓሙሻይ ይፍጸሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0532",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ነቲ ሜዳ ብዝወሓደ ስጉምቲ ወይ ምውርዋር ናይ'ቲ በትሪ ዝወድአ ተጻዋቲ ኣይኮነን ዝዕወት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0532",
+  "edit_type": "antonym",
+  "changed_from": "ዝዕወት",
+  "changed_to": "ዝሰዓር",
+  "flipped": "ነቲ ሜዳ ብዝወሓደ ስጉምቲ ወይ ምውርዋር ናይ'ቲ በትሪ ዝወድአ ተጻዋቲ እዩ ዝሰዓር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0533",
+  "edit_type": "negation",
+  "changed_from": "ይጽውዕ",
+  "changed_to": "ኣይጽዋዕን",
+  "flipped": "ኢቲ ጸወታ ኣብ ሳዕሪ ትጻወቶ ኮይኑ ብነዃል ኣብ ዙርያ ዘሎ ሕጺር ሰዉሒ ዝለበሰ ቀጠልያ ተባሂሉ ኣይጽዋዕን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0533",
+  "edit_type": "antonym",
+  "changed_from": "ሕጺር",
+  "changed_to": "ነዊሕ",
+  "flipped": "ኢቲ ጸወታ ኣብ ሳዕሪ ትጻወቶ ኮይኑ ብነዃል ኣብ ዙርያ ዘሎ ነዊሕ ሰዉሒ ዝለበሰ ቀጠልያ ተባሂሉ ይጽውዕ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0534",
+  "edit_type": "negation",
+  "changed_from": "ዘተኣሳስርዎ",
+  "changed_to": "ዘየተኣሳስርዎ",
+  "flipped": "ምናልባት እቲ ዝተጋነነ ዓይነት ቱሪዝም እቲ ሰባት ብብዝሒ ምስ ጉዕዞ ዘየተኣሳስርዎ ዓይነት ይኸውን፥ ናይ ምዝንጋዕ ቱሪዝም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0534",
+  "edit_type": "antonym",
+  "changed_from": "ምዝንጋዕ",
+  "changed_to": "ስራሕ",
+  "flipped": "ምናልባት እቲ ዝተጋነነ ዓይነት ቱሪዝም እቲ ሰባት ብብዝሒ ምስ ጉዕዞ ዘተኣሳስርዎ ዓይነት ይኸውን፥ ናይ ስራሕ ቱሪዝም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0535",
+  "edit_type": "negation",
+  "changed_from": "ይከዱ",
+  "changed_to": "ኣይከዱን",
+  "flipped": "ኣብዚ ግዜ ሰባት ንክዝናነዩን ንክሕጎሱን ካብ ዕለታዊ ህይወቶም ብጣዕሚ ናብ ዝፍለ ቦታ ኣይከዱን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0535",
+  "edit_type": "antonym",
+  "changed_from": "ንክሕጎሱን",
+  "changed_to": "ንክሓዝኑን",
+  "flipped": "ኣብዚ ግዜ ሰባት ንክዝናነዩን ንክሓዝኑን ካብ ዕለታዊ ህይወቶም ብጣዕሚ ናብ ዝፍለ ቦታ ይከዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0536",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ናይ ባሕሪ ከባቢታት ፣ ናይ ቅርጻ ቅርጺ መዘናግዒታት ከምኡውን ናይ ካምፕ ቦታታት ብዙሕ ጊዜ ብ ናይ ተዘናጋዕቲ ጎብነይቲ ብጣዕሚ ልሙድ ቦታታት ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0536",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ውሑድ",
+  "flipped": "ናይ ባሕሪ ከባቢታት ፣ ናይ ቅርጻ ቅርጺ መዘናግዒታት ከምኡውን ናይ ካምፕ ቦታታት ውሑድ ጊዜ ብ ናይ ተዘናጋዕቲ ጎብነይቲ ብጣዕሚ ልሙድ ቦታታት እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0537",
+  "edit_type": "negation",
+  "changed_from": "እንተኾይኑ",
+  "changed_to": "እንተዘይኮይኑ",
+  "flipped": "እንድሕር ናይ ሓደ ዝተወሰኑ ቦታታት ናይ ምጉብናይ ዕላማ ባህሉን ታሪኹን ንምፍላጥ እንተዘይኮይኑ እዚ ዓይነት ቱሪዝም ባህላዊ ቱሪዝም ይበሃል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0537",
+  "edit_type": "antonym",
+  "changed_from": "ንምፍላጥ",
+  "changed_to": "ንምርሳዕ",
+  "flipped": "እንድሕር ናይ ሓደ ዝተወሰኑ ቦታታት ናይ ምጉብናይ ዕላማ ባህሉን ታሪኹን ንምርሳዕ እንተኾይኑ እዚ ዓይነት ቱሪዝም ባህላዊ ቱሪዝም ይበሃል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0537",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ሰለስተ",
+  "flipped": "እንድሕር ናይ ሰለስተ ዝተወሰኑ ቦታታት ናይ ምጉብናይ ዕላማ ባህሉን ታሪኹን ንምፍላጥ እንተኾይኑ እዚ ዓይነት ቱሪዝም ባህላዊ ቱሪዝም ይበሃል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0538",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "በጻሕቲ ሃገር ዝተፈላለዩ መለለዪታት ናይ ሓንቲ ፍልይቲ ሃገር ክበጽሑ ወይ ድማ ብቐሊሉ ኣብ ሓደ ከባቢ ጥራሕ ንምትኳር ክመርጹ ኣይክእሉን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0538",
+  "edit_type": "antonym",
+  "changed_from": "ዝተፈላለዩ",
+  "changed_to": "ተመሳሰልቲ",
+  "flipped": "በጻሕቲ ሃገር ተመሳሰልቲ መለለዪታት ናይ ሓንቲ ፍልይቲ ሃገር ክበጽሑ ወይ ድማ ብቐሊሉ ኣብ ሓደ ከባቢ ጥራሕ ንምትኳር ክመርጹ ይኽእሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0538",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ክልተ",
+  "flipped": "በጻሕቲ ሃገር ዝተፈላለዩ መለለዪታት ናይ ሓንቲ ፍልይቲ ሃገር ክበጽሑ ወይ ድማ ብቐሊሉ ኣብ ክልተ ከባቢ ጥራሕ ንምትኳር ክመርጹ ይኽእሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0539",
+  "edit_type": "negation",
+  "changed_from": "ኣቕሪቡ",
+  "changed_to": "ኣየቕረበን",
+  "flipped": "ግዝኣት ገዛእቲ እዚ ምንቅስቓስ ምስ ዝርእዩ ንመደልደሊ ጻውዒት ኣየቕረበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0539",
+  "edit_type": "antonym",
+  "changed_from": "ምንቅስቓስ",
+  "changed_to": "ህድኣት",
+  "flipped": "ግዝኣት ገዛእቲ እዚ ህድኣት ምስ ዝርእዩ ንመደልደሊ ጻውዒት ኣቕሪቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0540",
+  "edit_type": "negation",
+  "changed_from": "ነይሮም",
+  "changed_to": "ኣይነበሩን",
+  "flipped": "ነቲ ናይ ቅድሚት ድፋዕ ዘደላድሉ ኣሃዱታት ን200 ናይ ቀዳመይትን ሳልሰይትን ብርጌዳት ኒው-ሃምፕሻየር ዝሓዙ ኮይኖም፣ ኣብ ትሕቲ ኮሎኔላት ጆን ስታርክን ጀይምስ ሪድን( ክልቲኦም ድሒሮም ጀነራላት ኮይኖም) ኣይነበሩን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0540",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚት",
+  "changed_to": "ድሕሪት",
+  "flipped": "ነቲ ናይ ድሕሪት ድፋዕ ዘደላድሉ ኣሃዱታት ን200 ናይ ቀዳመይትን ሳልሰይትን ብርጌዳት ኒው-ሃምፕሻየር ዝሓዙ ኮይኖም፣ ኣብ ትሕቲ ኮሎኔላት ጆን ስታርክን ጀይምስ ሪድን( ክልቲኦም ድሒሮም ጀነራላት ኮይኖም) ነይሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0540",
+  "edit_type": "number",
+  "changed_from": "200",
+  "changed_to": "500",
+  "flipped": "ነቲ ናይ ቅድሚት ድፋዕ ዘደላድሉ ኣሃዱታት ን500 ናይ ቀዳመይትን ሳልሰይትን ብርጌዳት ኒው-ሃምፕሻየር ዝሓዙ ኮይኖም፣ ኣብ ትሕቲ ኮሎኔላት ጆን ስታርክን ጀይምስ ሪድን( ክልቲኦም ድሒሮም ጀነራላት ኮይኖም) ነይሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0541",
+  "edit_type": "negation",
+  "changed_from": "ይርከቡ",
+  "changed_to": "ኣይርከቡን",
+  "flipped": "ናይ ስታርክ ወታደራት አብ ሰሜናዊ መወዳእታ ናይቲ ባዕዳዊ ዘሎ ቦታ በቲ ሓፁር ቦታ ሒዞም ኣይርከቡን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0541",
+  "edit_type": "antonym",
+  "changed_from": "ሰሜናዊ",
+  "changed_to": "ደቡባዊ",
+  "flipped": "ናይ ስታርክ ወታደራት አብ ደቡባዊ መወዳእታ ናይቲ ባዕዳዊ ዘሎ ቦታ በቲ ሓፁር ቦታ ሒዞም ይርከቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0542",
+  "edit_type": "negation",
+  "changed_from": "አናዊሖሞ",
+  "changed_to": "ኣየናውሕዎን",
+  "flipped": "እቲ ንኡስ ማዕበል ብሚስቲክ ሩባ አቢሉ አብ ሰሜን ምብራQ ፔኒንሱዌላ ክፍተት ምስ ፈጠረ ብፍጥነት ነዚ ሓፁር ብሓፂር ናይ እምኒ መንደቅ ንሰሜን ገፅ እስካብ አብታ ፀግዒ ማይ ነሽተይ ገምገም ኣየናውሕዎን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0542",
+  "edit_type": "antonym",
+  "changed_from": "ንኡስ",
+  "changed_to": "ዓቢ",
+  "flipped": "እቲ ዓቢ ማዕበል ብሚስቲክ ሩባ አቢሉ አብ ሰሜን ምብራQ ፔኒንሱዌላ ክፍተት ምስ ፈጠረ ብፍጥነት ነዚ ሓፁር ብሓፂር ናይ እምኒ መንደቅ ንሰሜን ገፅ እስካብ አብታ ፀግዒ ማይ ነሽተይ ገምገም አናዊሖሞ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0543",
+  "edit_type": "negation",
+  "changed_from": "ኣዚዞም",
+  "changed_to": "ኣይኣዘዙን",
+  "flipped": "ግሪደሊ ወይ ስታርክ ነቲ ምልክት 100 ጫማ (30 ሜ) ቅድሚ እቲ ሓፁር ምስ ኣቀመጡ እቶም በዓል መደብ ከይበሉ ማንም ከይትኩስ ኣይኣዘዙን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0543",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "ግሪደሊ ወይ ስታርክ ነቲ ምልክት 100 ጫማ (30 ሜ) ድሕሪ እቲ ሓፁር ምስ ኣቀመጡ እቶም በዓል መደብ ከይበሉ ማንም ከይትኩስ ኣዚዞም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0543",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The distance is given as a paired unit conversion 100 ጫማ (30 ሜ) ('100 feet (30 m)'); changing only one number or unit would create a self-contradiction."
+ }
+]

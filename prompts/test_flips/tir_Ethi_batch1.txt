@@ -1,0 +1,331 @@
+You are helping to build a test set of minimal sentence pairs in Tigrinya.
+
+For each sentence in the input, write a second version that differs from the original by
+ONE small edit and has a clearly different meaning.
+
+Each input sentence states the kind of edit to make:
+- negation: add a negation, or remove the negation if the sentence is already negative.
+- antonym: replace one word with a word of opposite meaning.
+- number: change one number, quantity or unit to a different one.
+
+Rules
+1. Copy the original sentence exactly and change one word or one number. Do not reword,
+   reorder, correct or improve anything else, even if the original contains a mistake.
+   Keep the punctuation and spacing of the original.
+2. The result must be grammatical, natural Tigrinya. A grammatical adjustment on the
+   changed word itself (an attached particle, agreement) is allowed. Nothing else may change.
+3. The meaning must really change. A paraphrase is not acceptable.
+4. Vary the edits from sentence to sentence. Do not use the same negation form every time,
+   and do not always change the word in the same position. Change the word that carries
+   the main point of the sentence.
+5. Do not change names of people, places or organisations.
+6. If the requested kind of edit cannot be made naturally, return an empty string for
+   "flipped" and give the reason in "note". Do not force an unnatural sentence.
+7. The English translation is only there to help you understand the sentence. Edit the
+   Tigrinya sentence; do not translate the English.
+
+Output
+Return only a JSON array with one object per input sentence, in the same order. Each object
+has exactly these keys:
+  "id"            copied from the input
+  "edit_type"     copied from the input
+  "changed_from"  the word or number you replaced or removed (empty if you only added a word)
+  "changed_to"    the word or number you wrote in its place (empty if you only removed a word)
+  "flipped"       the full edited sentence
+  "note"          empty, or a short remark in English
+
+Examples written by native speakers
+[
+ {
+  "original": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ እዩ።",
+  "edit_type": "negation",
+  "flipped": "ራይንደር መራብሒ አብ ሳሚ ንመነባብሮ ኣገዳሲ እንትኸውን ናይ ንግዲ ባህሊ ንቡዙሓት ባዓል ሞያታትን ኣገዳሲ ኣይኮነን።"
+ },
+ {
+  "original": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ይጠቅም፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።",
+  "edit_type": "negation",
+  "flipped": "እዚ ኣገልግሎት ዳርጋ ብዙሕ ጊዜ ኣብ ምግዕዓዝ ኣይጠቅምን፤ እዚ ድማ ባህጋዊ ኢደ ጥበባትን ካልኦት ትሑት ናይ ዳታን ደወልን ሸፈነ ዘለዎም ጉዕዞታትን የጠቃልል።"
+ },
+ {
+  "original": "ኣብቲ ምዉቕ ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።",
+  "edit_type": "antonym",
+  "flipped": "ኣብቲ ዝሑል ሃዋህው ማእከላይ ምብራቕ እታ ቤት ክሳዕ ክንድቲ ኣገዳሲት ኣይነበረትን ።"
+ },
+ {
+  "original": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ላዕለዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።",
+  "edit_type": "antonym",
+  "flipped": "ታማኪ ድራይቭ ገምጋማት ባሕሪ ኣብ ዌይተማታ ሃርበር፣ ኣብ'ቲ ታሕተዋይ ናይ ዕዳጋ ሰፈራት ናይ ሚሽን ቤይ ከምኡ'ውን ሴንት ሄልየርስ ናይ ማእከላዊ ኦክላንድ ዝርከቡ እዮም።"
+ },
+ {
+  "original": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሚሊ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።",
+  "edit_type": "number",
+  "flipped": "ንኣብነት ኣብ ዓለም እቲ ልሙድ ኰይኑ ዘሎ ስእሊ 35 ሴንቲ ሜተር እዩ፣ እዚ ኸኣ ኣብ መወዳእታ መዋእል ኣናሎግ ፊልም ዓብላሊ ግዝፊ ፊልም እዩ ነይሩ።"
+ },
+ {
+  "original": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 2.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።",
+  "edit_type": "number",
+  "flipped": "ናይ 802.11n ደረጃ ብኽልቲኡ ብ 1.4 Ghz ከምኡውን ብ 5.0 Ghz ፍሪኩዌንሲ ይሰርሕ።"
+ }
+]
+
+Input
+[
+ {
+  "id": "devtest-0256",
+  "edit_type": "antonym",
+  "original": "ሳይያኑሪክ አሲድን ሜላሚኔን ዝባሃሉ መርዛማት ዝተበከለ ምግቢ እንስሳት በሊዖም ካብ ዝሞቱ እንስሳ ዘቤት ካብ ዝተወሰደ ናይ ሽንቲ መርኣያ ተረኺቦም ኔሮም።",
+  "english": "Both cyanuric acid and melamine were found in urine samples from pets that died after consuming contaminated pet food."
+ },
+ {
+  "id": "devtest-0931",
+  "edit_type": "antonym",
+  "original": "ነገራት ብኣየር ጽዕነት ተሰዲዶም ብሓድ-ሓደ መንገድታት ብምርጋፍን ኣብ ጉምሩክን ብዙሕ መዓልታት ክወሲድሎም ይኽእል ።",
+  "english": "If they sent things by air freight, on some routes it may have taken days to get through unloading and customs."
+ },
+ {
+  "id": "devtest-0545",
+  "edit_type": "number",
+  "original": "ውግእ ድሕሪ ምውድኡ ድሕሪ ክልተ ዓመታት እቶም መጀምርያ መሻርኽቲ ዝነበሩ ፀላእቲ ኮይኖምን ካብኡ እቲ ናይ ቃላት ጦርነት ተጀሚሩ።",
+  "english": "With two years of the end of the war, the former allies were now enemies and the Cold War began."
+ },
+ {
+  "id": "devtest-0722",
+  "edit_type": "antonym",
+  "original": "ኣብ ሰሜን ምብራቓዊ ክፍሊ ደቡብ ኣፍሪካ ዝርከብ ብሄራዊ ፓርክ ክሩገር (ኬ ኤን ፒ) ብሸነኽ ምብራቕ ብሞዛምቢክ፣ ብሸነኽ ሰሜን ዚምቧብዌን ብሸነኽ ደቡብ ድማ ብሩባ ክሮኮዳይል ይዳቦ።",
+  "english": "The Kruger National Park (KNP) lies in the north-east of South Africa and runs along the border of Mozambique in the east, Zimbabwe in the north, and the southern border is the Crocodile River."
+ },
+ {
+  "id": "devtest-0829",
+  "edit_type": "antonym",
+  "original": "ኣብ መገድታት ኽፍለ ሃገር ምግናሕ እንተዘይለሚድኩም፣ ዓርስኹም ኣዳልዉ፣ ቁልቁለት መገድታት፣ ፀበብቲ መገድታትን ሹል መጠምዘቲታትን ብብዝሓት ኣለዉ።",
+  "english": "If you're not used to driving on country roads, keep your wits about you: steep grades, narrow lanes, and sharp curves predominate."
+ },
+ {
+  "id": "devtest-0616",
+  "edit_type": "number",
+  "original": "ዋሕዚ ናይ ትራፊክ ዝያዳ ንምብራህ፣ እቲ ርክብ ኣብ መንጎ ሰለስተ ቀንዲ ባህርያት ተጸኒዑ እዩ፡ (1)ዋሕዚ፣ (2)ጻዕቒ፣ ከምኡ'ውን (3)ናህሪ።",
+  "english": "To better represent traffic flow, relationships have been established between the three main characteristics: (1) flow, (2) density, and (3) velocity."
+ },
+ {
+  "id": "devtest-0923",
+  "edit_type": "negation",
+  "original": "እዚ ማለት ተመሊሶም ን ምሸት ኣብ መርከብ ኣብ ዝድቅስሉ ታሪኻዊ ከተማ ንክልተ መዓልታት ምሉእ ምብጻሕ ይኽእሉ እዮም ማለት እዩ።",
+  "english": "This means you can visit the historic city for a couple of full days while returning and sleeping on the ship at night."
+ },
+ {
+  "id": "devtest-0150",
+  "edit_type": "negation",
+  "original": "እቲ ሕማም ለበዳ ክሳብ ሕጂ ተራእዩ ዘይፈልጥ ዓይነት ከምዝኾነ ትካል ምግባረ ሰናያት ማንጎላ፣ ሳንፍሮንትየር ሜዲስንስን ትካል ዓለም ጥዕናን ገሊጾም፡፡",
+  "english": "The medical charity Mangola, Medecines Sans Frontieres and the World Health Organisation say it is the worst outbreak recorded in the country."
+ },
+ {
+  "id": "devtest-0317",
+  "edit_type": "negation",
+  "original": "መጽናዕቱ ሆርሞን ምቁጸጻር ዝከኣል እንተዝኾን ኔሩ፣ ነቲ ዕሸል ኣብ ውሽጢ ማህጸን እናሃለወ ናይ ሳምባ ዕቤቱ ከምዘቀላትፈሉ የርኢ።",
+  "english": "His research showed that if a hormone was administered it would speed up the baby's foetal lung maturation."
+ },
+ {
+  "id": "devtest-0101",
+  "edit_type": "number",
+  "original": "ይኹን ደኣምበር ፣ ብሳንባ መንቀርሳ ሕማም ብጠቅላላ ኣብ ውሽጢ ናይ XDR-TB ጉጅለ ብሚእታዊ ሕጂ'ውን ታሕቲ ይመስል; ደቡባዊ ኣፍሪቃ ብዝኾነ ቅጽበት ብሕማም ዝተትሓዙ ኣጠቓላሊ ካብ 330,000 ሰባት 6,000 እዮም።",
+  "english": "However, the percentage of XDR-TB in the entire group of people with tuberculosis still seems to be low; 6,000 of the total 330,000 people infected at any particular moment in South Africa."
+ },
+ {
+  "id": "devtest-0747",
+  "edit_type": "number",
+  "original": "ብ 16 ይ ሚእቲ ክፍለ ዘመን ቐደመ ክብል “ናይ ህንዲ ዓርሞሸሽ ክፍለ ከተማ” ተባሂላ ትጽዋዕ ዝነበረት ፓራጓይ ብምኽንያት ተጓንፎ ውሩያት ወረርቲ ስፐይን ምስ ጉጅለ ውድቦም እያ ዝተመስረተት።",
+  "english": "In the 16th century Paraguay, formerly called \"The Giant Province of the Indies\", was born as a result of the encounter of Spanish conquerors with the native indigenous groups."
+ },
+ {
+  "id": "devtest-0075",
+  "edit_type": "negation",
+  "original": "ከምቲ ናይ ቀረባ ሓበሬታት ናይ መጠን ባሕሪምንባባት ሱናሚከልዕል ከምዝክእል ይሕብር። ኣብ ጥቓ ፓጎ ፓጎን ኒውንን ናይ ሱናሚ ምልክታት ከምዝነበረ የርኢ።",
+  "english": "According to the latest bulletin, sea level readings indicated a tsunami was generated. There was some definite tsunami activity recorded near Pago Pago and Niue."
+ },
+ {
+  "id": "devtest-0920",
+  "edit_type": "number",
+  "original": "ሰባት ምጅላብ ኣብ ፊንላንድ ሃገራዊ ጊዜ መሕለፊ እዩ፥ ሓደ ጃልባ ን ሸዉዓተ ወይከዓ ሸሞንተ እዩ።",
+  "english": "Boating is a national pastime in Finland, with a boat to every seven or eight people."
+ },
+ {
+  "id": "devtest-0870",
+  "edit_type": "number",
+  "original": "ከም ሓደ ኣብነት፣ ኣብ ማእከላይ ምብራቕ ዝነብሩ ኣመሪካውያን ካብ ካልኦት ዜጋታት ዓረብ ወይ ኤውሮጳ ዝተፈልየ ኩነታት ከጋጥሞም ይኽእል።",
+  "english": "As one example, American citizens in the Middle East might face different situations from Europeans or Arabs."
+ },
+ {
+  "id": "devtest-0700",
+  "edit_type": "antonym",
+  "original": "ኣዕራብ እውን ንእስላም ናብቲ ዓዲ የምፅእዎም ፣ ከምኡ ከኣ ብ ውሽጢ ኮሞሮስ ን ማዮቴን ብዘሎ ብዓቢ መንገዲ ይወስዱዎም።",
+  "english": "The Arabs also brought Islam to the lands, and it took in a big way in the Comoros and Mayotte."
+ },
+ {
+  "id": "devtest-0338",
+  "edit_type": "antonym",
+  "original": "ፍርሕታት ናይ ሕጽረት መጓዓዝያ እቲ ጸወታ ኣብ ዕጹው በሪ ብዘይ ናይ'ቲ ጋንታ ደገፍቲ ክካየድ ግምታት የልዕል ኣሎ።",
+  "english": "Fears of lack of transportation raised the possibility that the game would be forced to play behind closed doors without the team's supporters."
+ },
+ {
+  "id": "devtest-0483",
+  "edit_type": "number",
+  "original": "ንኣብነት ሓደ ሰብ እታ ሞተር ማኪና ግድን ናብ ምዕባለ ጽርግያታት ትመርሕ ትብል ትኸውን።",
+  "english": "For example, one might say that the motor car necessarily leads to the development of roads."
+ },
+ {
+  "id": "devtest-0573",
+  "edit_type": "number",
+  "original": "ብዙሓት ናይ ሎሚ ፈላጣት ስነ ሕይወት፣ ሓደ ጉጅለ ናይ ዳይናሶራት ከም ዝሰረሩን ሕጅውን ብህይወት ከምዘለዉን ይኣምኑ። ኣዕዋፍ ኢልና ድማ ንጽውዖም።",
+  "english": "Many paleontologists today believe that one group of dinosaurs survived and is alive today. We call them birds."
+ },
+ {
+  "id": "devtest-0103",
+  "edit_type": "antonym",
+  "original": "ተመራመርቲ ከምዝሓበርዎ ብምኽንያት እቲ ግጭት ዝበፅሐ ፍንዳእታ ዓብዪ እዩ ነይሩ፡፡",
+  "english": "Scientists say the explosion caused by the collision was massive."
+ },
+ {
+  "id": "devtest-0362",
+  "edit_type": "negation",
+  "original": "ብጉጅለ ዝነብሩ ዕስለ ኣንበሳታት እቶም ቀንዲ ማሕበራውያን ዝኾኑ ዓሌት ድሙ እዮም።",
+  "english": "Lions are the most social cats, living in large groups called prides."
+ },
+ {
+  "id": "devtest-0444",
+  "edit_type": "negation",
+  "original": "ብሪጣንያ ዝዀነ ይኹን መራኽብ ናብ ብምሉኡ ኽፋል ውቅያኖስ ምእንቲ ኸይኣቱ ኣህጉራዊ ማያት ዓደነት፣ እዚ ኸኣ ንገለልተኛታት መራኽብ እውን ከይተረፈ ሓደገኛ እዩ ነይሩ።",
+  "english": "Britain mined international waters to prevent any ships from entering entire sections of ocean, causing danger to even neutral ships."
+ },
+ {
+  "id": "devtest-0323",
+  "edit_type": "number",
+  "original": "ቀዳማይ ሚኒስተር ምክንኻን ጁልያ ጊላርድድ ኣብቲ ብ2010 ዝተገብረ ፈደራላዊ መረጻ ኣብ መወዳእታ ግዝኣት ንግስቲ ኤልሳቤጥ ካልኣይ ስልጣን ኣውስትራልያ ኣውስትራልያ ኣውስትራልያ ኣውስትራልያ ኣውስትራልያ ኣውስትራልያ ኣውስትራልያ ኣውስትራልያ ሪፓብሊክ ክትከውን ከም ዘለዋ ኸም ዝኣምኑ ገለጹ።",
+  "english": "Caretaker Prime Minister Julia Gillard claimed during the campaign of the 2010 federal election that she believed Australia should become a republic at the end of Queen Elizabeth II's reign."
+ },
+ {
+  "id": "devtest-0625",
+  "edit_type": "number",
+  "original": "ናይ አማዞን ፈለግ ካልኣይ እቲ ዝነዉሐ ከምኡውን ኣብልዕሊ ምድሪ ዝዓበየ ፈለግ እዩ። ምስ ካልኣይ ዝዓበየ ፈለግ ካብ 8 ዕጽፊ ዝበልጽ ማይ ይወስድ።",
+  "english": "The Amazon River is the second longest and the biggest river on Earth. It carries more than 8 times as much water as the second biggest river."
+ },
+ {
+  "id": "devtest-0655",
+  "edit_type": "negation",
+  "original": "እቶም ክልስ ሓሳባት ደቂ ሰባት እናዓበዩ ክኸዱ ከለዉ ምስ ውሽጦም ዝተተሓሓዙ ውሑዳት ድሌታት ወይ ባህግታት ከምዘለዉዎም ይመኽሩ።",
+  "english": "These theories suggest that people have certain needs and/or desires which have been internalized as they mature to adulthood."
+ },
+ {
+  "id": "devtest-0934",
+  "edit_type": "number",
+  "original": "ይኹን እምበር፣ ብሕሳር ኣይርከብን፡ ብሕጊ ዓባይ ኣጻብዕቲ ካብቲ ኖርማል ክፍሊት ዓርባዕተ ዕፅፊ፣ ን ናይ ንግዲ ዓሰርተ ሓደ ዕፅፊ ከዓ ንቀዳማይ ማዕርግ ክትከፍል ተፀበ።",
+  "english": "However, this does not come cheap: as rough rules of thumb, you can expect to pay up to four times the normal economy fare for business, and eleven times for first class!"
+ },
+ {
+  "id": "devtest-0209",
+  "edit_type": "negation",
+  "original": "ሆዋርድ ዩኒቨርሲቲ ሆስፒታል ነቲ ሕሙም ኣብ ጽቡቕ ኩነታት ከምዝተቐበሎ ሃሚልተን ኣረጋጊጹ።",
+  "english": "Hamilton confirmed Howard University Hospital admitted the patient in stable condition."
+ },
+ {
+  "id": "devtest-0565",
+  "edit_type": "antonym",
+  "original": "ምስ ኣከባቢና ብዝተመቻቸወ መንገዲ ክንነብር ንኽእል ኢና፣ ነቲ ከባቢያዊ ምንቅስቃስ ክንጽንበሮ ንኽእል ኢና፣ ከምኡ'ውን ኣብ መጻኢ ከጋጥም ዝኽእል ስቕያት ንምጉዳል ድማ ንጡፋት ካድራት ክንከውን ንኽእል ኢና።",
+  "english": "We can start living more friendly to the environment, we can join to the environmental movement, and we can even be activists in order to reduce the future suffering in some degree."
+ },
+ {
+  "id": "devtest-0995",
+  "edit_type": "antonym",
+  "original": "ንኣብነት ኣብ ሽንጥሮ ሎሪ፣ ኣብ ሽንጥሮ ራይን ውሽጢ ዘለዉ ቤተ-መንግስታት ምጉብናይ ወይድማ ኣብ ዳኑብ ወይ ኣብ ወሽመጥ ኤሪ ብጀልባ ደስ ዝብሉ ቅርስታት ንምርኣይ ምጉዓዝ።",
+  "english": "For example visiting castles in the Loire Valley, the Rhine valley or taking a cruise to interesting cites on the Danube or boating along the Erie Canal."
+ },
+ {
+  "id": "devtest-0453",
+  "edit_type": "number",
+  "original": "እተን ሰለስተ መንግስትታት ሓደ ኻብቲ ኣብ ታሪኽ ጥንታዊቻይና ኻብ እተፈጸመ ኣዝዩ ደም ዝመልኦ መዋእል እየን ነይረን ብኣሽሓት ዚቝጸሩ ሰባት ኣብቲ ኣብ ሺያን ዚርከብ ዓብዪ ቤተ-መንግስቲ ኣብ ዝለዓለ ኾፍ መበሊ ኾፍ ንምባል ኣብ ዝገበርዎ ቓልሲ ሞይቶም እዮም።",
+  "english": "The Three Kingdoms was one of the bloodiest eras in Ancient China’s history thousands of people died fighting to sit in the highest seat in the grand palace at Xi’an."
+ },
+ {
+  "id": "devtest-0886",
+  "edit_type": "number",
+  "original": "አብ መቆፃፀር ሓለዋ ድሕንነት ዘግበሩ ፍተሻታት ድሕሪ መስከረም 11/2011 ቑፅሪ ብጣዕሚ ዓዚዙ ይርከብ።",
+  "english": "Searches at security checkpoints have also become far more intrusive in the post-September 11, 2001 era."
+ },
+ {
+  "id": "devtest-0533",
+  "edit_type": "number",
+  "original": "ናይ ድቃስ ምቁርራፅ ኣብ እዋን መደበኛ ድቃስካ ኮነ ኢልካ ናይ ምንቃሕን ድሕሪ ሓፂር ጊዜ (10-60 ደቃይቅ ) ኽዓ ናይ ምድቃስን ከይዲ እዩ።",
+  "english": "Sleep interruption is the process of purposefully awakening during your normal sleep period and falling asleep a short time later (10–60 minutes)."
+ },
+ {
+  "id": "devtest-0266",
+  "edit_type": "antonym",
+  "original": "ዳይሬክተር ህዝባዊ ቤት ፍርዲ ኪር ስታርመር ኲሲ ሎሚ ንግሆ ንሁንን ንፕራይስን ከም ዝኸስስዎም ዝገልጽ መግለጺ ሃበ ።",
+  "english": "The Director of Public Prosecutions, Kier Starmer QC, gave a statement this morning announcing the prosecution of both Huhne and Pryce."
+ },
+ {
+  "id": "devtest-0063",
+  "edit_type": "negation",
+  "original": "ናይ ታሪኽ ምሁራት፣ ዝሓለፉ ናይ ኤፍ.ቢ.ኣይ መርሓታት፣ ናይ ትካሎም ናይ ተዓዋትነት መጠን ክብ ንምባል ብዝብል ዕላማ፣ ርእሰ ማሎም ኣብ ንምፍትሖም ቀለልቲ ዝኾኑ ጉዳያት፣ ብፍላይ ድማ ኣብ ዝተሰርቃ መካይን ብምትኳሮም ነቒፎሞም።",
+  "english": "Historians have criticized past FBI policies for focusing resources on cases which are easy to solve, especially stolen car cases, with the intent of boosting the agency's success rate."
+ },
+ {
+  "id": "devtest-0824",
+  "edit_type": "antonym",
+  "original": "ባልዓት ምግቢ ክምርዙ ፣ ሕርቃን ከስዕቡ ፣ ወይ ብዝኸፍአ ኹነታት ናይ ኣለርጂ ፀገም ከስዕቡ፣ መርዚ ክብትኑ ወይ ኢንፌክሽናት ከመሓላልፉ ይኽእሉ።",
+  "english": "Pests can spoil food, cause irritation, or in a worse case cause allergic reactions, spread venom, or transmit infections."
+ },
+ {
+  "id": "devtest-1000",
+  "edit_type": "antonym",
+  "original": "እዚ ባህሊ ዋላ እኳ ውጽኢት ናይ ቅድመ ክርስትናን ናይ ምርባሕ ልምድን እንተኾነ፣ ናይ ክርስትና ሃይማኖታዊ መግለጽታት ኣለዎ እዩ።",
+  "english": "There are of course Christian theological explanations for this tradition, but it may well be a pre-Christian Spring and Fertility ritual."
+ },
+ {
+  "id": "devtest-0561",
+  "edit_type": "number",
+  "original": "አብ ከይዲ እቶም ናይ ዕንጨይቲ ሸረራት ብናይ ሓፂን ሸረር ተተኪኦም። አብ 1767 ከዓ እቲ ናይ መጀመርያ ናይ ሓፂን ሃዲድ ተጀሚሩ።",
+  "english": "Eventually, wooden wheels were replaced by iron wheels. In 1767, the first full-iron rails were introduced."
+ },
+ {
+  "id": "devtest-0937",
+  "edit_type": "negation",
+  "original": "ዋና ከተማ ናይ ሞልዶቫ ቺሲናው እያ። እቲ ዘቤታዊ ቋንቋ ዋላ ሮሜንያን እንተኾነ፣ ራሻን ብብዝሒ ይዝረብ እዩ።",
+  "english": "The capital of Moldova is Chişinău. The local language is Romanian, but Russian is widely used."
+ },
+ {
+  "id": "devtest-0014",
+  "edit_type": "antonym",
+  "original": "ምስ'ቲ ድሌታት ኣትሌታትናን ክለባትናን፣ ስፖርትታቶም ካብ ምምሕያሽ ንላዕሊ ኣብ ድርጅትና ውሽጢ ትርጉም ብዘለዎ ለውጢ ንቕድሚት ብምስጓም ብዝሓሸ ክግልገሉ ይኽእሉ ዝብል መግለጺ ናይ USOC ንስማዕማዕ ኢና።",
+  "english": "We agree with the USOC's statement that the interests of our athletes and clubs, and their sport, may be better served by moving forward with meaningful change within our organization, rather than decertification."
+ },
+ {
+  "id": "devtest-0095",
+  "edit_type": "antonym",
+  "original": "ብመሰረት ኤጀንሲ ኒዩክለር ጃፓን ራድዮኣክቲቭ ሲስየምን ኣዮዲንን ኣብቲ ፋብሪካ ከምዘለው ተረጋጊፁ።",
+  "english": "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant."
+ },
+ {
+  "id": "devtest-0736",
+  "edit_type": "number",
+  "original": "ካብ 1966 ጀሚሩ ሱንዳርባንስ መዕቆቢ እንስሳት ዘገዳም ኮይና፣ ኣብዚ ሕዚ እዋን ብግምት ክሳብ 400 ናይ ቤንጋል ሮያል ነብርታትን ከባቢ 30,000 ዝፍለጡ ዓጋዘንን ኣለው።",
+  "english": "Since 1966 the Sundarbans have been a wildlife sanctuary, and it is estimated that there are now 400 Royal Bengal tigers and about 30,000 spotted deer in the area."
+ },
+ {
+  "id": "devtest-0860",
+  "edit_type": "antonym",
+  "original": "ብተመሳሳሊ ፣ ናይ ሽንገን ቪዛ ብምሓዝ ንነፍሲ-ወከፍ ሽንገን ኣባል ሃገራት ቪዛ ነንበይኑ ምምልካት ኣየድልዮምን'ዩ ፣ ስለዝኾነ እውን ግዜ፣ ገንዘብን ናይ ወረቐት ስራሕን ይቑጥቡ እዮም።",
+  "english": "Similarly, by having a Schengen visa, you do not need to apply for visas to each of the Schengen member countries separately, hence saving time, money and paperwork."
+ },
+ {
+  "id": "devtest-0408",
+  "edit_type": "number",
+  "original": "ብ15 ነሓሰ 1940 ጥሙራት ሓይልታት ንደቡባዊ ፈረንሳ ወረርዋ እቲ ወራር ድማ \"ኦፐሬሽን ድራጎን\" ተባሂሉ ተጸውዐ።",
+  "english": "On 15 August 1940, the Allies invaded southern France, the invasion was called \"Operation Dragoon\"."
+ },
+ {
+  "id": "devtest-0727",
+  "edit_type": "negation",
+  "original": "ደሴት ሆንግኮንግ ንክልል ሆንግኮንግ ሽሙ ይህቦ ኮይኑ፣ እዚ ቦታ ድማ ብብዙሓት ቱሪስታት ከም'ቲ ቀንዲ መስሓብ እዩ ዝሕሰብ።",
+  "english": "Hong Kong Island gives the territory of Hong Kong its name and is the place that many tourists regard as the main focus."
+ }
+]

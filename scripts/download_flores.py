@@ -20,6 +20,7 @@ from pathlib import Path
 from common import ENGLISH, FLORES_DIR, LANGS, ROOT
 
 URL = "https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz"
+SHA256 = "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6"
 EXPECTED_ROWS = {"dev": 997, "devtest": 1012}
 
 
@@ -50,6 +51,12 @@ def main():
     if not archive.exists():
         download(args.url, archive)
     sha256 = hashlib.sha256(archive.read_bytes()).hexdigest()
+    if args.url == URL and sha256 != SHA256:
+        sys.exit(
+            f"{archive} does not have the expected SHA-256 checksum.\n"
+            f"  expected {SHA256}\n  found    {sha256}\n"
+            "Delete the file and run the script again. If the checksum still differs, the archive has changed."
+        )
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     langs = [ENGLISH] + LANGS

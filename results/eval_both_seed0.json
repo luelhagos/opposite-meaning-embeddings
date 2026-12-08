@@ -1,0 +1,331 @@
+{
+  "run": {
+    "script": "evaluate_run.py",
+    "time_utc": "2026-12-07T17:58:02+00:00",
+    "seed": 0,
+    "device": "cuda",
+    "settings": {
+      "model_dir": "models/both_seed0",
+      "base_model": "intfloat/multilingual-e5-base",
+      "prefix": "query: ",
+      "flips_dir": "data/test",
+      "batch_size": 32,
+      "max_seq_length": 512,
+      "train_results": "results/train_both_seed0.json"
+    },
+    "versions": {
+      "sentence_transformers": "5.7.0",
+      "transformers": "4.57.6",
+      "torch": "2.14.1+cu126"
+    }
+  },
+  "name": "both_seed0",
+  "triplets": [
+    {
+      "model": "both_seed0",
+      "query_lang": "eng_Latn",
+      "candidate_lang": "tir_Ethi",
+      "n": 185,
+      "accuracy": 0.8703,
+      "accuracy_ci95": [
+        0.8142,
+        0.9113
+      ],
+      "mean_cos_query_original": 0.635,
+      "mean_cos_query_flipped": 0.466,
+      "by_edit_type": {
+        "negation": {
+          "n": 63,
+          "accuracy": 0.9683,
+          "accuracy_ci95": [
+            0.8914,
+            0.9913
+          ],
+          "mean_cos_query_original": 0.5998,
+          "mean_cos_query_flipped": 0.3178
+        },
+        "antonym": {
+          "n": 73,
+          "accuracy": 0.7534,
+          "accuracy_ci95": [
+            0.6436,
+            0.838
+          ],
+          "mean_cos_query_original": 0.6086,
+          "mean_cos_query_flipped": 0.5293
+        },
+        "number": {
+          "n": 49,
+          "accuracy": 0.9184,
+          "accuracy_ci95": [
+            0.8081,
+            0.9678
+          ],
+          "mean_cos_query_original": 0.7195,
+          "mean_cos_query_flipped": 0.5622
+        }
+      },
+      "by_source": {
+        "hand-written": {
+          "n": 30,
+          "accuracy": 0.7667,
+          "accuracy_ci95": [
+            0.5907,
+            0.8821
+          ],
+          "mean_cos_query_original": 0.6184,
+          "mean_cos_query_flipped": 0.4876
+        },
+        "model draft": {
+          "n": 155,
+          "accuracy": 0.8903,
+          "accuracy_ci95": [
+            0.8314,
+            0.9304
+          ],
+          "mean_cos_query_original": 0.6382,
+          "mean_cos_query_flipped": 0.4618
+        }
+      }
+    },
+    {
+      "model": "both_seed0",
+      "query_lang": "arb_Arab",
+      "candidate_lang": "tir_Ethi",
+      "n": 185,
+      "accuracy": 0.8486,
+      "accuracy_ci95": [
+        0.7899,
+        0.8932
+      ],
+      "mean_cos_query_original": 0.5777,
+      "mean_cos_query_flipped": 0.4424,
+      "by_edit_type": {
+        "negation": {
+          "n": 63,
+          "accuracy": 0.9683,
+          "accuracy_ci95": [
+            0.8914,
+            0.9913
+          ],
+          "mean_cos_query_original": 0.543,
+          "mean_cos_query_flipped": 0.3173
+        },
+        "antonym": {
+          "n": 73,
+          "accuracy": 0.7123,
+          "accuracy_ci95": [
+            0.5999,
+            0.8035
+          ],
+          "mean_cos_query_original": 0.5452,
+          "mean_cos_query_flipped": 0.4885
+        },
+        "number": {
+          "n": 49,
+          "accuracy": 0.898,
+          "accuracy_ci95": [
+            0.7824,
+            0.9556
+          ],
+          "mean_cos_query_original": 0.6709,
+          "mean_cos_query_flipped": 0.5344
+        }
+      },
+      "by_source": {
+        "hand-written": {
+          "n": 30,
+          "accuracy": 0.8,
+          "accuracy_ci95": [
+            0.6269,
+            0.905
+          ],
+          "mean_cos_query_original": 0.5679,
+          "mean_cos_query_flipped": 0.4559
+        },
+        "model draft": {
+          "n": 155,
+          "accuracy": 0.8581,
+          "accuracy_ci95": [
+            0.7944,
+            0.9044
+          ],
+          "mean_cos_query_original": 0.5796,
+          "mean_cos_query_flipped": 0.4397
+        }
+      }
+    },
+    {
+      "model": "both_seed0",
+      "query_lang": "eng_Latn",
+      "candidate_lang": "arb_Arab",
+      "n": 194,
+      "accuracy": 0.9588,
+      "accuracy_ci95": [
+        0.9208,
+        0.979
+      ],
+      "mean_cos_query_original": 0.791,
+      "mean_cos_query_flipped": 0.5635,
+      "by_edit_type": {
+        "negation": {
+          "n": 72,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9493,
+            1.0
+          ],
+          "mean_cos_query_original": 0.7849,
+          "mean_cos_query_flipped": 0.4542
+        },
+        "antonym": {
+          "n": 77,
+          "accuracy": 0.9091,
+          "accuracy_ci95": [
+            0.824,
+            0.9553
+          ],
+          "mean_cos_query_original": 0.7843,
+          "mean_cos_query_flipped": 0.6161
+        },
+        "number": {
+          "n": 45,
+          "accuracy": 0.9778,
+          "accuracy_ci95": [
+            0.8843,
+            0.9961
+          ],
+          "mean_cos_query_original": 0.8122,
+          "mean_cos_query_flipped": 0.6485
+        }
+      },
+      "by_source": {
+        "hand-written": {
+          "n": 30,
+          "accuracy": 0.9667,
+          "accuracy_ci95": [
+            0.8333,
+            0.9941
+          ],
+          "mean_cos_query_original": 0.7803,
+          "mean_cos_query_flipped": 0.6183
+        },
+        "model draft": {
+          "n": 164,
+          "accuracy": 0.9573,
+          "accuracy_ci95": [
+            0.9145,
+            0.9792
+          ],
+          "mean_cos_query_original": 0.7929,
+          "mean_cos_query_flipped": 0.5535
+        }
+      }
+    },
+    {
+      "model": "both_seed0",
+      "query_lang": "tir_Ethi",
+      "candidate_lang": "arb_Arab",
+      "n": 194,
+      "accuracy": 0.866,
+      "accuracy_ci95": [
+        0.8109,
+        0.9069
+      ],
+      "mean_cos_query_original": 0.577,
+      "mean_cos_query_flipped": 0.4153,
+      "by_edit_type": {
+        "negation": {
+          "n": 72,
+          "accuracy": 0.9583,
+          "accuracy_ci95": [
+            0.8845,
+            0.9857
+          ],
+          "mean_cos_query_original": 0.5735,
+          "mean_cos_query_flipped": 0.3226
+        },
+        "antonym": {
+          "n": 77,
+          "accuracy": 0.7013,
+          "accuracy_ci95": [
+            0.5915,
+            0.792
+          ],
+          "mean_cos_query_original": 0.533,
+          "mean_cos_query_flipped": 0.4433
+        },
+        "number": {
+          "n": 45,
+          "accuracy": 1.0,
+          "accuracy_ci95": [
+            0.9213,
+            1.0
+          ],
+          "mean_cos_query_original": 0.6579,
+          "mean_cos_query_flipped": 0.5157
+        }
+      },
+      "by_source": {
+        "hand-written": {
+          "n": 30,
+          "accuracy": 0.7667,
+          "accuracy_ci95": [
+            0.5907,
+            0.8821
+          ],
+          "mean_cos_query_original": 0.5679,
+          "mean_cos_query_flipped": 0.466
+        },
+        "model draft": {
+          "n": 164,
+          "accuracy": 0.8841,
+          "accuracy_ci95": [
+            0.8261,
+            0.9246
+          ],
+          "mean_cos_query_original": 0.5787,
+          "mean_cos_query_flipped": 0.4061
+        }
+      }
+    }
+  ],
+  "same_language": [
+    {
+      "model": "both_seed0",
+      "lang": "tir_Ethi",
+      "n": 185,
+      "mean_cos_original_flipped": 0.769,
+      "mean_cos_original_english": 0.635,
+      "original_anchor_triplet_accuracy": 0.3135
+    },
+    {
+      "model": "both_seed0",
+      "lang": "arb_Arab",
+      "n": 194,
+      "mean_cos_original_flipped": 0.7443,
+      "mean_cos_original_english": 0.791,
+      "original_anchor_triplet_accuracy": 0.5773
+    }
+  ],
+  "retrieval": [
+    {
+      "model": "both_seed0",
+      "source": "tir_Ethi",
+      "target": "eng_Latn",
+      "n": 1012,
+      "top1_accuracy": 0.9209,
+      "mean_cos_translation": 0.634,
+      "mean_cos_other_sentences": 0.0237
+    },
+    {
+      "model": "both_seed0",
+      "source": "arb_Arab",
+      "target": "eng_Latn",
+      "n": 1012,
+      "top1_accuracy": 0.9951,
+      "mean_cos_translation": 0.7803,
+      "mean_cos_other_sentences": 0.0065
+    }
+  ]
+}

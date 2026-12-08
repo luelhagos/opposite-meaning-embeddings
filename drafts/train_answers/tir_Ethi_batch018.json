@@ -1,0 +1,386 @@
+[
+ {
+  "id": "dev-0289",
+  "edit_type": "negation",
+  "changed_from": "ከምዘይነበረ",
+  "changed_to": "ከምዝነበረ",
+  "flipped": "ኣብቲ ዝሓለፈ ሰሙን ኣብ ኣይስላንድ ናይ መሬት ምንቅጥቃጥ ከምዝነበረ ናይ ሕቡራት መንግስታት ኣሜሪካ ጂኦሎጂያዊ ዳህሳስ ዓለምለኻዊ ናይ መሬት ምንቅጥቃጥ ካርታ ይገልጽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0289",
+  "edit_type": "antonym",
+  "changed_from": "ዓለምለኻዊ",
+  "changed_to": "ሃገራዊ",
+  "flipped": "ኣብቲ ዝሓለፈ ሰሙን ኣብ ኣይስላንድ ናይ መሬት ምንቅጥቃጥ ከምዘይነበረ ናይ ሕቡራት መንግስታት ኣሜሪካ ጂኦሎጂያዊ ዳህሳስ ሃገራዊ ናይ መሬት ምንቅጥቃጥ ካርታ ይገልጽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0290",
+  "edit_type": "negation",
+  "changed_from": "ጸብጺቡ",
+  "changed_to": "ኣይጸብጸበን",
+  "flipped": "ናይ ኣይስላንድ ሜትሮሎጂ ቤት-ጽሕፈት ኣብ ሄክላ ኸባቢ እውን ኣብ ዝሓለፉ 48 ሰዓታት ውሽጢ ምንም ዓይነት ናይ መሬት ምንቅጥቃጥ ምንቅስቓስ ከምዘየለ ኣይጸብጸበን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0290",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No natural single-word lexical antonym fits here without clashing with tense, prepositions, the negative polarity item ምንም, or proper names."
+ },
+ {
+  "id": "dev-0290",
+  "edit_type": "number",
+  "changed_from": "48",
+  "changed_to": "24",
+  "flipped": "ናይ ኣይስላንድ ሜትሮሎጂ ቤት-ጽሕፈት ኣብ ሄክላ ኸባቢ እውን ኣብ ዝሓለፉ 24 ሰዓታት ውሽጢ ምንም ዓይነት ናይ መሬት ምንቅጥቃጥ ምንቅስቓስ ከምዘየለ ጸብጺቡ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0291",
+  "edit_type": "negation",
+  "changed_from": "ዝለወጠ",
+  "changed_to": "ዘይለወጠ",
+  "flipped": "እቲ ነዚ ክፍሊ ዘይለወጠ ሓያል ምንቅጥቃጥ መሬት ብመጋቢት 10 ኣብ ሰሜናዊ ምብራቕ ናይ'ቲ ጥርዚ ቮልካኖ ካልዴራ እዩ ኣጋጢሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0291",
+  "edit_type": "antonym",
+  "changed_from": "ሰሜናዊ",
+  "changed_to": "ደቡባዊ",
+  "flipped": "እቲ ነዚ ክፍሊ ዝለወጠ ሓያል ምንቅጥቃጥ መሬት ብመጋቢት 10 ኣብ ደቡባዊ ምብራቕ ናይ'ቲ ጥርዚ ቮልካኖ ካልዴራ እዩ ኣጋጢሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0291",
+  "edit_type": "number",
+  "changed_from": "10",
+  "changed_to": "15",
+  "flipped": "እቲ ነዚ ክፍሊ ዝለወጠ ሓያል ምንቅጥቃጥ መሬት ብመጋቢት 15 ኣብ ሰሜናዊ ምብራቕ ናይ'ቲ ጥርዚ ቮልካኖ ካልዴራ እዩ ኣጋጢሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0292",
+  "edit_type": "negation",
+  "changed_from": "ዝነበረ",
+  "changed_to": "ዘይነበረ",
+  "flipped": "ምስ ዝኾነ ይኹን እሳተ-ጎመራዊ ንጥፈታት ዘይተሓሓዝ ጸልማት ደበና ኣብ እግሪ እቲ ጎቦ ከም ዘይነበረ ጸብጻብ ተዋሂቡ ኢዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0292",
+  "edit_type": "antonym",
+  "changed_from": "እግሪ",
+  "changed_to": "ጥርዚ",
+  "flipped": "ምስ ዝኾነ ይኹን እሳተ-ጎመራዊ ንጥፈታት ዘይተሓሓዝ ጸልማት ደበና ኣብ ጥርዚ እቲ ጎቦ ከም ዝነበረ ጸብጻብ ተዋሂቡ ኢዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0293",
+  "edit_type": "negation",
+  "changed_from": "ይርከብ",
+  "changed_to": "ኣይርከብን",
+  "flipped": "ብትኽክል ነታጒ ከምዝፈንደአ እቲ ደመና ምድንጋር ፈጢሩ ኣይርከብን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0293",
+  "edit_type": "antonym",
+  "changed_from": "ፈጢሩ",
+  "changed_to": "ኣወጊዱ",
+  "flipped": "ብትኽክል ነታጒ ከምዝፈንደአ እቲ ደመና ምድንጋር ኣወጊዱ ይርከብ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0294",
+  "edit_type": "negation",
+  "changed_from": "ዝፈስስ",
+  "changed_to": "ዘይፈስስ",
+  "flipped": "እቲ ሉኖ እንትቕደድን ከቢድ ንፋስን ማዕበልን ናብቲ ዘይፈስስ ማይ እንትኣቲዎ ካብ 120-160 ኩቢክ ሜትር ነዳዲ ኣለዎ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0294",
+  "edit_type": "antonym",
+  "changed_from": "ከቢድ",
+  "changed_to": "ቀሊል",
+  "flipped": "እቲ ሉኖ እንትቕደድን ቀሊል ንፋስን ማዕበልን ናብቲ ዝፈስስ ማይ እንትኣቲዎ ካብ 120-160 ኩቢክ ሜትር ነዳዲ ኣለዎ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0294",
+  "edit_type": "number",
+  "changed_from": "160",
+  "changed_to": "260",
+  "flipped": "እቲ ሉኖ እንትቕደድን ከቢድ ንፋስን ማዕበልን ናብቲ ዝፈስስ ማይ እንትኣቲዎ ካብ 120-260 ኩቢክ ሜትር ነዳዲ ኣለዎ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0295",
+  "edit_type": "negation",
+  "changed_from": "ነይሩ",
+  "changed_to": "ኣይነበረን",
+  "flipped": "ሄሊኮፕተራት ነቶም ዓሰርተ ክልተ ሰራሕተኛታት ኣድሐነኦም እቲ ዝነበረ ጉድኣት ናይ ኣፍንጫ ስብራት ጥራሕ ኣይነበረን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0295",
+  "edit_type": "antonym",
+  "changed_from": "ኣድሐነኦም",
+  "changed_to": "ገደፈኦም",
+  "flipped": "ሄሊኮፕተራት ነቶም ዓሰርተ ክልተ ሰራሕተኛታት ገደፈኦም እቲ ዝነበረ ጉድኣት ናይ ኣፍንጫ ስብራት ጥራሕ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0295",
+  "edit_type": "number",
+  "changed_from": "ክልተ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ሄሊኮፕተራት ነቶም ዓሰርተ ሓሙሽተ ሰራሕተኛታት ኣድሐነኦም እቲ ዝነበረ ጉድኣት ናይ ኣፍንጫ ስብራት ጥራሕ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0296",
+  "edit_type": "negation",
+  "changed_from": "ትጐዓዝ",
+  "changed_to": "ኣይትጐዓዝን",
+  "flipped": "እታ 100 ሜተር ዝንውሓታ መርከብ ነቲ ልሙድ ድኹዒ ጽዕነታ ንምልዓል ኣይትጐዓዝን ነበረት ኣብ መጀመርያ እቶም ሰራሕተኛታት እቲ ቱቦ ከፍስስ ይኸእል እዩ ኢሎም ፈሪሖም ኔሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0296",
+  "edit_type": "antonym",
+  "changed_from": "ንምልዓል",
+  "changed_to": "ንምውራድ",
+  "flipped": "እታ 100 ሜተር ዝንውሓታ መርከብ ነቲ ልሙድ ድኹዒ ጽዕነታ ንምውራድ ትጐዓዝ ነበረት ኣብ መጀመርያ እቶም ሰራሕተኛታት እቲ ቱቦ ከፍስስ ይኸእል እዩ ኢሎም ፈሪሖም ኔሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0296",
+  "edit_type": "number",
+  "changed_from": "100",
+  "changed_to": "150",
+  "flipped": "እታ 150 ሜተር ዝንውሓታ መርከብ ነቲ ልሙድ ድኹዒ ጽዕነታ ንምልዓል ትጐዓዝ ነበረት ኣብ መጀመርያ እቶም ሰራሕተኛታት እቲ ቱቦ ከፍስስ ይኸእል እዩ ኢሎም ፈሪሖም ኔሮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0297",
+  "edit_type": "negation",
+  "changed_from": "ሓሊፉ",
+  "changed_to": "ኣይሓለፈን",
+  "flipped": "ዝተወጠነ ምምሕያሽ ኣቀዲሙ ብክልቲኦም ወገናት ብ2011 ኣይሓለፈን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0297",
+  "edit_type": "antonym",
+  "changed_from": "ሓሊፉ",
+  "changed_to": "ተነጺጉ",
+  "flipped": "ዝተወጠነ ምምሕያሽ ኣቀዲሙ ብክልቲኦም ወገናት ብ2011 ተነጺጉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0297",
+  "edit_type": "number",
+  "changed_from": "2011",
+  "changed_to": "2014",
+  "flipped": "ዝተወጠነ ምምሕያሽ ኣቀዲሙ ብክልቲኦም ወገናት ብ2014 ሓሊፉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0298",
+  "edit_type": "negation",
+  "changed_from": "ተኻይዱ",
+  "changed_to": "ኣይተኻየደን",
+  "flipped": "እቲ ካልኣይ ፍርዲ ፋልማይ ብቤት ምኽሪ ተወከልቲ ሕዝቢ እንደገና ብሰኔት ብተመሳሳሊ ቅጥዒ ብሰኑይ ድሕሪ ምስራዙ፣ ኣብ'ዚ መደብ ምህንጻጽ ሕጊ ለውጢ ኣይተኻየደን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0298",
+  "edit_type": "antonym",
+  "changed_from": "ምስራዙ",
+  "changed_to": "ምጽዳቑ",
+  "flipped": "እቲ ካልኣይ ፍርዲ ፋልማይ ብቤት ምኽሪ ተወከልቲ ሕዝቢ እንደገና ብሰኔት ብተመሳሳሊ ቅጥዒ ብሰኑይ ድሕሪ ምጽዳቑ፣ ኣብ'ዚ መደብ ምህንጻጽ ሕጊ ለውጢ ተኻይዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0298",
+  "edit_type": "number",
+  "changed_from": "ካልኣይ",
+  "changed_to": "ሳልሳይ",
+  "flipped": "እቲ ሳልሳይ ፍርዲ ፋልማይ ብቤት ምኽሪ ተወከልቲ ሕዝቢ እንደገና ብሰኔት ብተመሳሳሊ ቅጥዒ ብሰኑይ ድሕሪ ምስራዙ፣ ኣብ'ዚ መደብ ምህንጻጽ ሕጊ ለውጢ ተኻይዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0299",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "እቲ ኣንጻር ጾታ ዝኾኑ ሲቪላዊ መውስቦታት ክእገድ ዝቐረበ ኻልኣይ ብይን ምፍራሱ ኣብ መጻኢ ሲቪላዊ መውስቦ ንኽግበር መገንዲ ክኸፍት ኣይክእልን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0299",
+  "edit_type": "antonym",
+  "changed_from": "ክኸፍት",
+  "changed_to": "ክዓጹ",
+  "flipped": "እቲ ኣንጻር ጾታ ዝኾኑ ሲቪላዊ መውስቦታት ክእገድ ዝቐረበ ኻልኣይ ብይን ምፍራሱ ኣብ መጻኢ ሲቪላዊ መውስቦ ንኽግበር መገንዲ ክዓጹ ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0299",
+  "edit_type": "number",
+  "changed_from": "ኻልኣይ",
+  "changed_to": "ቀዳማይ",
+  "flipped": "እቲ ኣንጻር ጾታ ዝኾኑ ሲቪላዊ መውስቦታት ክእገድ ዝቐረበ ቀዳማይ ብይን ምፍራሱ ኣብ መጻኢ ሲቪላዊ መውስቦ ንኽግበር መገንዲ ክኸፍት ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0300",
+  "edit_type": "negation",
+  "changed_from": "ክግበረሉ",
+  "changed_to": "ኣይክግበረሉን",
+  "flipped": "ድሕሪ እዚ መስርሕ በቲ ቀጻሊ ዝምረጽ ሕጋዊ ኣካል ኣብ 2015 ወይ 2016 እቲ HJR-3 ኣብ ስራሕ ንኽጸንሕ ዳግማይ ክለሳ ኣይክግበረሉን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0300",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪ",
+  "changed_to": "ቅድሚ",
+  "flipped": "ቅድሚ እዚ መስርሕ በቲ ቀጻሊ ዝምረጽ ሕጋዊ ኣካል ኣብ 2015 ወይ 2016 እቲ HJR-3 ኣብ ስራሕ ንኽጸንሕ ዳግማይ ክለሳ ክግበረሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0300",
+  "edit_type": "number",
+  "changed_from": "2016",
+  "changed_to": "2018",
+  "flipped": "ድሕሪ እዚ መስርሕ በቲ ቀጻሊ ዝምረጽ ሕጋዊ ኣካል ኣብ 2015 ወይ 2018 እቲ HJR-3 ኣብ ስራሕ ንኽጸንሕ ዳግማይ ክለሳ ክግበረሉ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0301",
+  "edit_type": "negation",
+  "changed_from": "የጠቓልል",
+  "changed_to": "ኣየጠቓልልን",
+  "flipped": "ናይ ቫውተር ካብ ዳይሬክተርነት ወጻኢ ዘለዉ ዓወታት ብ 1973 ዝነበሩ ናይ ጥሜት ጸገማት ብተጻራሪ ናይቲ ፖለቲካዊ ምጽራይ ኣየጠቓልልን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0301",
+  "edit_type": "antonym",
+  "changed_from": "ዓወታት",
+  "changed_to": "ፍሽለታት",
+  "flipped": "ናይ ቫውተር ካብ ዳይሬክተርነት ወጻኢ ዘለዉ ፍሽለታት ብ 1973 ዝነበሩ ናይ ጥሜት ጸገማት ብተጻራሪ ናይቲ ፖለቲካዊ ምጽራይ የጠቓልል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0301",
+  "edit_type": "number",
+  "changed_from": "1973",
+  "changed_to": "1983",
+  "flipped": "ናይ ቫውተር ካብ ዳይሬክተርነት ወጻኢ ዘለዉ ዓወታት ብ 1983 ዝነበሩ ናይ ጥሜት ጸገማት ብተጻራሪ ናይቲ ፖለቲካዊ ምጽራይ የጠቓልል።",
+  "note": ""
+ },
+ {
+  "id": "dev-0302",
+  "edit_type": "negation",
+  "changed_from": "ተቐይሩ",
+  "changed_to": "ኣይተቐየረን",
+  "flipped": "ናይ ፈረንሳይ ሕጊ ኣይተቐየረን። ናይ ፖለቲካ ተሳታፍነቱ ናብ ድሕሪ 15 ዓመት ናይ ፈረንሳይ ተቓወምቲ ኣብ ካልኣይ ኲናት ዓለም ምስተሓወሰ ይኸይድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0302",
+  "edit_type": "antonym",
+  "changed_from": "ምስተሓወሰ",
+  "changed_to": "ምስገደፈ",
+  "flipped": "ናይ ፈረንሳይ ሕጊ ተቐይሩ። ናይ ፖለቲካ ተሳታፍነቱ ናብ ድሕሪ 15 ዓመት ናይ ፈረንሳይ ተቓወምቲ ኣብ ካልኣይ ኲናት ዓለም ምስገደፈ ይኸይድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0302",
+  "edit_type": "number",
+  "changed_from": "15",
+  "changed_to": "18",
+  "flipped": "ናይ ፈረንሳይ ሕጊ ተቐይሩ። ናይ ፖለቲካ ተሳታፍነቱ ናብ ድሕሪ 18 ዓመት ናይ ፈረንሳይ ተቓወምቲ ኣብ ካልኣይ ኲናት ዓለም ምስተሓወሰ ይኸይድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0303",
+  "edit_type": "negation",
+  "changed_from": "እተሓትመት",
+  "changed_to": "ዘይተሓትመት",
+  "flipped": "ገዛእ ርእሱ ኣብ ሓንቲ ብ1998 ዘይተሓትመት መጽሓፍ መዝጊቡ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0303",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No natural single-word lexical antonym fits here; the opposite of እተሓትመት requires negation, and opposites of መዝጊቡ clash with the preposition ኣብ."
+ },
+ {
+  "id": "dev-0303",
+  "edit_type": "number",
+  "changed_from": "1998",
+  "changed_to": "1995",
+  "flipped": "ገዛእ ርእሱ ኣብ ሓንቲ ብ1995 እተሓትመት መጽሓፍ መዝጊቡ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0304",
+  "edit_type": "negation",
+  "changed_from": "ከይዱ",
+  "changed_to": "ኣይከደን",
+  "flipped": "ብ1960ታት ናብታ ሓዳሽ ናጽነታዝኣወጀት ኣልጀርያ ብዛዕባ ፊልሚ ዳይሬክቲንግ ክምህር ተመሊሱ ኣይከደን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0304",
+  "edit_type": "antonym",
+  "changed_from": "ክምህር",
+  "changed_to": "ክመሃር",
+  "flipped": "ብ1960ታት ናብታ ሓዳሽ ናጽነታዝኣወጀት ኣልጀርያ ብዛዕባ ፊልሚ ዳይሬክቲንግ ክመሃር ተመሊሱ ከይዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0304",
+  "edit_type": "number",
+  "changed_from": "1960",
+  "changed_to": "1970",
+  "flipped": "ብ1970ታት ናብታ ሓዳሽ ናጽነታዝኣወጀት ኣልጀርያ ብዛዕባ ፊልሚ ዳይሬክቲንግ ክምህር ተመሊሱ ከይዱ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0305",
+  "edit_type": "negation",
+  "changed_from": "ሞተ",
+  "changed_to": "ኣይሞተን",
+  "flipped": "ክልተ ናይ ኦሎምፒክ ወርቂ መዳልያ ዝተዓወተ ጃፓናዊ ጁዶካ ሂቶሺ ሳይቶ ኣብ 54 ዓመቱ ኣይሞተን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0305",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No natural single-word antonym fits: replacing ሞተ with ተወልደ clashes with ኣብ 54 ዓመቱ ('at the age of 54'), and replacing ዝተዓወተ with ዝተሳዕረ does not fit the direct object 'two Olympic gold medals'."
+ },
+ {
+  "id": "dev-0305",
+  "edit_type": "number",
+  "changed_from": "54",
+  "changed_to": "64",
+  "flipped": "ክልተ ናይ ኦሎምፒክ ወርቂ መዳልያ ዝተዓወተ ጃፓናዊ ጁዶካ ሂቶሺ ሳይቶ ኣብ 64 ዓመቱ ሞተ ።",
+  "note": ""
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "id": "dev-0935",
+  "edit_type": "negation",
+  "changed_from": "ዘይኾይንካ",
+  "changed_to": "ኾይንካ",
+  "flipped": "ዲፕሎማት እንተ ኾይንካ፣ ኣብ ወጻኢ ሃገራት ምስራሕ ማለት ብሓፈሻ ኣብ'ቲ ዝተመደብካሉ ሃገር ናይ ኣታዊ ግብሪ ክትከፍል ኣለካ ማለት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0935",
+  "edit_type": "antonym",
+  "changed_from": "ኣታዊ",
+  "changed_to": "ወጻኢ",
+  "flipped": "ዲፕሎማት እንተ ዘይኾይንካ፣ ኣብ ወጻኢ ሃገራት ምስራሕ ማለት ብሓፈሻ ኣብ'ቲ ዝተመደብካሉ ሃገር ናይ ወጻኢ ግብሪ ክትከፍል ኣለካ ማለት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0936",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናይ ኣታዊ ቐረጽ ኣብ ዝተፈላለዩ ሃገራት ዝተፈላለየ ቕርጺ ኣለዎ። ናይ ኣታዊ መጠኑን ወለዱን እውን ካብ ሃገር ናብ ሃገር ብሰፊሑ ዝተፈላለየ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0936",
+  "edit_type": "antonym",
+  "changed_from": "ዝተፈላለየ",
+  "changed_to": "ተመሳሳሊ",
+  "flipped": "ናይ ኣታዊ ቐረጽ ኣብ ዝተፈላለዩ ሃገራት ተመሳሳሊ ቕርጺ ኣለዎ። ናይ ኣታዊ መጠኑን ወለዱን እውን ካብ ሃገር ናብ ሃገር ብሰፊሑ ዝተፈላለየ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0936",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Tigrinya sentence contains no number, quantity, or unit."
+ },
+ {
+  "id": "dev-0937",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "ከም አሜሪካን ካናዳ ዘለዉ ሓደ ሓደ ፌደራላዊ ሃገራት ናይ ኣታዊ ግብሪ ኣብ ክልቲኡ ብፌዴራል ን ብኣከባቢ ስለዝኮን ስለ'ዚ ክፍሊት ከምኡውን ምድብን ካብ ክሊ ናብ ክሊ ክፈላለዩ ኣይክእሉን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0937",
+  "edit_type": "antonym",
+  "changed_from": "ክፈላለዩ",
+  "changed_to": "ክመሳሰሉ",
+  "flipped": "ከም አሜሪካን ካናዳ ዘለዉ ሓደ ሓደ ፌደራላዊ ሃገራት ናይ ኣታዊ ግብሪ ኣብ ክልቲኡ ብፌዴራል ን ብኣከባቢ ስለዝኮን ስለ'ዚ ክፍሊት ከምኡውን ምድብን ካብ ክሊ ናብ ክሊ ክመሳሰሉ ይኽእሉ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0938",
+  "edit_type": "negation",
+  "changed_from": "ይኽእል",
+  "changed_to": "ኣይክእልን",
+  "flipped": "ምርመራ ኢሚግሬሽን መብዛሕትኡ ግዜ አብ ትውልዲ ዓድኻ እንትበፅሕ ዘየለ ወይ ክምላእ ዝግባእ እኳ ዘየለ እንትኾነ ጉምሩክ ቑፅፅር ግን ኣድካሚ ክኸውን ኣይክእልን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0938",
+  "edit_type": "antonym",
+  "changed_from": "ኣድካሚ",
+  "changed_to": "ቀሊል",
+  "flipped": "ምርመራ ኢሚግሬሽን መብዛሕትኡ ግዜ አብ ትውልዲ ዓድኻ እንትበፅሕ ዘየለ ወይ ክምላእ ዝግባእ እኳ ዘየለ እንትኾነ ጉምሩክ ቑፅፅር ግን ቀሊል ክኸውን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0939",
+  "edit_type": "negation",
+  "changed_from": "ከምትእውጅን",
+  "changed_to": "ከምዘይትእውጅን",
+  "flipped": "ንውሽጢ ከተእትዎ ትኽእልን ዘይትኽእልን እንታይ ምዃኑ ከምትፈልጥን፣ ልዕሊ እቲ ሕጋዊ ገደብ ዝኾነ ነገር ከምዘይትእውጅን ኣረጋግጽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0939",
+  "edit_type": "antonym",
+  "changed_from": "ልዕሊ",
+  "changed_to": "ትሕቲ",
+  "flipped": "ንውሽጢ ከተእትዎ ትኽእልን ዘይትኽእልን እንታይ ምዃኑ ከምትፈልጥን፣ ትሕቲ እቲ ሕጋዊ ገደብ ዝኾነ ነገር ከምትእውጅን ኣረጋግጽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0940",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኣብልዕሊ ጉዕዞ ጽሑፍ ንግዲ ውሽጢ ንምጀማር ዝቐለለ መንገዲ ክእለትኩም ብተመስረተ ናይ ጉዕዞ ብብሎግ እና ዌብሳይት ምጥንካር ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0940",
+  "edit_type": "antonym",
+  "changed_from": "ዝቐለለ",
+  "changed_to": "ዝኸበደ",
+  "flipped": "ኣብልዕሊ ጉዕዞ ጽሑፍ ንግዲ ውሽጢ ንምጀማር ዝኸበደ መንገዲ ክእለትኩም ብተመስረተ ናይ ጉዕዞ ብብሎግ እና ዌብሳይት ምጥንካር እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0941",
+  "edit_type": "negation",
+  "changed_from": "ትኽእሉ",
+  "changed_to": "ኣይትኽእሉን",
+  "flipped": "አብ መርበብ ሓበሬታ ድህረ-ገፅ ምትዕርራይን ምስትኽኻልን ምስካኣልኩም ናይ ባዕልኹም ድህረ-ገጽ ክትከፍቱ ኣይትኽእሉን ኢኹም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0941",
+  "edit_type": "antonym",
+  "changed_from": "ክትከፍቱ",
+  "changed_to": "ክትዓጽዉ",
+  "flipped": "አብ መርበብ ሓበሬታ ድህረ-ገፅ ምትዕርራይን ምስትኽኻልን ምስካኣልኩም ናይ ባዕልኹም ድህረ-ገጽ ክትዓጽዉ ትኽእሉ ኢኹም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0942",
+  "edit_type": "negation",
+  "changed_from": "ኣይኮነን",
+  "changed_to": "እዩ",
+  "flipped": "ኣብ እዋን ጉዕዞ ብወለንታ ምስራሕ ለውጢ ንምምፃእ ዝጠቕም ዓቢ ስራሕ እዩ ፡ ብወለንታ ምስራሕ ግን ምሃብ ጥራይ እዩ ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0942",
+  "edit_type": "antonym",
+  "changed_from": "ምሃብ",
+  "changed_to": "ምቕባል",
+  "flipped": "ኣብ እዋን ጉዕዞ ብወለንታ ምስራሕ ለውጢ ንምምፃእ ዝጠቕም ዓቢ ስራሕ እዩ ፡ ብወለንታ ምስራሕ ግን ምቕባል ጥራይ ኣይኮነን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0943",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ወጻኢ ሃገር ምንባር ከምኡውን ወለንታዊ ንጹር ባህሊ ንምፍላጥ ፣ ሓድሽ ሰባት ንምርኻብ ፣ ብዛዕባኹም ንምምሃር ፣ ኣረኣእያ ንምርዳእ ከምኡውን ሓደስቲ ክእለታት ንምርካብ ጽቡቕ መንገዲ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0943",
+  "edit_type": "antonym",
+  "changed_from": "ጽቡቕ",
+  "changed_to": "ሕማቕ",
+  "flipped": "ወጻኢ ሃገር ምንባር ከምኡውን ወለንታዊ ንጹር ባህሊ ንምፍላጥ ፣ ሓድሽ ሰባት ንምርኻብ ፣ ብዛዕባኹም ንምምሃር ፣ ኣረኣእያ ንምርዳእ ከምኡውን ሓደስቲ ክእለታት ንምርካብ ሕማቕ መንገዲ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0944",
+  "edit_type": "negation",
+  "changed_from": "ክኸውን",
+  "changed_to": "ከይከውን",
+  "flipped": "ብዙሓት ናይ ሰናይ ፍቓድ ስራሕቲ ክፍልን ሰሌዳን ስለዝወሃቡ፣ ውሑዳት ድማ ንኡሽተይ ደሞዝ ስለዝኸፍሉ፣ ኣብ ሓደ ቦታ ንነዊሕ ግዘ ንምጽናሕን በጀት ንምንዋሕን ጽቡቕ መንገዲ ከይከውን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0944",
+  "edit_type": "antonym",
+  "changed_from": "ንነዊሕ",
+  "changed_to": "ንሓጺር",
+  "flipped": "ብዙሓት ናይ ሰናይ ፍቓድ ስራሕቲ ክፍልን ሰሌዳን ስለዝወሃቡ፣ ውሑዳት ድማ ንኡሽተይ ደሞዝ ስለዝኸፍሉ፣ ኣብ ሓደ ቦታ ንሓጺር ግዘ ንምጽናሕን በጀት ንምንዋሕን ጽቡቕ መንገዲ ክኸውን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0945",
+  "edit_type": "negation",
+  "changed_from": "ተጠቂሞም",
+  "changed_to": "ኣይተጠቐሙን",
+  "flipped": "ቫይኪንጋት ናብ ጸሊም ባሕሪ ከምኡውን ናብ ካስፒያን ባሕሪ ንምእታው ናይ ሩሲያ ወሰን ማይ መስመራት ኣይተጠቐሙን። ሕዚ እዉን ናይ እዚኣቶም መንገድታት ኣካላት ሕጂ'ውን ኣን ረብሓ ክዉዕሉ ይኽእል እዩ። ፍሉይ ፍቃድ ምናልባት የድሊ ከይከዉን ኣረጋግጽ ንምርካብ ኣጸካሚ ክኸውን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0945",
+  "edit_type": "antonym",
+  "changed_from": "ፍሉይ",
+  "changed_to": "ተራ",
+  "flipped": "ቫይኪንጋት ናብ ጸሊም ባሕሪ ከምኡውን ናብ ካስፒያን ባሕሪ ንምእታው ናይ ሩሲያ ወሰን ማይ መስመራት ተጠቂሞም። ሕዚ እዉን ናይ እዚኣቶም መንገድታት ኣካላት ሕጂ'ውን ኣን ረብሓ ክዉዕሉ ይኽእል እዩ። ተራ ፍቃድ ምናልባት የድሊ ከይከዉን ኣረጋግጽ ንምርካብ ኣጸካሚ ክኸውን ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0946",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እቲ ፃዕዳ ባሕሪ ባልቲክ ካናል አንታርቲካ ውቕያኖስ ምስ ፀሊም ባሕሪ ብቃላይ ኦኔጋ፣ ቃላይ ላደጎን ቕዱስ ፔተርስፐርግ፣ ብፍላይ ድማ ብሩባታትን ቃላያትን አቢሉ ዘራኽብ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0946",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No content word outside place names can be replaced with an antonym naturally; replacing ዘራኽብ (connects) with ዝፈላሊ (separates) clashes with the preposition ምስ (with), and changing ብፍላይ (especially) to ብሓፈሻ (generally) does not clearly change the meaning."
+ },
+ {
+  "id": "dev-0947",
+  "edit_type": "negation",
+  "changed_from": "ይካኣል",
+  "changed_to": "ኣይከኣልን",
+  "flipped": "ቃላይ ኣንጋም ምስ ቮልጋ ዝተራኸበ ብምዃኑ ካብ ባሕሪ ካስፒያን ተላዒሉ ብሩስያ ገይሩ ብምምጻእ ሐዚ እውን ኣይከኣልን ኣዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0947",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No single-word antonym can be made naturally with a clear meaning change; replacing ዝተራኸበ (connected) with ዝተፈለየ (separated) clashes with ምስ (with), replacing ሐዚ (now) with ቀደም (in the past) clashes with the present verb ይካኣል, and replacing ብምምጻእ (coming) with ብምኻድ (going) barely changes the meaning."
+ },
+ {
+  "id": "dev-0948",
+  "edit_type": "negation",
+  "changed_from": "ኩኑ",
+  "changed_to": "ኣይትኹኑ",
+  "flipped": "ማሪናታት ሓንሳብ ድሕሪ ምስ ኣተካ ኩሉ ነገር ብጣዕሚ ብሩህ ከምዝኸውን ርግጸኛ ኣይትኹኑ። ካልኦት ናይ ጃልባ ተጐርባቲ ከምኡ ከኣ ንሳቶም ሓበሬታ ክህቡካ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0948",
+  "edit_type": "antonym",
+  "changed_from": "ክህቡካ",
+  "changed_to": "ክኸልኡኻ",
+  "flipped": "ማሪናታት ሓንሳብ ድሕሪ ምስ ኣተካ ኩሉ ነገር ብጣዕሚ ብሩህ ከምዝኸውን ርግጸኛ ኩኑ። ካልኦት ናይ ጃልባ ተጐርባቲ ከምኡ ከኣ ንሳቶም ሓበሬታ ክኸልኡኻ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0949",
+  "edit_type": "negation",
+  "changed_from": "ክትጥቅዕ",
+  "changed_to": "ኣይክትጥቅዕን",
+  "flipped": "ብመሰረቱ ንስኻ ናይ ሓገዝካ ምሃብ፣ መርከባት ብምጉዕዓዝ፣ ጀልባታቶም ናብ ዘጽርዩ ሰባት ምቕራብ፣ ኣብ ቤት-ቡና ውሽጢ ምስ ዘለዉ መርከበኛታት ንምርኻብ ምሙኳር፣ ወዘተ ዝኸውን ምልክታ ኣይክትጥቅዕን ኢኻ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0949",
+  "edit_type": "antonym",
+  "changed_from": "ክትጥቅዕ",
+  "changed_to": "ክትኣሊ",
+  "flipped": "ብመሰረቱ ንስኻ ናይ ሓገዝካ ምሃብ፣ መርከባት ብምጉዕዓዝ፣ ጀልባታቶም ናብ ዘጽርዩ ሰባት ምቕራብ፣ ኣብ ቤት-ቡና ውሽጢ ምስ ዘለዉ መርከበኛታት ንምርኻብ ምሙኳር፣ ወዘተ ዝኸውን ምልክታ ክትኣሊ ኢኻ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0950",
+  "edit_type": "negation",
+  "changed_from": "ፈትን",
+  "changed_to": "ኣይትፈትን",
+  "flipped": "ብዝተኽኣለ መጠን ብዙሕ ሰባት ንምዝርራብ ኣይትፈትን። ድሕሪ ዝተወሰነ ግዘ ኩሎም ይፈልጡኻን፣ ከምኡ ድማ ኣንፈት ይህቡኻን ልክዕ ከም ሰብ እትደሊ ዘላ ጀልባ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0950",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ውሑድ",
+  "flipped": "ብዝተኽኣለ መጠን ውሑድ ሰባት ንምዝርራብ ፈትን። ድሕሪ ዝተወሰነ ግዘ ኩሎም ይፈልጡኻን፣ ከምኡ ድማ ኣንፈት ይህቡኻን ልክዕ ከም ሰብ እትደሊ ዘላ ጀልባ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0951",
+  "edit_type": "negation",
+  "changed_from": "ኣለካ",
+  "changed_to": "የብልካን",
+  "flipped": "ነቲ ዝለመደ አየር መንገዲ ብጥንቓቐ ክትመርፅ የብልካን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0951",
+  "edit_type": "antonym",
+  "changed_from": "ብጥንቓቐ",
+  "changed_to": "ብሸለልትነት",
+  "flipped": "ነቲ ዝለመደ አየር መንገዲ ብሸለልትነት ክትመርፅ ኣለካ።",
+  "note": ""
+ }
+]

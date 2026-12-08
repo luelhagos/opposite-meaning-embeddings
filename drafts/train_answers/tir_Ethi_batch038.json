@@ -1,0 +1,330 @@
+[
+ {
+  "id": "dev-0629",
+  "edit_type": "negation",
+  "changed_from": "እዮም",
+  "changed_to": "ኣይኮኑን",
+  "flipped": "ደቂ ሰባት እቶም ኣእምሮ ናይ ካልኦት ኣብ ምንባብ መወዳድርቲ ዘይብሉ ክእለት ዘለዎም ዓሌት ኣይኮኑን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0629",
+  "edit_type": "antonym",
+  "changed_from": "ክእለት",
+  "changed_to": "ድኽመት",
+  "flipped": "ደቂ ሰባት እቶም ኣእምሮ ናይ ካልኦት ኣብ ምንባብ መወዳድርቲ ዘይብሉ ድኽመት ዘለዎም ዓሌት እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0630",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "እዝ ማለት ድማ ካሊእ ወዲ ሰብ እንታይ ከምዝሓሰብ፣ ከምዝዕልም፣ ከም ዝኣምን፣ ከምዝፈልጥ ወይ ድማ እንታይ ከምዝደሊ ብቐሊሉ ንግምት ኢና ማለት ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0630",
+  "edit_type": "antonym",
+  "changed_from": "ብቐሊሉ",
+  "changed_to": "ብጸገም",
+  "flipped": "እዝ ማለት ድማ ካሊእ ወዲ ሰብ እንታይ ከምዝሓሰብ፣ ከምዝዕልም፣ ከም ዝኣምን፣ ከምዝፈልጥ ወይ ድማ እንታይ ከምዝደሊ ብጸገም ንግምት ኢና ማለት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0631",
+  "edit_type": "negation",
+  "changed_from": "ይሕግዘና",
+  "changed_to": "ኣይሕግዘናን",
+  "flipped": "ሓደ ካብ'ዞም ክእለታት ዝኾነ ናይ ካልኦት ዕላማ ምርዳእ ኣገዳሲ እዩ። ዘይነጸርላልና ኣካላዊ ፍጻመታት ንምርዳእ ድማ ኣይሕግዘናን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0631",
+  "edit_type": "antonym",
+  "changed_from": "ኣካላዊ",
+  "changed_to": "ኣእምሮኣዊ",
+  "flipped": "ሓደ ካብ'ዞም ክእለታት ዝኾነ ናይ ካልኦት ዕላማ ምርዳእ ኣገዳሲ እዩ። ዘይነጸርላልና ኣእምሮኣዊ ፍጻመታት ንምርዳእ ድማ ይሕግዘና።",
+  "note": ""
+ },
+ {
+  "id": "dev-0632",
+  "edit_type": "negation",
+  "changed_from": "ትሓስብ",
+  "changed_to": "ኣይትሓስብን",
+  "flipped": "ንኣብነት፣ ሓደ ሰብ ናይ መኪና መስኮት ክሰብር እንተድኣ ርኢኻ፣ እቲ ሰብ ዘይናቱ መኪና ንምሰርቕ ይፍትን ኣሎ ምናልባት ኢልካ ኣይትሓስብን ትኸውን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0632",
+  "edit_type": "antonym",
+  "changed_from": "ክሰብር",
+  "changed_to": "ክጽግን",
+  "flipped": "ንኣብነት፣ ሓደ ሰብ ናይ መኪና መስኮት ክጽግን እንተድኣ ርኢኻ፣ እቲ ሰብ ዘይናቱ መኪና ንምሰርቕ ይፍትን ኣሎ ምናልባት ኢልካ ትሓስብ ትኸውን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0633",
+  "edit_type": "negation",
+  "changed_from": "ምተወሃበ",
+  "changed_to": "ኣይምተወሃበን",
+  "flipped": "ቁልፊ መኪንኡ ጠፊእዎ እሞ ናብ ናይ ርእሱ መኪና ክኣቱ ይፍትን እንተዝህልው ነይሩ ካልእ ዓይነት ፍርዲ ኣይምተወሃበን ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0633",
+  "edit_type": "antonym",
+  "changed_from": "ካልእ",
+  "changed_to": "ተመሳሳሊ",
+  "flipped": "ቁልፊ መኪንኡ ጠፊእዎ እሞ ናብ ናይ ርእሱ መኪና ክኣቱ ይፍትን እንተዝህልው ነይሩ ተመሳሳሊ ዓይነት ፍርዲ ምተወሃበ ነይሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0634",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኤምአርአይ ዝተመስረሉ ብ 1930 ታት በፊሊክስ ብሉች (ኣብ ስታንፎርድ ዩኒቨርስቲ ውሽጢ ዝሰርሕ) ከምኡውን ኤድዋርድ ፑርሰል (ካብ ሃርቫርድ ዩኒቨርሲቲ) ብተረኽበ ብኑክሌር ማግኔታዊ ድምጺ መጉልሒ (ኤን ኤም አር) ብዝበሃል ናይ ፊዚክስ ክስተት ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0634",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No content word in this sentence has a natural single-word antonym that fits the grammatical frame without altering proper names or technical terms."
+ },
+ {
+  "id": "dev-0634",
+  "edit_type": "number",
+  "changed_from": "1930",
+  "changed_to": "1950",
+  "flipped": "ኤምአርአይ ዝተመስረሉ ብ 1950 ታት በፊሊክስ ብሉች (ኣብ ስታንፎርድ ዩኒቨርስቲ ውሽጢ ዝሰርሕ) ከምኡውን ኤድዋርድ ፑርሰል (ካብ ሃርቫርድ ዩኒቨርሲቲ) ብተረኽበ ብኑክሌር ማግኔታዊ ድምጺ መጉልሒ (ኤን ኤም አር) ብዝበሃል ናይ ፊዚክስ ክስተት እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0635",
+  "edit_type": "negation",
+  "changed_from": "ይኸውን",
+  "changed_to": "ኣይከውንን",
+  "flipped": "አብዚ ሪሶናንዝ ማግኔቲክ ፊልድን ሬድዮዌቭን ኣቶማት ደቐቕቲ ናይ ሬዲዮ ምልክታት ንክፍጠር ምኽንያት ኣይከውንን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0635",
+  "edit_type": "antonym",
+  "changed_from": "ደቐቕቲ",
+  "changed_to": "ዓበይቲ",
+  "flipped": "አብዚ ሪሶናንዝ ማግኔቲክ ፊልድን ሬድዮዌቭን ኣቶማት ዓበይቲ ናይ ሬዲዮ ምልክታት ንክፍጠር ምኽንያት ይኸውን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0636",
+  "edit_type": "negation",
+  "changed_from": "ከምዘገልግል",
+  "changed_to": "ከምዘየገልግል",
+  "flipped": "አብ 1970 ራይሞንድ ዳማዲያን ዝባሃል ሓኪምን ተማራማሪን ማግኔቲክ ሪዞናንስ ከም ሕክምና መመርመሪ መሳርሒ ከምዘየገልግል ሚሂዙ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0636",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in this sentence has a natural antonym that fits the grammatical and semantic context."
+ },
+ {
+  "id": "dev-0636",
+  "edit_type": "number",
+  "changed_from": "1970",
+  "changed_to": "1960",
+  "flipped": "አብ 1960 ራይሞንድ ዳማዲያን ዝባሃል ሓኪምን ተማራማሪን ማግኔቲክ ሪዞናንስ ከም ሕክምና መመርመሪ መሳርሒ ከምዘገልግል ሚሂዙ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0637",
+  "edit_type": "negation",
+  "changed_from": "ተዋሂቦም",
+  "changed_to": "ኣይተዋህቡን",
+  "flipped": "ድሕሪ ኣርባዕተ ዓመታት ኣብ ዓለም ኣብ መዳይ MRI ንመጀመርያ ግዜ ዝተወሃበ ሊቸንሳ ኣይተዋህቡን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0637",
+  "edit_type": "antonym",
+  "changed_from": "ድሕሪ",
+  "changed_to": "ቅድሚ",
+  "flipped": "ቅድሚ ኣርባዕተ ዓመታት ኣብ ዓለም ኣብ መዳይ MRI ንመጀመርያ ግዜ ዝተወሃበ ሊቸንሳ ተዋሂቦም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0637",
+  "edit_type": "number",
+  "changed_from": "ኣርባዕተ",
+  "changed_to": "ሓሙሽተ",
+  "flipped": "ድሕሪ ሓሙሽተ ዓመታት ኣብ ዓለም ኣብ መዳይ MRI ንመጀመርያ ግዜ ዝተወሃበ ሊቸንሳ ተዋሂቦም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0638",
+  "edit_type": "negation",
+  "changed_from": "ዛዚሙ",
+  "changed_to": "ኣይዛዘመን",
+  "flipped": "ብ 1977፣ ዶ/ር ዳማድያን ህንጸት ናይቲ ንሱ “ኢንዶሚታብል” ኢሉ ዝጸውዖ ቀዳማይ “ምሉእ-ኣካል” ኤም.ኣር.ኣይ(MRI) ስካነር ብምምሃዝ ኣይዛዘመን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0638",
+  "edit_type": "antonym",
+  "changed_from": "ዛዚሙ",
+  "changed_to": "ጀሚሩ",
+  "flipped": "ብ 1977፣ ዶ/ር ዳማድያን ህንጸት ናይቲ ንሱ “ኢንዶሚታብል” ኢሉ ዝጸውዖ ቀዳማይ “ምሉእ-ኣካል” ኤም.ኣር.ኣይ(MRI) ስካነር ብምምሃዝ ጀሚሩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0638",
+  "edit_type": "number",
+  "changed_from": "ቀዳማይ",
+  "changed_to": "ካልኣይ",
+  "flipped": "ብ 1977፣ ዶ/ር ዳማድያን ህንጸት ናይቲ ንሱ “ኢንዶሚታብል” ኢሉ ዝጸውዖ ካልኣይ “ምሉእ-ኣካል” ኤም.ኣር.ኣይ(MRI) ስካነር ብምምሃዝ ዛዚሙ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0639",
+  "edit_type": "negation",
+  "changed_from": "ይፈጥር",
+  "changed_to": "ኣይፈጥርን",
+  "flipped": "ብንጽል ዝግበር ዝርርብ ካልኦት ሰባት ንምግምጋምን ግብረ መልሲ ንምቅባልን ግዜ ኣይፈጥርን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0639",
+  "edit_type": "antonym",
+  "changed_from": "ብንጽል",
+  "changed_to": "ብሓባር",
+  "flipped": "ብሓባር ዝግበር ዝርርብ ካልኦት ሰባት ንምግምጋምን ግብረ መልሲ ንምቅባልን ግዜ ይፈጥር።",
+  "note": ""
+ },
+ {
+  "id": "dev-0640",
+  "edit_type": "negation",
+  "changed_from": "የክእሎም",
+  "changed_to": "ኣየኽእሎምን",
+  "flipped": "ተማሃሮ ብባዕሎም ፍጥነት ክሰርሑ ከምኡውን መምሃሪ ሓበሬታታት ፍጥነት ክቆጻሩ ኣየኽእሎምን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0640",
+  "edit_type": "antonym",
+  "changed_from": "ተማሃሮ",
+  "changed_to": "መምህራን",
+  "flipped": "መምህራን ብባዕሎም ፍጥነት ክሰርሑ ከምኡውን መምሃሪ ሓበሬታታት ፍጥነት ክቆጻሩ የክእሎም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0641",
+  "edit_type": "negation",
+  "changed_from": "ኣለዉ",
+  "changed_to": "የለዉን",
+  "flipped": "ብተወሳኺ፣ ምስ ተኽእሎ ናይ ተለዋዋጢ ስራሕ ሰዓታት ዝወሓዱ ናይ ግዘ ቀይድታት የለዉን። (ብረመን፣ 1998)",
+  "note": ""
+ },
+ {
+  "id": "dev-0641",
+  "edit_type": "antonym",
+  "changed_from": "ዝወሓዱ",
+  "changed_to": "ዝበዝሑ",
+  "flipped": "ብተወሳኺ፣ ምስ ተኽእሎ ናይ ተለዋዋጢ ስራሕ ሰዓታት ዝበዝሑ ናይ ግዘ ቀይድታት ኣለዉ። (ብረመን፣ 1998)",
+  "note": ""
+ },
+ {
+  "id": "dev-0641",
+  "edit_type": "number",
+  "changed_from": "1998",
+  "changed_to": "2004",
+  "flipped": "ብተወሳኺ፣ ምስ ተኽእሎ ናይ ተለዋዋጢ ስራሕ ሰዓታት ዝወሓዱ ናይ ግዘ ቀይድታት ኣለዉ። (ብረመን፣ 2004)",
+  "note": ""
+ },
+ {
+  "id": "dev-0642",
+  "edit_type": "negation",
+  "changed_from": "ፍቅድ",
+  "changed_to": "ኣይፈቅድን",
+  "flipped": "ተጠቃምነት ኢንተርነትን ዓለምለኻዊ መርበብ መራኸቢን፣ ንተማሃሮ ኩሉ ግዘ ናይ ሓበሬታ በሪ ክህልዎም ኣይፈቅድን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0642",
+  "edit_type": "antonym",
+  "changed_from": "ዓለምለኻዊ",
+  "changed_to": "ከባቢያዊ",
+  "flipped": "ተጠቃምነት ኢንተርነትን ከባቢያዊ መርበብ መራኸቢን፣ ንተማሃሮ ኩሉ ግዘ ናይ ሓበሬታ በሪ ክህልዎም ፍቅድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0643",
+  "edit_type": "negation",
+  "changed_from": "ይኽእሉ",
+  "changed_to": "ኣይክእሉን",
+  "flipped": "ተምሃሮ “ውን ቀፃሊ ናይ ገፅ ንገፅ ርክብ ካብ ዝፅበዩ ሕቶታት ን መምሃራኖም አብ ዝኾነ ይኹን ሰዓት ክረክቡን ርትዓዊን ቅልጡፍን ዝኾነ መልሲን ክፅበዩን ኣይክእሉን እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0643",
+  "edit_type": "antonym",
+  "changed_from": "ቅልጡፍን",
+  "changed_to": "ድንጉይን",
+  "flipped": "ተምሃሮ “ውን ቀፃሊ ናይ ገፅ ንገፅ ርክብ ካብ ዝፅበዩ ሕቶታት ን መምሃራኖም አብ ዝኾነ ይኹን ሰዓት ክረክቡን ርትዓዊን ድንጉይን ዝኾነ መልሲን ክፅበዩን ይኽእሉ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0644",
+  "edit_type": "negation",
+  "changed_from": "የለን",
+  "changed_to": "ኣሎ",
+  "flipped": "ኣቀራርባ ድሕረ ዘመናዊ ትምህርቲ ካብ ፍጹምነት የናግፍ። ንምምሃር ጽቡቕ ዝበሃል መንገዲ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0644",
+  "edit_type": "antonym",
+  "changed_from": "ድሕረ",
+  "changed_to": "ቅድመ",
+  "flipped": "ኣቀራርባ ቅድመ ዘመናዊ ትምህርቲ ካብ ፍጹምነት የናግፍ። ንምምሃር ጽቡቕ ዝበሃል መንገዲ የለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0644",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "The Tigrinya sentence contains no number, quantity, or unit (the word 'one' appears only in the English translation)."
+ },
+ {
+  "id": "dev-0645",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ህ።አቂ ንምዝራብ ዋላ ሓደ ንምምሃር ፅቡቅ ዝኾነ ነገር የለን። ትምህርቲ ዝካየድ አብ መንጎ ተሞክሮ እቲ ተምሃራይን እቲ ዝቀርብ ፍልጠትን ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0645",
+  "edit_type": "antonym",
+  "changed_from": "ፅቡቅ",
+  "changed_to": "ሕማቕ",
+  "flipped": "ህ።አቂ ንምዝራብ ዋላ ሓደ ንምምሃር ሕማቕ ዝኾነ ነገር የለን። ትምህርቲ ዝካየድ አብ መንጎ ተሞክሮ እቲ ተምሃራይን እቲ ዝቀርብ ፍልጠትን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0645",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "'ሓደ' is part of the fixed singular negative-polarity phrase 'ዋላ ሓደ ... ዝኾነ ነገር የለን'; replacing it with another number would be ungrammatical without changing plural agreement on multiple other words."
+ }
+]

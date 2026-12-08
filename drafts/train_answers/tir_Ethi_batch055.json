@@ -1,0 +1,298 @@
+[
+ {
+  "id": "dev-0918",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ካብ ትነብሩሉ ዓዲ ወፃእ እንትኸዱ ናይ GPS ኣንፈት መሐበሪ ኣፕሊኬሽን አብ ዘመናዊ ስልኮም ምጥቃም እቲ ዝቀለለን አዝዩ ምችዉን ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0918",
+  "edit_type": "antonym",
+  "changed_from": "ዝቀለለን",
+  "changed_to": "ዝኸበደን",
+  "flipped": "ካብ ትነብሩሉ ዓዲ ወፃእ እንትኸዱ ናይ GPS ኣንፈት መሐበሪ ኣፕሊኬሽን አብ ዘመናዊ ስልኮም ምጥቃም እቲ ዝኸበደን አዝዩ ምችዉን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0919",
+  "edit_type": "negation",
+  "changed_from": "የለን",
+  "changed_to": "ኣሎ",
+  "flipped": "ንGPS ዝኾኑ ሓደሽቲ ካርታ ንምግዛእ፣ ነፍሱ ዝኸኣለ GPS መሳርሒ ንምግዛእ ወይ ካብ መኪና ዘካርይ ኩባንያ ሓደ ንምክራይ ዝባኽን ገንዘብ ኣሎ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0919",
+  "edit_type": "antonym",
+  "changed_from": "ሓደሽቲ",
+  "changed_to": "ብሉያት",
+  "flipped": "ንGPS ዝኾኑ ብሉያት ካርታ ንምግዛእ፣ ነፍሱ ዝኸኣለ GPS መሳርሒ ንምግዛእ ወይ ካብ መኪና ዘካርይ ኩባንያ ሓደ ንምክራይ ዝባኽን ገንዘብ የለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0919",
+  "edit_type": "number",
+  "changed_from": "ሓደ",
+  "changed_to": "ክልተ",
+  "flipped": "ንGPS ዝኾኑ ሓደሽቲ ካርታ ንምግዛእ፣ ነፍሱ ዝኸኣለ GPS መሳርሒ ንምግዛእ ወይ ካብ መኪና ዘካርይ ኩባንያ ክልተ ንምክራይ ዝባኽን ገንዘብ የለን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0920",
+  "edit_type": "negation",
+  "changed_from": "እንተዘይብልካ",
+  "changed_to": "እንተለካ",
+  "flipped": "ኣብ ቴሌፎንካ ናይ ዳታ ኮነክሽን እንተለካ፣ ወይ'ውን ካብ መስመር ወጻኢ እንተሎ፣ ንጥፈታቶም ክዝሕትል ወይ ከይህልው ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0920",
+  "edit_type": "antonym",
+  "changed_from": "ክዝሕትል",
+  "changed_to": "ክሕይል",
+  "flipped": "ኣብ ቴሌፎንካ ናይ ዳታ ኮነክሽን እንተዘይብልካ፣ ወይ'ውን ካብ መስመር ወጻኢ እንተሎ፣ ንጥፈታቶም ክሕይል ወይ ከይህልው ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0921",
+  "edit_type": "negation",
+  "changed_from": "ይኸእሉ",
+  "changed_to": "ኣይኽእሉን",
+  "flipped": "ነፍሰወከፍ መቐመጢ ማኣዝን ብመደናገሪ ኣቐዲሞም ዝተኸፈለሎም ካርዲ ስልኪን ዝተመልአ ኮይኑ እዞም ካርኒታት እናኸፈልካ ናይዝሰርህ ስልኪ ወይ ድማ ተራ ስልኪታት ዝተጠቐሙሎም ክኾኑ ኣይኽእሉን 'ዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0921",
+  "edit_type": "antonym",
+  "changed_from": "ተራ",
+  "changed_to": "ፍሉያት",
+  "flipped": "ነፍሰወከፍ መቐመጢ ማኣዝን ብመደናገሪ ኣቐዲሞም ዝተኸፈለሎም ካርዲ ስልኪን ዝተመልአ ኮይኑ እዞም ካርኒታት እናኸፈልካ ናይዝሰርህ ስልኪ ወይ ድማ ፍሉያት ስልኪታት ዝተጠቐሙሎም ክኾኑ ይኸእሉ 'ዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0922",
+  "edit_type": "negation",
+  "changed_from": "እንተኾኑ",
+  "changed_to": "እንተዘይኮኑ",
+  "flipped": "ዋላ'ኳ መብዛሕትኦም ካርድታት ኣብ ዝኾነ ቦታ ንምድዋል ጽቡቕ እንተዘይኮኑ፣ ገሊኦም ንናይ ዝተወሰኑ ጉጅለ ሃገራት ተሰማማዒ ናይ ጻውዒት መጠን ብምቕራብ ዝሰልጠኑ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0922",
+  "edit_type": "antonym",
+  "changed_from": "ጽቡቕ",
+  "changed_to": "ሕማቕ",
+  "flipped": "ዋላ'ኳ መብዛሕትኦም ካርድታት ኣብ ዝኾነ ቦታ ንምድዋል ሕማቕ እንተኾኑ፣ ገሊኦም ንናይ ዝተወሰኑ ጉጅለ ሃገራት ተሰማማዒ ናይ ጻውዒት መጠን ብምቕራብ ዝሰልጠኑ እዮም።",
+  "note": ""
+ },
+ {
+  "id": "dev-0923",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ናይ እዚኣቶም ኣገልግሎታት ክብጻሕ ዝከኣል ብዙሕ ጊዜ ብዘይዝኮነ ክፍሊት ምስ ብዙሕ ተሌፎናት ንምድዋል ዝክእል ብናጻ ተሌፎን ቍጽሪ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0923",
+  "edit_type": "antonym",
+  "changed_from": "ብዙሕ",
+  "changed_to": "ውሑድ",
+  "flipped": "ናይ እዚኣቶም ኣገልግሎታት ክብጻሕ ዝከኣል ውሑድ ጊዜ ብዘይዝኮነ ክፍሊት ምስ ብዙሕ ተሌፎናት ንምድዋል ዝክእል ብናጻ ተሌፎን ቍጽሪ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0924",
+  "edit_type": "negation",
+  "changed_from": "ከገልግል",
+  "changed_to": "ከየገልግል",
+  "flipped": "ስሩዕ ፎቶ ግራፍ ምልዓል ብዝምልከት ዝወፁ ሕጊታት ንቪድዮ ቐረፃ ንካሊእን እውን ከየገልግል ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0924",
+  "edit_type": "antonym",
+  "changed_from": "ስሩዕ",
+  "changed_to": "ፍሉይ",
+  "flipped": "ፍሉይ ፎቶ ግራፍ ምልዓል ብዝምልከት ዝወፁ ሕጊታት ንቪድዮ ቐረፃ ንካሊእን እውን ከገልግል ይኽእል እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0925",
+  "edit_type": "negation",
+  "changed_from": "የብልኩምን",
+  "changed_to": "ኣለኩም",
+  "flipped": "ናይ ሓደ ነገር ፎቶግራፍ ምልዓል ጥራይ ዘይፍቀድ ተኾይኑ እቲ ቪድዮ ንምቕራጽ እውን ክትሓስቡ ኣለኩም ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0925",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural non-negated lexical antonym; changing ዘይፍቀድ to ዝፍቀድ or የብልኩምን to ኣለኩም would be a negation edit."
+ },
+ {
+  "id": "dev-0926",
+  "edit_type": "negation",
+  "changed_from": "ኣረጋግጽ",
+  "changed_to": "ኣይተረጋግጽ",
+  "flipped": "ድሮን ትጥቀም እንተድኣ ኾይንካ፣ ፊልም ንምልዓል እንታይ ከምዝፈቐድካን እንታይ ዓይነት ፍቓድ ከምዘድልን ኣቐዲምካ ብደምቢ ኣይተረጋግጽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0926",
+  "edit_type": "antonym",
+  "changed_from": "ኣቐዲምካ",
+  "changed_to": "ዳሕራይ",
+  "flipped": "ድሮን ትጥቀም እንተድኣ ኾይንካ፣ ፊልም ንምልዓል እንታይ ከምዝፈቐድካን እንታይ ዓይነት ፍቓድ ከምዘድልን ዳሕራይ ብደምቢ ኣረጋግጽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0927",
+  "edit_type": "negation",
+  "changed_from": "አይኮነን",
+  "changed_to": "እዩ",
+  "flipped": "ዋላ እኳ አብ ከባቢኹም ክልክል እንተዘይኮነ ሰብ አብ ዝበዝሓሉ ቦታ ወይ አብ ከባቢ መዕርፎ ነፈርቲ ድሮን ምብራር ፅቡቅ ሓሳብ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0927",
+  "edit_type": "antonym",
+  "changed_from": "ዝበዝሓሉ",
+  "changed_to": "ዝውሕደሉ",
+  "flipped": "ዋላ እኳ አብ ከባቢኹም ክልክል እንተዘይኮነ ሰብ አብ ዝውሕደሉ ቦታ ወይ አብ ከባቢ መዕርፎ ነፈርቲ ድሮን ምብራር ፅቡቅ ሓሳብ አይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0928",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኣብዚ ጊዜ ናይ ኣየር ጉዕዞ ትኬት ዝቆርፅ ኣብ ኣየር መንገዲ ብቐጥታ ብዘይ መጀመርታ ምድላይ ን ዋጋ ምንጽጻርን ዉሑድ ኣይኮነን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0928",
+  "edit_type": "antonym",
+  "changed_from": "ዉሑድ",
+  "changed_to": "ብዙሕ",
+  "flipped": "ኣብዚ ጊዜ ናይ ኣየር ጉዕዞ ትኬት ዝቆርፅ ኣብ ኣየር መንገዲ ብቐጥታ ብዘይ መጀመርታ ምድላይ ን ዋጋ ምንጽጻርን ብዙሕ እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0928",
+  "edit_type": "number",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No number or unit can be changed naturally; መጀመርታ is used adverbially ('initially/beforehand') rather than as a countable ordinal."
+ },
+ {
+  "id": "dev-0929",
+  "edit_type": "negation",
+  "changed_from": "እዩ",
+  "changed_to": "ኣይኮነን",
+  "flipped": "ኣብ ገለ እዋናት፣ እቲ ሓደ በረራ ኣብ ዝተፈላለዩ ትካላት ኣዝዩ ዝተፈላለየ ዋጋታት ክህልዎ ይኽእል ስለዝኾነ፣ ነዞም ውጽኢታት ምውድዳርን ቅድሚ ቲኬት ምግዛእ ድማ ናይ'ቲ መንገዲ ኣየር ዌብሳይት ምርኣይን ኣዝዩ ኣይኮነን ዘዋጽእ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0929",
+  "edit_type": "antonym",
+  "changed_from": "ቅድሚ",
+  "changed_to": "ድሕሪ",
+  "flipped": "ኣብ ገለ እዋናት፣ እቲ ሓደ በረራ ኣብ ዝተፈላለዩ ትካላት ኣዝዩ ዝተፈላለየ ዋጋታት ክህልዎ ይኽእል ስለዝኾነ፣ ነዞም ውጽኢታት ምውድዳርን ድሕሪ ቲኬት ምግዛእ ድማ ናይ'ቲ መንገዲ ኣየር ዌብሳይት ምርኣይን ኣዝዩ እዩ ዘዋጽእ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0930",
+  "edit_type": "negation",
+  "changed_from": "ይወስድ",
+  "changed_to": "ኣይወስድን",
+  "flipped": "ኣብ ዝተወሰና ሃገራት ከም ቱሪስት ወይ በዓል ስራሕ ንሓጺር ጉብኝት ናይ ቪዛ መውጽኢ ዘይከድልዮም ይኽእል፣ብሓፈሻ ካብ ሃንደበታዊ ጎብናዪ ከም ሓደ ናይ ዓለምለኻዊ ተምሃራይ ኮይንካ ምኻድ ብዝሕ ንዝበለ ግዜ ኣይወስድን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0930",
+  "edit_type": "antonym",
+  "changed_from": "ብዝሕ",
+  "changed_to": "ውሕድ",
+  "flipped": "ኣብ ዝተወሰና ሃገራት ከም ቱሪስት ወይ በዓል ስራሕ ንሓጺር ጉብኝት ናይ ቪዛ መውጽኢ ዘይከድልዮም ይኽእል፣ብሓፈሻ ካብ ሃንደበታዊ ጎብናዪ ከም ሓደ ናይ ዓለምለኻዊ ተምሃራይ ኮይንካ ምኻድ ውሕድ ንዝበለ ግዜ ይወስድ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0931",
+  "edit_type": "negation",
+  "changed_from": "ይሓትት",
+  "changed_to": "ኣይሓትትን",
+  "flipped": "ብሓፈሻ አብ ዝኾነ ናይ ወጻኢ ሃገር ንነዊሕ ግዘ ንምጽናሕ፣ ቪዛ ኣቐዲሞም ንኽረኽቡ ኣይሓትትን።",
+  "note": ""
+ },
+ {
+  "id": "dev-0931",
+  "edit_type": "antonym",
+  "changed_from": "ንነዊሕ",
+  "changed_to": "ንሓጺር",
+  "flipped": "ብሓፈሻ አብ ዝኾነ ናይ ወጻኢ ሃገር ንሓጺር ግዘ ንምጽናሕ፣ ቪዛ ኣቐዲሞም ንኽረኽቡ ይሓትት።",
+  "note": ""
+ },
+ {
+  "id": "dev-0932",
+  "edit_type": "negation",
+  "changed_from": "ኣለዎም",
+  "changed_to": "የብሎምን",
+  "flipped": "ናይ ተማሃራይ ቪዛ ብሓፈሻ ካብ ዝተለምደ ናይ ቱሪስት ወይ ከኣ ንግዳዊ ቪዛ በብዓይነቱ መለኪዕታት ከምኡውን ናይ ምሕትት ኣገባባት የብሎምን ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0932",
+  "edit_type": "antonym",
+  "changed_from": "ዝተለምደ",
+  "changed_to": "ፍሉይ",
+  "flipped": "ናይ ተማሃራይ ቪዛ ብሓፈሻ ካብ ፍሉይ ናይ ቱሪስት ወይ ከኣ ንግዳዊ ቪዛ በብዓይነቱ መለኪዕታት ከምኡውን ናይ ምሕትት ኣገባባት ኣለዎም ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0933",
+  "edit_type": "negation",
+  "changed_from": "የድልዮም",
+  "changed_to": "ኣየድልዮምን",
+  "flipped": "ንመብዛሕትኦም ሃገራት ንምምሃር ካብ ክትመሃረሉ ትደሊ ናይ ኦፈር ደብዳበ ከምኡውን እንተወሓደ ንትወስዶ ትምህርቲ ዓይነታት ናይ ቀዳማይ ዓመት ወጪ ዓርስካ ንምድጋፍ ናይ ፊይናንሳዊ መርትዖ ኣየድልዮምን እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0933",
+  "edit_type": "antonym",
+  "changed_from": "እንተወሓደ",
+  "changed_to": "እንተበዝሐ",
+  "flipped": "ንመብዛሕትኦም ሃገራት ንምምሃር ካብ ክትመሃረሉ ትደሊ ናይ ኦፈር ደብዳበ ከምኡውን እንተበዝሐ ንትወስዶ ትምህርቲ ዓይነታት ናይ ቀዳማይ ዓመት ወጪ ዓርስካ ንምድጋፍ ናይ ፊይናንሳዊ መርትዖ የድልዮም እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0933",
+  "edit_type": "number",
+  "changed_from": "ዓመት",
+  "changed_to": "ወርሒ",
+  "flipped": "ንመብዛሕትኦም ሃገራት ንምምሃር ካብ ክትመሃረሉ ትደሊ ናይ ኦፈር ደብዳበ ከምኡውን እንተወሓደ ንትወስዶ ትምህርቲ ዓይነታት ናይ ቀዳማይ ወርሒ ወጪ ዓርስካ ንምድጋፍ ናይ ፊይናንሳዊ መርትዖ የድልዮም እዩ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0934",
+  "edit_type": "negation",
+  "changed_from": "እትደሊ",
+  "changed_to": "ዘይትደሊ",
+  "flipped": "ብዛዕባ ናይታ ብዕምቆት ንቐጻሊ ክተጽንዐላ ዘይትደሊ ሃገር ትካልን ክፍሊ ስደትን ኣረጋግጽ።",
+  "note": ""
+ },
+ {
+  "id": "dev-0934",
+  "edit_type": "antonym",
+  "changed_from": "",
+  "changed_to": "",
+  "flipped": "",
+  "note": "No word in the sentence has a natural single-word lexical antonym that fits the context grammatically."
+ }
+]
