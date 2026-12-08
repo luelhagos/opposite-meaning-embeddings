@@ -4,12 +4,16 @@
 
 **Luel Hagos and Shahad Baalkhashir** · IDS 703, Duke University, Fall 2026
 
-[Research questions](#research-questions) · [Summary of results](#summary-of-results) · [Method](#method) · [Results](#results) · [Limitations](#limitations) · [Installation](#installation) · [Usage](#usage) · [Data](#data) · [Extending the test set](#extending-the-test-set) · [Repository structure](#repository-structure) · [License](#license) · [References](#references)
+[Quick start](#quick-start) · [Research questions](#research-questions) · [Summary of results](#summary-of-results) · [Method](#method) · [Results](#results) · [Limitations](#limitations) · [Installation](#installation) · [Usage](#usage) · [Data](#data) · [Extending the test set](#extending-the-test-set) · [Repository structure](#repository-structure) · [License](#license) · [References](#references)
 
 Multilingual embedding models often rate two sentences as nearly identical even when one
 small change, such as adding "not", reverses the meaning. This project measures how often
 that happens in Tigrinya and Arabic, fine-tunes a model to reduce it, and tests whether an
 improvement learned in one language transfers to the other.
+
+On the test set, multilingual-E5 gives a sentence and its altered version an average cosine
+similarity of 0.99, higher than the similarity between the sentence and its own English
+translation (0.82 for Tigrinya, 0.90 for Arabic; see `results/baseline_triplets.json`).
 
 Main result: fine-tuning multilingual-E5 to tell original sentences from such altered
 sentences raises its accuracy on the test set from 83.8% to between 87.5% and 88.8%. Control
@@ -30,6 +34,33 @@ A model is tested with *triplets*. It receives a query, which is the same senten
 another language (in the examples above, the English sentence), and two candidates: the
 original sentence and its flip. The answer is correct when the model rates the original as
 more similar to the query than the flip.
+
+```mermaid
+flowchart LR
+    Q["Query in English<br/>In the <b>warm</b> climate of the Middle East,<br/>the house was not so important."]
+    Q -- "cosine 0.814" --> O["Original in Tigrinya<br/>ምዉቕ (warm)"]
+    Q -- "cosine 0.819" --> F["Flip in Tigrinya<br/>ዝሑል (cold)"]
+    classDef orig fill:#E6F2F0,stroke:#138577,color:#14243B
+    classDef flip fill:#FCEFE3,stroke:#D97706,color:#14243B
+    class O orig
+    class F flip
+```
+
+*A test triplet from the test set (devtest-0394). The unmodified multilingual-E5 rates the flip as
+closer to the query than the original, so it answers this triplet incorrectly.*
+
+## Quick start
+
+Every table and chart can be regenerated from the result files in this repository, without a GPU:
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/download_flores.py
+python scripts/summarize_runs.py && python scripts/plot_runs.py && python scripts/error_examples.py
+```
+
+Fine-tuning needs a CUDA GPU; see [Usage](#usage).
 
 ## Research questions
 
@@ -71,6 +102,23 @@ Differences are in percentage points, with 95% intervals in square brackets.
   flipped negatives and between 97.7% and 99.1% in the controls (baseline 88.7%).
 
 ## Method
+
+The pipeline at a glance. Training and test sentences come from different FLORES-200 splits,
+so no test sentence is used in training.
+
+```mermaid
+flowchart LR
+    subgraph train["Training data: FLORES-200 dev split"]
+        A["Dev sentences<br/>English, Tigrinya, Arabic"] --> B["Flips drafted by Gemini<br/>4,425, automatic checks<br/>50 per language reviewed"]
+    end
+    subgraph test["Test data: FLORES-200 devtest split"]
+        D["200 devtest sentences"] --> E["Test flips<br/>185 Tigrinya, 194 Arabic<br/>native-speaker checked"]
+    end
+    B --> C["Fine-tune multilingual-E5<br/>flipped vs random negatives<br/>7 conditions × 3 seeds"]
+    M["LaBSE and multilingual-E5<br/>without fine-tuning"] --> F
+    C --> F["758 test triplets<br/>and translation retrieval"]
+    E --> F
+```
 
 - **Languages.** Tigrinya is a Semitic language written in the Ge'ez script and spoken
   mainly in Eritrea and northern Ethiopia. It is a low-resource language that neither of the
