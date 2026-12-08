@@ -154,12 +154,15 @@ def accuracy_chart(summary, panels, title, subtitle, out, columns):
 
 
 def difference_chart(summary, out):
-    """Paired differences over all questions, with their 95% intervals."""
-    comparisons = {
-        (r["model"], r["against"]): r
+    """Paired differences over all test triplets, with their 95% intervals."""
+    overall = [
+        r
         for r in summary["comparisons"]
-        if r["query_lang"] == ALL and r["edit_type"] == ALL
-    }
+        if r["query_lang"] == ALL and r["candidate_lang"] == ALL and r["edit_type"] == ALL
+    ]
+    comparisons = {(r["model"], r["against"]): r for r in overall}
+    if len(comparisons) != len(overall):
+        raise SystemExit("summary.json has more than one overall comparison for a pair of conditions")
     against_baseline = [(run, "baseline", label.replace("\n", " "), FLIPS) for run, _, label in ROWS]
     against_baseline += [(model, "baseline", label, CONTROL) for model, label in CONTROL_LABELS.items()]
     against_control = [(run, control, label.replace("\n", " "), FLIPS) for run, control, label in ROWS]
